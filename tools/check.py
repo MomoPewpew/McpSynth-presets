@@ -7,8 +7,10 @@ from __future__ import annotations
 
 import hashlib
 import json
+import os
 import subprocess
 import sys
+import tempfile
 from pathlib import Path
 
 import numpy as np
@@ -50,6 +52,13 @@ def check(path: Path, names: dict) -> list[str]:
     load = sum(getattr(o, "unison", None).voices if getattr(o, "unison", None) else 1 for o in p.oscillators)
     if load > MAX_UNISON_PER_NOTE:
         errs.append(f"{rel}: {load} oscillator voices per note (max {MAX_UNISON_PER_NOTE}): lower unison")
+    rust = os.environ.get("MCPSYNTH_RENDER")  # the plugin's engine (mcpsynth-render): it must load the file as written
+    if rust:
+        with tempfile.TemporaryDirectory() as d:
+            (Path(d) / "n.json").write_text('[{"note": 60, "start": 0, "dur": 0.3, "vel": 0.8}]')
+            r = subprocess.run([rust, str(path), str(Path(d) / "n.json"), str(Path(d) / "o.wav"), "0.5"], capture_output=True, text=True)
+            if r.returncode:
+                errs.append(f"{rel}: the plugin can't load it: {(r.stderr or r.stdout).strip()[-300:]}")
     preview = "single" if p.arp is None else "chord"
     x = engine.render(p, resolve_notes(preview, None))
     peak = float(np.max(np.abs(x)))

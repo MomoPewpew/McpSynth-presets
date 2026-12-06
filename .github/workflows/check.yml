@@ -16,6 +16,11 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install "mcpsynth @ git+https://github.com/MomoPewpew/McpSynth"
+      - name: Build the plugin's engine (checks presets load in the plugin too)
+        run: |
+          git clone --depth 1 https://github.com/MomoPewpew/McpSynth /tmp/mcpsynth
+          cargo build --release -p mcpsynth-core --manifest-path /tmp/mcpsynth/rust/Cargo.toml
+          echo "MCPSYNTH_RENDER=/tmp/mcpsynth/rust/target/release/mcpsynth-render" >> "$GITHUB_ENV"
       - name: Check presets
         if: github.event_name == 'pull_request'
         run: python tools/check.py
