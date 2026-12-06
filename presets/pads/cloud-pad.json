@@ -1,0 +1,68 @@
+{
+  "name": "Cloud Pad",
+  "description": "Granular pad: a soft cloud of formant grains drifting through the table, wide and airy. Macros: motion (how far the grains drift), space (reverb).",
+  "tags": [
+    "granular",
+    "pad",
+    "ambient",
+    "airy"
+  ],
+  "oscillators": [
+    {
+      "type": "granular",
+      "table": "formant",
+      "position": 0.3,
+      "density_hz": 40,
+      "grain_ms": 120,
+      "position_spread": 0.3,
+      "pan_spread": 0.8,
+      "pitch_spread": 0.1
+    }
+  ],
+  "envelopes": {
+    "amp": {
+      "attack_s": 0.8,
+      "sustain": 1,
+      "release_s": 2.0
+    }
+  },
+  "lfos": [
+    {
+      "shape": "triangle",
+      "rate_hz": 0.1
+    }
+  ],
+  "macros": [
+    {
+      "name": "Motion",
+      "value": 0.5
+    },
+    {
+      "name": "Space",
+      "value": 0.5
+    }
+  ],
+  "modulation": [
+    {
+      "source": "lfo1",
+      "target": "osc1.position",
+      "amount": 0.6,
+      "via": "macro1"
+    },
+    {
+      "source": "macro2",
+      "target": "fx1.mix",
+      "amount": 0.4
+    }
+  ],
+  "fx": [
+    {
+      "type": "reverb",
+      "decay_s": 4,
+      "mix": 0.1
+    }
+  ],
+  "master": {
+    "level_db": -7.5
+  }
+}
