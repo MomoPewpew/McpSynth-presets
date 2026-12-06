@@ -75,7 +75,7 @@
    "path": "presets/keys/grand-piano.json",
    "category": "keys",
    "name": "Grand Piano",
-   "description": "Physical-model grand: a felt hammer on three stiff, slightly detuned strings per key, through a soundboard; fitted to recorded grand-piano notes. Velocity drives the hammer (louder = brighter). Macros: hammer (harder felt), space (room).",
+   "description": "Physical-model grand: a felt hammer on three stiff, slightly detuned strings per key, through a soundboard; fitted to recorded grand-piano notes. Velocity drives the hammer (louder = brighter). Lift keys fast for a short damper, slowly for a lingering release. Macros: hammer (harder felt), space (room).",
    "tags": [
     "piano",
     "keys",
@@ -83,7 +83,7 @@
     "physical"
    ],
    "author": "MomoPewpew",
-   "sha256": "7d24a9adb4b6fe3388b8f5a244650ebd0db1870835cd8fc25258e0814346390b"
+   "sha256": "c57b332d5a691d4ede57e62d7491a90d727b474b72495129ab1b54886eaad258"
   },
   {
    "path": "presets/keys/house-chord-stab.json",
