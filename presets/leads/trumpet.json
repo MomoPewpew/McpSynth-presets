@@ -1,0 +1,68 @@
+{
+  "name": "Trumpet",
+  "description": "Physical-model trumpet: buzzing lips locking onto the modes of a brass bore, radiated through a bell. Macros: vibrato depth, buzz (how hard the lips snap: brassier). Best from E3 to C6.",
+  "tags": [
+    "trumpet",
+    "brass",
+    "physical"
+  ],
+  "oscillators": [
+    {
+      "type": "physical",
+      "model": "tube",
+      "exciter": "lips",
+      "brightness": 0.6,
+      "position": 0.0,
+      "hardness": 0.8,
+      "breath_noise": 0.1
+    }
+  ],
+  "envelopes": {
+    "amp": {
+      "attack_s": 0.02,
+      "sustain": 1,
+      "release_s": 0.12
+    }
+  },
+  "lfos": [
+    {
+      "shape": "sine",
+      "rate_hz": 5.5,
+      "fade_in_s": 0.5,
+      "retrigger": true
+    }
+  ],
+  "macros": [
+    {
+      "name": "Vibrato",
+      "value": 0.25
+    },
+    {
+      "name": "Buzz",
+      "value": 0.4
+    }
+  ],
+  "modulation": [
+    {
+      "source": "lfo1",
+      "target": "pitch",
+      "amount": 0.2,
+      "via": "macro1"
+    },
+    {
+      "source": "macro2",
+      "target": "osc1.position",
+      "amount": 0.5
+    }
+  ],
+  "fx": [
+    {
+      "type": "reverb",
+      "decay_s": 1.6,
+      "mix": 0.15
+    }
+  ],
+  "master": {
+    "level_db": 1.1
+  }
+}
