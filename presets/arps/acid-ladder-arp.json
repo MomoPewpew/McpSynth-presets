@@ -1,0 +1,73 @@
+{
+  "name": "Acid Ladder Arp",
+  "description": "Driven ladder filter squelching on a 2-octave up-down arp in 16ths; hold a chord.",
+  "tags": [
+    "acid",
+    "arp",
+    "ladder",
+    "303"
+  ],
+  "oscillators": [
+    {
+      "type": "va",
+      "wave": "saw"
+    }
+  ],
+  "filters": [
+    {
+      "type": "ladder",
+      "cutoff_hz": 400,
+      "resonance": 0.8,
+      "drive_db": 10
+    }
+  ],
+  "envelopes": {
+    "amp": {
+      "attack_s": 0.002,
+      "decay_s": 0.2,
+      "sustain": 0.3,
+      "release_s": 0.08
+    },
+    "env1": {
+      "attack_s": 0.001,
+      "decay_s": 0.18,
+      "sustain": 0
+    }
+  },
+  "modulation": [
+    {
+      "source": "env1",
+      "target": "filter1.cutoff",
+      "amount": 2.5
+    },
+    {
+      "source": "note_random",
+      "target": "filter1.cutoff",
+      "amount": 0.4
+    }
+  ],
+  "arp": {
+    "mode": "updown",
+    "rate": "1/16",
+    "octaves": 2,
+    "gate": 0.5
+  },
+  "fx": [
+    {
+      "type": "delay",
+      "sync": "1/8d",
+      "feedback": 0.35,
+      "mix": 0.2
+    },
+    {
+      "type": "compressor",
+      "mode": "limiter",
+      "threshold_db": -3,
+      "attack_ms": 0.5,
+      "knee_db": 0
+    }
+  ],
+  "master": {
+    "level_db": 1
+  }
+}

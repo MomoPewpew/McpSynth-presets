@@ -1,0 +1,68 @@
+{
+  "name": "Looping Flange Pad",
+  "description": "A looping filter envelope pulses under a slow, resonant jet flanger.",
+  "tags": [
+    "pad",
+    "flanger",
+    "rhythmic",
+    "motion"
+  ],
+  "oscillators": [
+    {
+      "type": "va",
+      "wave": "saw",
+      "unison": {
+        "voices": 4,
+        "detune_cents": 12,
+        "spread": 0.8
+      }
+    }
+  ],
+  "filters": [
+    {
+      "type": "lowpass",
+      "slope_db": 24,
+      "cutoff_hz": 600,
+      "resonance": 0.35
+    }
+  ],
+  "envelopes": {
+    "amp": {
+      "attack_s": 0.3,
+      "decay_s": 1,
+      "sustain": 0.9,
+      "release_s": 1.5
+    },
+    "env1": {
+      "delay_s": 0.5,
+      "attack_s": 0.02,
+      "hold_s": 0.05,
+      "decay_s": 0.4,
+      "sustain": 0,
+      "attack_curve": 0.5,
+      "loop": true
+    }
+  },
+  "modulation": [
+    {
+      "source": "env1",
+      "target": "filter1.cutoff",
+      "amount": 2
+    }
+  ],
+  "fx": [
+    {
+      "type": "flanger",
+      "rate_hz": 0.1,
+      "delay_ms": 2,
+      "depth_ms": 3,
+      "feedback": 0.7,
+      "mix": 0.5
+    },
+    {
+      "type": "reverb",
+      "decay_s": 4,
+      "mix": 0.3
+    }
+  ]
+}

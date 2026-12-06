@@ -1,0 +1,74 @@
+{
+  "name": "Just Organ Pad",
+  "description": "Just intonation from C: pure thirds and fifths, so held chords barely beat.",
+  "tags": [
+    "pad",
+    "organ",
+    "just-intonation",
+    "microtonal"
+  ],
+  "oscillators": [
+    {
+      "type": "va",
+      "wave": "saw",
+      "unison": {
+        "voices": 2,
+        "detune_cents": 3,
+        "spread": 0.5
+      }
+    },
+    {
+      "type": "va",
+      "wave": "sine",
+      "semitones": 12,
+      "level_db": -10
+    }
+  ],
+  "filters": [
+    {
+      "type": "lowpass",
+      "slope_db": 24,
+      "cutoff_hz": 1800,
+      "resonance": 0.1
+    }
+  ],
+  "envelopes": {
+    "amp": {
+      "attack_s": 0.4,
+      "decay_s": 1,
+      "sustain": 0.9,
+      "release_s": 1.2
+    }
+  },
+  "tuning": {
+    "steps": [
+      "16/15",
+      "9/8",
+      "6/5",
+      "5/4",
+      "4/3",
+      "45/32",
+      "3/2",
+      "8/5",
+      "5/3",
+      "9/5",
+      "15/8",
+      "2/1"
+    ],
+    "root": "C4"
+  },
+  "fx": [
+    {
+      "type": "chorus",
+      "mix": 0.2
+    },
+    {
+      "type": "reverb",
+      "decay_s": 3.5,
+      "mix": 0.3
+    }
+  ],
+  "master": {
+    "level_db": -7
+  }
+}

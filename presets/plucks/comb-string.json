@@ -1,0 +1,62 @@
+{
+  "name": "Comb String",
+  "description": "A noise burst ringing a comb filter tuned to the note: a plucked string.",
+  "tags": [
+    "pluck",
+    "string",
+    "comb",
+    "physical"
+  ],
+  "oscillators": [
+    {
+      "type": "noise",
+      "amp_env": {
+        "attack_s": 0.001,
+        "decay_s": 0.08,
+        "sustain": 0
+      },
+      "level_db": 6
+    },
+    {
+      "type": "va",
+      "wave": "saw",
+      "level_db": -12,
+      "amp_env": {
+        "attack_s": 0.001,
+        "decay_s": 0.05,
+        "sustain": 0
+      }
+    }
+  ],
+  "filters": [
+    {
+      "type": "comb",
+      "cutoff_hz": 261.6,
+      "resonance": 0.95,
+      "key_track": 1
+    },
+    {
+      "type": "lowpass",
+      "slope_db": 12,
+      "cutoff_hz": 4500
+    }
+  ],
+  "envelopes": {
+    "amp": {
+      "attack_s": 0.001,
+      "decay_s": 2.5,
+      "sustain": 0,
+      "release_s": 0.6
+    }
+  },
+  "fx": [
+    {
+      "type": "reverb",
+      "decay_s": 2,
+      "mix": 0.2
+    }
+  ],
+  "master": {
+    "level_db": 1
+  }
+}

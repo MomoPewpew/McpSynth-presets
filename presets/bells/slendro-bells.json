@@ -1,0 +1,75 @@
+{
+  "name": "Slendro Bells",
+  "description": "Inharmonic FM bells in a 5-note Javanese slendro scale: one octave is 5 keys.",
+  "tags": [
+    "bells",
+    "gamelan",
+    "slendro",
+    "microtonal"
+  ],
+  "oscillators": [
+    {
+      "type": "fm",
+      "mod_ratio": 3.5,
+      "index": 1.5
+    },
+    {
+      "type": "fm",
+      "mod_ratio": 1.41,
+      "index": 1,
+      "semitones": 12,
+      "level_db": -14
+    }
+  ],
+  "envelopes": {
+    "amp": {
+      "attack_s": 0.001,
+      "decay_s": 2.5,
+      "sustain": 0,
+      "release_s": 1.5
+    },
+    "env1": {
+      "attack_s": 0.001,
+      "decay_s": 0.8,
+      "sustain": 0
+    }
+  },
+  "modulation": [
+    {
+      "source": "env1",
+      "target": "osc1.index",
+      "amount": 3
+    },
+    {
+      "source": "velocity",
+      "target": "osc1.index",
+      "amount": 1.5
+    }
+  ],
+  "tuning": {
+    "steps": [
+      231,
+      474,
+      717,
+      955,
+      1200
+    ],
+    "root": "C4"
+  },
+  "fx": [
+    {
+      "type": "delay",
+      "sync": "1/8d",
+      "feedback": 0.3,
+      "mix": 0.2
+    },
+    {
+      "type": "reverb",
+      "decay_s": 4,
+      "mix": 0.35
+    }
+  ],
+  "master": {
+    "level_db": -1.5
+  }
+}

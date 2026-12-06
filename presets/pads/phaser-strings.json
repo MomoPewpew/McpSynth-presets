@@ -1,0 +1,55 @@
+{
+  "name": "Phaser Strings",
+  "description": "Wide detuned saws through a slow 8-stage phaser and the stereo widener.",
+  "tags": [
+    "strings",
+    "phaser",
+    "wide",
+    "70s"
+  ],
+  "oscillators": [
+    {
+      "type": "va",
+      "wave": "saw",
+      "unison": {
+        "voices": 5,
+        "detune_cents": 16,
+        "spread": 0.8
+      }
+    }
+  ],
+  "filters": [
+    {
+      "type": "lowpass",
+      "slope_db": 12,
+      "cutoff_hz": 3000
+    }
+  ],
+  "envelopes": {
+    "amp": {
+      "attack_s": 0.5,
+      "decay_s": 1,
+      "sustain": 0.9,
+      "release_s": 1.2
+    }
+  },
+  "fx": [
+    {
+      "type": "phaser",
+      "rate_hz": 0.15,
+      "stages": 8,
+      "feedback": 0.5,
+      "mix": 0.7
+    },
+    {
+      "type": "widener",
+      "width": 1.6,
+      "mono_below_hz": 150
+    },
+    {
+      "type": "reverb",
+      "decay_s": 3.5,
+      "mix": 0.3
+    }
+  ]
+}

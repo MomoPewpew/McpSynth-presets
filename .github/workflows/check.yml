@@ -1,0 +1,32 @@
+name: check
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install "mcpsynth @ git+https://github.com/MomoPewpew/McpSynth"
+      - name: Check presets
+        if: github.event_name == 'pull_request'
+        run: python tools/check.py
+      - name: Check and rebuild the index
+        if: github.event_name == 'push'
+        run: |
+          python tools/check.py --index
+          if ! git diff --quiet index.json; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add index.json
+            git commit -m "Rebuild index"
+            git push
+          fi

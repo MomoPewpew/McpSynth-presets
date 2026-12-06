@@ -1,0 +1,82 @@
+{
+  "name": "Talking Pad",
+  "description": "A vowel filter and a ladder in parallel; slow LFOs move the vowel and the blend, so it talks.",
+  "tags": [
+    "pad",
+    "vowel",
+    "formant",
+    "evolving"
+  ],
+  "oscillators": [
+    {
+      "type": "va",
+      "wave": "saw",
+      "unison": {
+        "voices": 3,
+        "detune_cents": 10,
+        "spread": 0.7
+      }
+    },
+    {
+      "type": "va",
+      "wave": "pulse",
+      "pulse_width": 0.3,
+      "level_db": -8
+    }
+  ],
+  "filters": [
+    {
+      "type": "formant",
+      "vowel": 0.3,
+      "resonance": 0.5
+    },
+    {
+      "type": "ladder",
+      "cutoff_hz": 900,
+      "resonance": 0.4
+    }
+  ],
+  "filter_routing": "parallel",
+  "filter_mix": 0.3,
+  "envelopes": {
+    "amp": {
+      "attack_s": 0.6,
+      "decay_s": 1,
+      "sustain": 0.9,
+      "release_s": 1.5
+    }
+  },
+  "lfos": [
+    {
+      "shape": "triangle",
+      "rate_hz": 0.25
+    },
+    {
+      "shape": "sine",
+      "rate_hz": 0.11
+    }
+  ],
+  "modulation": [
+    {
+      "source": "lfo1",
+      "target": "filter1.vowel",
+      "amount": 0.35
+    },
+    {
+      "source": "lfo2",
+      "target": "filter_mix",
+      "amount": 0.25
+    }
+  ],
+  "fx": [
+    {
+      "type": "chorus",
+      "mix": 0.3
+    },
+    {
+      "type": "reverb",
+      "decay_s": 4,
+      "mix": 0.3
+    }
+  ]
+}

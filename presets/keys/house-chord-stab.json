@@ -1,0 +1,82 @@
+{
+  "name": "House Chord Stab",
+  "description": "One key plays a minor 7th (chord memory), chopped into 8ths by the chord arp.",
+  "tags": [
+    "house",
+    "stab",
+    "chord",
+    "arp"
+  ],
+  "oscillators": [
+    {
+      "type": "va",
+      "wave": "saw",
+      "unison": {
+        "voices": 3,
+        "detune_cents": 12,
+        "spread": 0.6
+      }
+    }
+  ],
+  "voice": {
+    "chord": [
+      0,
+      3,
+      7,
+      10
+    ]
+  },
+  "filters": [
+    {
+      "type": "lowpass",
+      "slope_db": 24,
+      "cutoff_hz": 900,
+      "resonance": 0.25
+    }
+  ],
+  "envelopes": {
+    "amp": {
+      "attack_s": 0.002,
+      "decay_s": 0.25,
+      "sustain": 0,
+      "release_s": 0.15
+    },
+    "env1": {
+      "attack_s": 0.001,
+      "decay_s": 0.2,
+      "sustain": 0
+    }
+  },
+  "modulation": [
+    {
+      "source": "env1",
+      "target": "filter1.cutoff",
+      "amount": 1.8
+    }
+  ],
+  "arp": {
+    "mode": "chord",
+    "rate": "1/8",
+    "gate": 0.4
+  },
+  "fx": [
+    {
+      "type": "compressor",
+      "threshold_db": -20,
+      "ratio": 4,
+      "attack_ms": 20,
+      "makeup_db": 4
+    },
+    {
+      "type": "delay",
+      "sync": "1/8d",
+      "feedback": 0.25,
+      "mix": 0.15
+    },
+    {
+      "type": "reverb",
+      "decay_s": 1.5,
+      "mix": 0.15
+    }
+  ]
+}
