@@ -1,0 +1,90 @@
+{
+  "name": "Nylon Guitar",
+  "description": "Physical-model nylon string, plucked by a fingertip, with a wooden body resonance. Best around C3-E4.",
+  "tags": [
+    "guitar",
+    "nylon",
+    "acoustic",
+    "physical"
+  ],
+  "oscillators": [
+    {
+      "type": "physical",
+      "model": "string",
+      "exciter": "pluck",
+      "decay_s": 3,
+      "brightness": 0.6,
+      "position": 0.15,
+      "hardness": 0.5,
+      "level_db": -4
+    }
+  ],
+  "envelopes": {
+    "amp": {
+      "attack_s": 0.001,
+      "decay_s": 8,
+      "sustain": 0,
+      "release_s": 2.5
+    }
+  },
+  "macros": [
+    {
+      "name": "Brightness",
+      "value": 0.5
+    },
+    {
+      "name": "Pluck point",
+      "value": 0.5
+    }
+  ],
+  "modulation": [
+    {
+      "source": "macro1",
+      "target": "osc1.brightness",
+      "amount": 0.4
+    },
+    {
+      "source": "macro2",
+      "target": "osc1.position",
+      "amount": 0.2
+    },
+    {
+      "source": "macro1",
+      "target": "osc1.brightness",
+      "amount": -0.2
+    },
+    {
+      "source": "macro2",
+      "target": "osc1.position",
+      "amount": -0.1
+    }
+  ],
+  "fx": [
+    {
+      "type": "reverb",
+      "decay_s": 1.8,
+      "size": 0.5,
+      "mix": 0.18
+    }
+  ],
+  "filter_routing": "parallel",
+  "filter_mix": 0.35,
+  "filters": [
+    {
+      "type": "lowpass",
+      "slope_db": 12,
+      "cutoff_hz": 6000,
+      "resonance": 0
+    },
+    {
+      "type": "bandpass",
+      "slope_db": 12,
+      "cutoff_hz": 220,
+      "resonance": 0.45,
+      "key_track": 0
+    }
+  ],
+  "master": {
+    "level_db": 0.4
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "name": "Marimba",
+  "description": "Physical-model wooden bar struck with a soft mallet; a long fundamental for warmth.",
+  "tags": [
+    "marimba",
+    "mallet",
+    "wood",
+    "physical"
+  ],
+  "oscillators": [
+    {
+      "type": "physical",
+      "model": "modal",
+      "material": "marimba",
+      "exciter": "strike",
+      "decay_s": 1.8,
+      "brightness": 0.5,
+      "position": 0.25,
+      "hardness": 0.3,
+      "level_db": 6
+    }
+  ],
+  "envelopes": {
+    "amp": {
+      "attack_s": 0.001,
+      "decay_s": 3,
+      "sustain": 0,
+      "release_s": 1
+    }
+  },
+  "macros": [
+    {
+      "name": "Brightness",
+      "value": 0.5
+    }
+  ],
+  "modulation": [
+    {
+      "source": "macro1",
+      "target": "osc1.brightness",
+      "amount": 0.6
+    },
+    {
+      "source": "macro1",
+      "target": "osc1.brightness",
+      "amount": -0.3
+    }
+  ],
+  "fx": [
+    {
+      "type": "reverb",
+      "decay_s": 1.5,
+      "mix": 0.15
+    }
+  ],
+  "master": {
+    "level_db": -3.4
+  }
+}

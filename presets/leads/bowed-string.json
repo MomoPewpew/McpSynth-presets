@@ -1,0 +1,93 @@
+{
+  "name": "Bowed String",
+  "description": "Physical-model bowed string with a bright bite and a short bow scratch at each note, and delayed vibrato.",
+  "tags": [
+    "cello",
+    "violin",
+    "bowed",
+    "strings",
+    "physical"
+  ],
+  "oscillators": [
+    {
+      "type": "physical",
+      "model": "string",
+      "exciter": "bow",
+      "decay_s": 10,
+      "brightness": 0.5,
+      "position": 0.12,
+      "hardness": 0.2,
+      "level_db": 6
+    },
+    {
+      "type": "noise",
+      "color": "pink",
+      "level_db": -24,
+      "stereo": false,
+      "amp_env": {
+        "attack_s": 0.01,
+        "decay_s": 0.12,
+        "sustain": 0,
+        "release_s": 0.05
+      }
+    }
+  ],
+  "filters": [
+    {
+      "type": "lowpass",
+      "slope_db": 12,
+      "cutoff_hz": 4000
+    }
+  ],
+  "envelopes": {
+    "amp": {
+      "attack_s": 0.12,
+      "decay_s": 1,
+      "sustain": 0.9,
+      "release_s": 0.4
+    },
+    "env1": {
+      "attack_s": 0.005,
+      "decay_s": 0.3,
+      "sustain": 0,
+      "release_s": 0.1
+    }
+  },
+  "lfos": [
+    {
+      "shape": "sine",
+      "rate_hz": 4.8,
+      "fade_in_s": 0.5,
+      "retrigger": true
+    }
+  ],
+  "macros": [
+    {
+      "name": "Vibrato",
+      "value": 0.6
+    }
+  ],
+  "modulation": [
+    {
+      "source": "lfo1",
+      "target": "pitch",
+      "amount": 0.25,
+      "via": "macro1"
+    },
+    {
+      "source": "env1",
+      "target": "osc1.brightness",
+      "amount": 0.35
+    }
+  ],
+  "fx": [
+    {
+      "type": "reverb",
+      "decay_s": 2.5,
+      "mix": 0.25
+    }
+  ],
+  "master": {
+    "level_db": 7.3
+  }
+}
