@@ -16,6 +16,20 @@
    "sha256": "a5ae5f080cced0601603cd7c835c61a12f3d910fa8d712bde7ed34a3123f6d7c"
   },
   {
+   "path": "presets/bells/marimba.json",
+   "category": "bells",
+   "name": "Marimba",
+   "description": "Physical-model wooden bar struck with a soft mallet; a long fundamental for warmth.",
+   "tags": [
+    "marimba",
+    "mallet",
+    "wood",
+    "physical"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "7f14939bbb7fafcf37b41891830c6848974e56dcbf9dfde8567dd87485c4ec98"
+  },
+  {
    "path": "presets/bells/slendro-bells.json",
    "category": "bells",
    "name": "Slendro Bells",
@@ -28,6 +42,34 @@
    ],
    "author": "MomoPewpew",
    "sha256": "474a16c549275a963857c80ebea3dded46106772736278cb71efcf9d1b3f5679"
+  },
+  {
+   "path": "presets/bells/tubular-bells.json",
+   "category": "bells",
+   "name": "Tubular Bells",
+   "description": "Physical-model bell modes struck with a hard hammer; every mode rings for a shimmering, clangy tail.",
+   "tags": [
+    "bells",
+    "chime",
+    "metal",
+    "physical"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "4bb73e71a4a673eb18a7545d4bf145e69770905df2901fc785b00570a52eea27"
+  },
+  {
+   "path": "presets/drums/hand-drum.json",
+   "category": "drums",
+   "name": "Hand Drum",
+   "description": "Physical-model drumhead struck in the centre by a hand: a boomy, pitched hand drum.",
+   "tags": [
+    "drum",
+    "percussion",
+    "hand drum",
+    "physical"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "045186e14f342a2192a49ffdeb4fe1f76a30cf12d9d892483b914b01a2a0f08d"
   },
   {
    "path": "presets/keys/house-chord-stab.json",
@@ -44,6 +86,21 @@
    "sha256": "034a730c8c95aa2e8347c26128fd05f74029912e15a6ba1957ba1fffa4cf5395"
   },
   {
+   "path": "presets/leads/bowed-string.json",
+   "category": "leads",
+   "name": "Bowed String",
+   "description": "Physical-model bowed string with a bright bite and a short bow scratch at each note, and delayed vibrato.",
+   "tags": [
+    "cello",
+    "violin",
+    "bowed",
+    "strings",
+    "physical"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "b2f7e74f1cbdb8e9dae94520764a948fdde65ea1ccb931564847e22b6c1d536f"
+  },
+  {
    "path": "presets/leads/quarter-tone-lead.json",
    "category": "leads",
    "name": "Quarter-Tone Lead",
@@ -56,6 +113,20 @@
    ],
    "author": "MomoPewpew",
    "sha256": "df5fe67a3101bc103087a6e4123e09b8f4dc0f2111742db8dfa5b4442e2bec84"
+  },
+  {
+   "path": "presets/pads/glass-harmonica.json",
+   "category": "pads",
+   "name": "Glass Harmonica",
+   "description": "Physical-model glass modes rubbed by a soft bow: a sustained, eerie ring.",
+   "tags": [
+    "glass",
+    "bowed",
+    "ethereal",
+    "physical"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "6c4ac7c112450dd1e8ee9cd5d61a28fde07f9b6b3a1bbc94bc326fa017762b54"
   },
   {
    "path": "presets/pads/just-organ-pad.json",
@@ -126,6 +197,34 @@
    ],
    "author": "MomoPewpew",
    "sha256": "4a78a3ee747be9851e7cd61a4bd650a236b7d545cb1a20f8f92b11b9e44423bc"
+  },
+  {
+   "path": "presets/plucks/koto-steel.json",
+   "category": "plucks",
+   "name": "Koto Steel",
+   "description": "Bright physical-model steel string plucked hard near its end over a small body, ringing long. Koto, harp, zither.",
+   "tags": [
+    "koto",
+    "harp",
+    "zither",
+    "physical"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "d01b1036cde697ce84a71c7f3d5972a06608f31bbecdfe73403c813bec03dcdb"
+  },
+  {
+   "path": "presets/plucks/nylon-guitar.json",
+   "category": "plucks",
+   "name": "Nylon Guitar",
+   "description": "Physical-model nylon string, plucked by a fingertip, with a wooden body resonance. Best around C3-E4.",
+   "tags": [
+    "guitar",
+    "nylon",
+    "acoustic",
+    "physical"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "4c932d0265d7468d58aaf087046dfb0bead664620796a4021b15e214a9484c0e"
   }
  ]
 }
