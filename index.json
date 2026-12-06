@@ -1,0 +1,131 @@
+{
+ "version": 1,
+ "presets": [
+  {
+   "path": "presets/arps/acid-ladder-arp.json",
+   "category": "arps",
+   "name": "Acid Ladder Arp",
+   "description": "Driven ladder filter squelching on a 2-octave up-down arp in 16ths; hold a chord.",
+   "tags": [
+    "acid",
+    "arp",
+    "ladder",
+    "303"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "5aa5c7ebb58043520326cbb892f6ecf872303866b934bb4b5d249fb7e1c61007"
+  },
+  {
+   "path": "presets/bells/slendro-bells.json",
+   "category": "bells",
+   "name": "Slendro Bells",
+   "description": "Inharmonic FM bells in a 5-note Javanese slendro scale: one octave is 5 keys.",
+   "tags": [
+    "bells",
+    "gamelan",
+    "slendro",
+    "microtonal"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "d14a1120dfaddc802fc69ca9a281b437763f9ae4d7bf2cbb5d6aa4c099a4086a"
+  },
+  {
+   "path": "presets/keys/house-chord-stab.json",
+   "category": "keys",
+   "name": "House Chord Stab",
+   "description": "One key plays a minor 7th (chord memory), chopped into 8ths by the chord arp.",
+   "tags": [
+    "house",
+    "stab",
+    "chord",
+    "arp"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "4946a315aebc9d5bb3fd55da590a80b42a01d50723d7681252b8cd00ce0dc101"
+  },
+  {
+   "path": "presets/leads/quarter-tone-lead.json",
+   "category": "leads",
+   "name": "Quarter-Tone Lead",
+   "description": "24-EDO legato lead: every key a quarter tone, glide and delayed vibrato.",
+   "tags": [
+    "lead",
+    "quarter-tone",
+    "microtonal",
+    "legato"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "8c32fab441ab97dfbd5cdbf066ab89d2d03aff86fc100c62e56cb78c477ad601"
+  },
+  {
+   "path": "presets/pads/just-organ-pad.json",
+   "category": "pads",
+   "name": "Just Organ Pad",
+   "description": "Just intonation from C: pure thirds and fifths, so held chords barely beat.",
+   "tags": [
+    "pad",
+    "organ",
+    "just-intonation",
+    "microtonal"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "0123d1efeb7a82ccc86074871ef0bf40707c3ba08b74edd051b96df481e10ba3"
+  },
+  {
+   "path": "presets/pads/looping-flange-pad.json",
+   "category": "pads",
+   "name": "Looping Flange Pad",
+   "description": "A looping filter envelope pulses under a slow, resonant jet flanger.",
+   "tags": [
+    "pad",
+    "flanger",
+    "rhythmic",
+    "motion"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "dfe0fe84f1006d295436736368f872f2306eef77f923292a6316ad14ae94cafb"
+  },
+  {
+   "path": "presets/pads/phaser-strings.json",
+   "category": "pads",
+   "name": "Phaser Strings",
+   "description": "Wide detuned saws through a slow 8-stage phaser and the stereo widener.",
+   "tags": [
+    "strings",
+    "phaser",
+    "wide",
+    "70s"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "8bb9a2bb2642752af82d6b127f29ea73c5498bfca5d4bd44edaf99f99f7f7852"
+  },
+  {
+   "path": "presets/pads/talking-pad.json",
+   "category": "pads",
+   "name": "Talking Pad",
+   "description": "A vowel filter and a ladder in parallel; slow LFOs move the vowel and the blend, so it talks.",
+   "tags": [
+    "pad",
+    "vowel",
+    "formant",
+    "evolving"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "3650f2d94aef03438aed26e67df0489d3bea102aaa8e627015d170e20668f67a"
+  },
+  {
+   "path": "presets/plucks/comb-string.json",
+   "category": "plucks",
+   "name": "Comb String",
+   "description": "A noise burst ringing a comb filter tuned to the note: a plucked string.",
+   "tags": [
+    "pluck",
+    "string",
+    "comb",
+    "physical"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "f84bca44020fa39a36fa87d5115830fe5648338d574a976cb5e2b3c399e936e8"
+  }
+ ]
+}
