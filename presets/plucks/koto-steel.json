@@ -1,6 +1,6 @@
 {
   "name": "Koto Steel",
-  "description": "Bright physical-model steel string plucked hard near its end over a small body, ringing long. Koto, harp, zither.",
+  "description": "Bright physical-model steel string plucked hard near its end through a zither body, ringing long. Koto, harp, zither.",
   "tags": [
     "koto",
     "harp",
@@ -16,7 +16,9 @@
       "brightness": 0.8,
       "position": 0.14,
       "hardness": 0.85,
-      "level_db": -6
+      "level_db": -6,
+      "body": "zither",
+      "body_mix": 0.8
     }
   ],
   "envelopes": {
@@ -53,23 +55,6 @@
     }
   ],
   "master": {
-    "level_db": -2.9
-  },
-  "filter_routing": "parallel",
-  "filter_mix": 0.35,
-  "filters": [
-    {
-      "type": "lowpass",
-      "slope_db": 12,
-      "cutoff_hz": 9000,
-      "resonance": 0
-    },
-    {
-      "type": "bandpass",
-      "slope_db": 12,
-      "cutoff_hz": 180,
-      "resonance": 0.45,
-      "key_track": 0
-    }
-  ]
+    "level_db": -1.4
+  }
 }

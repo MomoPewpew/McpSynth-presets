@@ -1,6 +1,6 @@
 {
   "name": "Nylon Guitar",
-  "description": "Physical-model nylon string, plucked by a fingertip, with a wooden body resonance. Best around C3-E4.",
+  "description": "Physical-model nylon string plucked by a soft fingertip, through a guitar body (air and top resonances). Best around C3-E4.",
   "tags": [
     "guitar",
     "nylon",
@@ -15,8 +15,10 @@
       "decay_s": 3,
       "brightness": 0.6,
       "position": 0.15,
-      "hardness": 0.5,
-      "level_db": -4
+      "hardness": 0.3,
+      "level_db": -4,
+      "body": "guitar",
+      "body_mix": 0.8
     }
   ],
   "envelopes": {
@@ -67,24 +69,7 @@
       "mix": 0.18
     }
   ],
-  "filter_routing": "parallel",
-  "filter_mix": 0.35,
-  "filters": [
-    {
-      "type": "lowpass",
-      "slope_db": 12,
-      "cutoff_hz": 6000,
-      "resonance": 0
-    },
-    {
-      "type": "bandpass",
-      "slope_db": 12,
-      "cutoff_hz": 220,
-      "resonance": 0.45,
-      "key_track": 0
-    }
-  ],
   "master": {
-    "level_db": 0.4
+    "level_db": 1.9
   }
 }

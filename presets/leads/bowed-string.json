@@ -1,6 +1,6 @@
 {
   "name": "Bowed String",
-  "description": "Physical-model bowed string with a bright bite and a short bow scratch at each note, and delayed vibrato.",
+  "description": "Physical-model bowed string through a violin body, with a bright bite and a short bow scratch at each note, and delayed vibrato.",
   "tags": [
     "cello",
     "violin",
@@ -17,7 +17,10 @@
       "brightness": 0.5,
       "position": 0.12,
       "hardness": 0.2,
-      "level_db": 6
+      "level_db": 6,
+      "body": "violin",
+      "body_mix": 0.6,
+      "body_size": 1.0
     },
     {
       "type": "noise",
@@ -88,6 +91,6 @@
     }
   ],
   "master": {
-    "level_db": 7.3
+    "level_db": 9.8
   }
 }
