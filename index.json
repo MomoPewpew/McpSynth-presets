@@ -101,6 +101,34 @@
    "sha256": "019dff11dd100b2e4bb4344c4a3549b55ba8d5c136fb35426e08780704b591a2"
   },
   {
+   "path": "presets/leads/clarinet.json",
+   "category": "leads",
+   "name": "Clarinet",
+   "description": "Physical-model clarinet: a reed on a closed bore, hollow odd harmonics with a faint warm 2nd. Macros: vibrato depth, tone (bore brightness). Best from D3 to C6.",
+   "tags": [
+    "clarinet",
+    "woodwind",
+    "reed",
+    "physical"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "2fa0649de6fdb6ae3ea413d159ea2d420b0ef3b1f9136c2daa6985b028941a7f"
+  },
+  {
+   "path": "presets/leads/flute.json",
+   "category": "leads",
+   "name": "Flute",
+   "description": "Physical-model flute: an air jet across the embouchure of an open bore, breathy and pure. Macros: vibrato depth, tone (bore brightness). Best from C4 to C7.",
+   "tags": [
+    "flute",
+    "woodwind",
+    "breathy",
+    "physical"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "0981c5a08b9920234a373228f4bd304a118046b3cb2b54568791285cccabdbe4"
+  },
+  {
    "path": "presets/leads/quarter-tone-lead.json",
    "category": "leads",
    "name": "Quarter-Tone Lead",
@@ -113,6 +141,19 @@
    ],
    "author": "MomoPewpew",
    "sha256": "df5fe67a3101bc103087a6e4123e09b8f4dc0f2111742db8dfa5b4442e2bec84"
+  },
+  {
+   "path": "presets/leads/trumpet.json",
+   "category": "leads",
+   "name": "Trumpet",
+   "description": "Physical-model trumpet: buzzing lips locking onto the modes of a brass bore, radiated through a bell. Macros: vibrato depth, buzz (how hard the lips snap: brassier). Best from E3 to C6.",
+   "tags": [
+    "trumpet",
+    "brass",
+    "physical"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "e5d4e5f8b237108853da271259cff9c27858154233b3b2851ca065eccc3d1c5b"
   },
   {
    "path": "presets/leads/violin.json",
