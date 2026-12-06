@@ -1,6 +1,6 @@
 {
   "name": "Grand Piano",
-  "description": "Physical-model grand: a felt hammer on three stiff, slightly detuned strings per key, through a soundboard; fitted to recorded grand-piano notes. Velocity drives the hammer (louder = brighter). Macros: hammer (harder felt), space (room).",
+  "description": "Physical-model grand: a felt hammer on three stiff, slightly detuned strings per key, through a soundboard; fitted to recorded grand-piano notes. Velocity drives the hammer (louder = brighter). Lift keys fast for a short damper, slowly for a lingering release. Macros: hammer (harder felt), space (room).",
   "tags": [
     "piano",
     "keys",
@@ -66,6 +66,11 @@
       "source": "macro2",
       "target": "fx1.mix",
       "amount": 0.35
+    },
+    {
+      "source": "release_velocity",
+      "target": "amp_env.release",
+      "amount": -1.2
     }
   ],
   "fx": [
