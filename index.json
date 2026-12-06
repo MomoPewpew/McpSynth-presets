@@ -115,6 +115,20 @@
    "sha256": "df5fe67a3101bc103087a6e4123e09b8f4dc0f2111742db8dfa5b4442e2bec84"
   },
   {
+   "path": "presets/leads/violin.json",
+   "category": "leads",
+   "name": "Violin",
+   "description": "Physical-model violin: a real friction bow (stick-slip, rosin) near the bridge, through a violin body, with delayed vibrato. Best from C5 up.",
+   "tags": [
+    "violin",
+    "bowed",
+    "strings",
+    "physical"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "38781183511d9f1e46c1636ffccf30f015fe975e32822365ed86dd7790e857bc"
+  },
+  {
    "path": "presets/pads/glass-harmonica.json",
    "category": "pads",
    "name": "Glass Harmonica",
