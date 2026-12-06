@@ -32,13 +32,13 @@
     {
       "type": "comb",
       "cutoff_hz": 261.6,
-      "resonance": 0.95,
+      "resonance": 0.9,
       "key_track": 1
     },
     {
       "type": "lowpass",
       "slope_db": 12,
-      "cutoff_hz": 4500
+      "cutoff_hz": 2250
     }
   ],
   "envelopes": {
@@ -58,5 +58,27 @@
   ],
   "master": {
     "level_db": 1
-  }
+  },
+  "macros": [
+    {
+      "name": "Ring",
+      "value": 0.5
+    },
+    {
+      "name": "Tone",
+      "value": 0.5
+    }
+  ],
+  "modulation": [
+    {
+      "source": "macro1",
+      "target": "filter1.resonance",
+      "amount": 0.1
+    },
+    {
+      "source": "macro2",
+      "target": "filter2.cutoff",
+      "amount": 2
+    }
+  ]
 }

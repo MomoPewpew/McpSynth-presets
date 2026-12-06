@@ -47,7 +47,13 @@
     {
       "source": "env1",
       "target": "filter1.cutoff",
-      "amount": 2
+      "amount": 4,
+      "via": "macro2"
+    },
+    {
+      "source": "macro1",
+      "target": "fx1.feedback",
+      "amount": 0.5
     }
   ],
   "fx": [
@@ -56,13 +62,23 @@
       "rate_hz": 0.1,
       "delay_ms": 2,
       "depth_ms": 3,
-      "feedback": 0.7,
+      "feedback": 0.45,
       "mix": 0.5
     },
     {
       "type": "reverb",
       "decay_s": 4,
       "mix": 0.3
+    }
+  ],
+  "macros": [
+    {
+      "name": "Jet",
+      "value": 0.5
+    },
+    {
+      "name": "Pulse",
+      "value": 0.5
     }
   ]
 }

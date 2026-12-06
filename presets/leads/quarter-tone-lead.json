@@ -51,7 +51,8 @@
     {
       "source": "lfo1",
       "target": "pitch",
-      "amount": 0.12
+      "amount": 0.24,
+      "via": "macro1"
     }
   ],
   "tuning": {
@@ -74,5 +75,11 @@
   ],
   "master": {
     "level_db": 3.5
-  }
+  },
+  "macros": [
+    {
+      "name": "Vibrato",
+      "value": 0.5
+    }
+  ]
 }

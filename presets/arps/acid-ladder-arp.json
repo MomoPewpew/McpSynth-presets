@@ -16,8 +16,8 @@
   "filters": [
     {
       "type": "ladder",
-      "cutoff_hz": 400,
-      "resonance": 0.8,
+      "cutoff_hz": 263.9015821545788,
+      "resonance": 0.65,
       "drive_db": 10
     }
   ],
@@ -44,6 +44,16 @@
       "source": "note_random",
       "target": "filter1.cutoff",
       "amount": 0.4
+    },
+    {
+      "source": "macro1",
+      "target": "filter1.cutoff",
+      "amount": 2
+    },
+    {
+      "source": "macro2",
+      "target": "filter1.resonance",
+      "amount": 0.3
     }
   ],
   "arp": {
@@ -69,5 +79,15 @@
   ],
   "master": {
     "level_db": 1
-  }
+  },
+  "macros": [
+    {
+      "name": "Cutoff",
+      "value": 0.3
+    },
+    {
+      "name": "Squelch",
+      "value": 0.5
+    }
+  ]
 }

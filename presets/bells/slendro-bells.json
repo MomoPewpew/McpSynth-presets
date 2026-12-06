@@ -11,7 +11,7 @@
     {
       "type": "fm",
       "mod_ratio": 3.5,
-      "index": 1.5
+      "index": 0
     },
     {
       "type": "fm",
@@ -44,6 +44,11 @@
       "source": "velocity",
       "target": "osc1.index",
       "amount": 1.5
+    },
+    {
+      "source": "macro1",
+      "target": "osc1.index",
+      "amount": 3
     }
   ],
   "tuning": {
@@ -71,5 +76,11 @@
   ],
   "master": {
     "level_db": -1.5
-  }
+  },
+  "macros": [
+    {
+      "name": "Strike",
+      "value": 0.5
+    }
+  ]
 }
