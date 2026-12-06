@@ -13,7 +13,7 @@
     "303"
    ],
    "author": "MomoPewpew",
-   "sha256": "5aa5c7ebb58043520326cbb892f6ecf872303866b934bb4b5d249fb7e1c61007"
+   "sha256": "a5ae5f080cced0601603cd7c835c61a12f3d910fa8d712bde7ed34a3123f6d7c"
   },
   {
    "path": "presets/bells/slendro-bells.json",
@@ -27,7 +27,7 @@
     "microtonal"
    ],
    "author": "MomoPewpew",
-   "sha256": "d14a1120dfaddc802fc69ca9a281b437763f9ae4d7bf2cbb5d6aa4c099a4086a"
+   "sha256": "474a16c549275a963857c80ebea3dded46106772736278cb71efcf9d1b3f5679"
   },
   {
    "path": "presets/keys/house-chord-stab.json",
@@ -41,7 +41,7 @@
     "arp"
    ],
    "author": "MomoPewpew",
-   "sha256": "4946a315aebc9d5bb3fd55da590a80b42a01d50723d7681252b8cd00ce0dc101"
+   "sha256": "034a730c8c95aa2e8347c26128fd05f74029912e15a6ba1957ba1fffa4cf5395"
   },
   {
    "path": "presets/leads/quarter-tone-lead.json",
@@ -55,7 +55,7 @@
     "legato"
    ],
    "author": "MomoPewpew",
-   "sha256": "8c32fab441ab97dfbd5cdbf066ab89d2d03aff86fc100c62e56cb78c477ad601"
+   "sha256": "df5fe67a3101bc103087a6e4123e09b8f4dc0f2111742db8dfa5b4442e2bec84"
   },
   {
    "path": "presets/pads/just-organ-pad.json",
@@ -69,7 +69,7 @@
     "microtonal"
    ],
    "author": "MomoPewpew",
-   "sha256": "0123d1efeb7a82ccc86074871ef0bf40707c3ba08b74edd051b96df481e10ba3"
+   "sha256": "d81a0bb386b9bb1a6d8f851455e7af5a2e01a9ec21d8af29e774e0530aefc40d"
   },
   {
    "path": "presets/pads/looping-flange-pad.json",
@@ -83,7 +83,7 @@
     "motion"
    ],
    "author": "MomoPewpew",
-   "sha256": "dfe0fe84f1006d295436736368f872f2306eef77f923292a6316ad14ae94cafb"
+   "sha256": "c11f81fbabf5a5ec75f342f7e2a8cde952d3189e001d1d95b7f9239bd8dae245"
   },
   {
    "path": "presets/pads/phaser-strings.json",
@@ -97,7 +97,7 @@
     "70s"
    ],
    "author": "MomoPewpew",
-   "sha256": "8bb9a2bb2642752af82d6b127f29ea73c5498bfca5d4bd44edaf99f99f7f7852"
+   "sha256": "75bf62678540050b283757ca5e21469584b88347083d275d147ff7a5d3e19fa4"
   },
   {
    "path": "presets/pads/talking-pad.json",
@@ -111,7 +111,7 @@
     "evolving"
    ],
    "author": "MomoPewpew",
-   "sha256": "3650f2d94aef03438aed26e67df0489d3bea102aaa8e627015d170e20668f67a"
+   "sha256": "9f99c10bafdad6a403b5e52547b9010826709bb76a2fa99e77b8836e66e573c6"
   },
   {
    "path": "presets/plucks/comb-string.json",
@@ -125,7 +125,7 @@
     "physical"
    ],
    "author": "MomoPewpew",
-   "sha256": "f84bca44020fa39a36fa87d5115830fe5648338d574a976cb5e2b3c399e936e8"
+   "sha256": "4a78a3ee747be9851e7cd61a4bd650a236b7d545cb1a20f8f92b11b9e44423bc"
   }
  ]
 }
