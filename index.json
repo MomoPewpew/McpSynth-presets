@@ -72,6 +72,20 @@
    "sha256": "045186e14f342a2192a49ffdeb4fe1f76a30cf12d9d892483b914b01a2a0f08d"
   },
   {
+   "path": "presets/keys/grand-piano.json",
+   "category": "keys",
+   "name": "Grand Piano",
+   "description": "Physical-model grand: a felt hammer on three stiff, slightly detuned strings per key, through a soundboard; fitted to recorded grand-piano notes. Velocity drives the hammer (louder = brighter). Macros: hammer (harder felt), space (room).",
+   "tags": [
+    "piano",
+    "keys",
+    "acoustic",
+    "physical"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "7d24a9adb4b6fe3388b8f5a244650ebd0db1870835cd8fc25258e0814346390b"
+  },
+  {
    "path": "presets/keys/house-chord-stab.json",
    "category": "keys",
    "name": "House Chord Stab",
