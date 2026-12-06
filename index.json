@@ -170,6 +170,20 @@
    "sha256": "38781183511d9f1e46c1636ffccf30f015fe975e32822365ed86dd7790e857bc"
   },
   {
+   "path": "presets/pads/cloud-pad.json",
+   "category": "pads",
+   "name": "Cloud Pad",
+   "description": "Granular pad: a soft cloud of formant grains drifting through the table, wide and airy. Macros: motion (how far the grains drift), space (reverb).",
+   "tags": [
+    "granular",
+    "pad",
+    "ambient",
+    "airy"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "42ecb49f5b16147a09c3c32782a9718045413ec8d51107de27fb915dca29dd99"
+  },
+  {
    "path": "presets/pads/glass-harmonica.json",
    "category": "pads",
    "name": "Glass Harmonica",
@@ -224,6 +238,20 @@
    ],
    "author": "MomoPewpew",
    "sha256": "75bf62678540050b283757ca5e21469584b88347083d275d147ff7a5d3e19fa4"
+  },
+  {
+   "path": "presets/pads/shimmer.json",
+   "category": "pads",
+   "name": "Shimmer",
+   "description": "Granular shimmer: grains scattered over two octaves but snapped to octaves and fifths, a consonant halo around every chord. Macros: sparkle (more, shorter grains), space (reverb).",
+   "tags": [
+    "granular",
+    "pad",
+    "shimmer",
+    "ambient"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "004127a0c28d0e37239d5f6a9fc2a6574ed64f96c68d85a0e2556e3f6afbf29f"
   },
   {
    "path": "presets/pads/talking-pad.json",
