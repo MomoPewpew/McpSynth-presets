@@ -85,8 +85,8 @@
     },
     {
       "type": "reverb",
-      "decay_s": 4,
-      "mix": 0.3
+      "decay_s": 6,
+      "mix": 0.38
     }
   ],
   "macros": [
