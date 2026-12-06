@@ -89,7 +89,7 @@
    "path": "presets/leads/bowed-string.json",
    "category": "leads",
    "name": "Bowed String",
-   "description": "Physical-model bowed string with a bright bite and a short bow scratch at each note, and delayed vibrato.",
+   "description": "Physical-model bowed string through a violin body, with a bright bite and a short bow scratch at each note, and delayed vibrato.",
    "tags": [
     "cello",
     "violin",
@@ -98,7 +98,7 @@
     "physical"
    ],
    "author": "MomoPewpew",
-   "sha256": "b2f7e74f1cbdb8e9dae94520764a948fdde65ea1ccb931564847e22b6c1d536f"
+   "sha256": "019dff11dd100b2e4bb4344c4a3549b55ba8d5c136fb35426e08780704b591a2"
   },
   {
    "path": "presets/leads/quarter-tone-lead.json",
@@ -202,7 +202,7 @@
    "path": "presets/plucks/koto-steel.json",
    "category": "plucks",
    "name": "Koto Steel",
-   "description": "Bright physical-model steel string plucked hard near its end over a small body, ringing long. Koto, harp, zither.",
+   "description": "Bright physical-model steel string plucked hard near its end through a zither body, ringing long. Koto, harp, zither.",
    "tags": [
     "koto",
     "harp",
@@ -210,13 +210,13 @@
     "physical"
    ],
    "author": "MomoPewpew",
-   "sha256": "d01b1036cde697ce84a71c7f3d5972a06608f31bbecdfe73403c813bec03dcdb"
+   "sha256": "e4ff0ac53b67cfe34321c17f2f8eb7a228174286634b1ec595df915135f3f2be"
   },
   {
    "path": "presets/plucks/nylon-guitar.json",
    "category": "plucks",
    "name": "Nylon Guitar",
-   "description": "Physical-model nylon string, plucked by a fingertip, with a wooden body resonance. Best around C3-E4.",
+   "description": "Physical-model nylon string plucked by a soft fingertip, through a guitar body (air and top resonances). Best around C3-E4.",
    "tags": [
     "guitar",
     "nylon",
@@ -224,7 +224,7 @@
     "physical"
    ],
    "author": "MomoPewpew",
-   "sha256": "4c932d0265d7468d58aaf087046dfb0bead664620796a4021b15e214a9484c0e"
+   "sha256": "4391cf6e4c976498995dfbf3f3bdf055012a33f006d26179b33cfd11df2f48fe"
   }
  ]
 }
