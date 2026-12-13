@@ -572,7 +572,8 @@
             [7.0, -24.0]
           ]
         }
-      ]
+      ],
+      "bow_noise": 0.15
     },
     {
       "type": "physical",
@@ -1137,7 +1138,8 @@
             [7.0, -23.19]
           ]
         }
-      ]
+      ],
+      "bow_noise": 0.15
     }
   ],
   "envelopes": {
@@ -1177,16 +1179,25 @@
       "source": "macro2",
       "target": "fx1.mix",
       "amount": 0.5
+    },
+    {
+      "source": "key",
+      "target": "amp.level",
+      "amount": -3
     }
   ],
   "master": {
-    "level_db": -24
+    "level_db": -21
   },
   "fx": [
     {
       "type": "reverb",
       "decay_s": 2.0,
       "mix": 0.0
+    },
+    {
+      "type": "eq",
+      "high_shelf_db": -4
     }
   ]
 }
