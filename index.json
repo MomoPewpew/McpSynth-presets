@@ -171,6 +171,21 @@
    "sha256": "e5d4e5f8b237108853da271259cff9c27858154233b3b2851ca065eccc3d1c5b"
   },
   {
+   "path": "presets/leads/violin-vibrato.json",
+   "category": "leads",
+   "name": "Violin - Vibrato",
+   "description": "Physical-model solo violin fitted to a recorded one (VSCO-2-CE, arco vibrato): a bowed string per side, each with that microphone's own tone curve and loudness per key. Macros: Vibrato (depth), Space (room).",
+   "tags": [
+    "violin",
+    "bowed",
+    "strings",
+    "physical",
+    "matched"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "fc439b75836999fc6b2bc52f42c0107b8b9aee5ec6a9f2be544cf80dbdcb5047"
+  },
+  {
    "path": "presets/leads/violin.json",
    "category": "leads",
    "name": "Violin",
