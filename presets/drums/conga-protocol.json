@@ -1,0 +1,240 @@
+{
+  "name": "Conga Protocol",
+  "description": "Electronic conga you can play as a melody; hit hard for the slap. Play: C3-C5.",
+  "tags": [
+    "drum",
+    "conga",
+    "percussion",
+    "pitched"
+  ],
+  "envelopes": {
+    "amp": {
+      "attack_curve": 0.0,
+      "attack_s": 0.0005,
+      "decay_s": 0.13933,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.12,
+      "sustain": 0.0
+    },
+    "env1": {
+      "attack_curve": 0.0,
+      "attack_s": 0.0005,
+      "decay_s": 0.03,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.02,
+      "sustain": 0.0
+    }
+  },
+  "filter_mix": 0.5,
+  "filter_routing": "series",
+  "filters": [
+    {
+      "cutoff_hz": 2600.0,
+      "drive_db": 0.0,
+      "fm_amount": 1.0,
+      "key_track": 0.0,
+      "resonance": 0.1,
+      "slope_db": 12,
+      "type": "lowpass",
+      "vowel": 0.0
+    }
+  ],
+  "fx": [
+    {
+      "damping_hz": 6000.0,
+      "decay_s": 0.8,
+      "mix": 0.0,
+      "predelay_ms": 20.0,
+      "shimmer": 0.0,
+      "shimmer_semitones": 12.0,
+      "size": 0.4,
+      "type": "reverb",
+      "width": 1.0
+    },
+    {
+      "attack_ms": 0.1,
+      "knee_db": 0.0,
+      "makeup_db": 0.0,
+      "mix": 1.0,
+      "mode": "limiter",
+      "ratio": 4.0,
+      "release_ms": 90.0,
+      "sidechain": false,
+      "threshold_db": -3.2,
+      "type": "compressor"
+    }
+  ],
+  "lfos": [],
+  "macros": [
+    {
+      "name": "Slap",
+      "value": 0.45
+    },
+    {
+      "name": "Length",
+      "value": 0.45
+    },
+    {
+      "name": "Patio",
+      "value": 0.35
+    }
+  ],
+  "master": {
+    "level_db": -0.9,
+    "velocity_sensitivity": 0.6,
+    "width": 1.0
+  },
+  "modulation": [
+    {
+      "amount": 3.0,
+      "quantize": false,
+      "source": "env1",
+      "target": "pitch"
+    },
+    {
+      "amount": 18.0,
+      "curve": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.75,
+          0.0
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "quantize": false,
+      "source": "velocity",
+      "target": "osc3.level"
+    },
+    {
+      "amount": 1.2,
+      "quantize": false,
+      "source": "velocity",
+      "target": "osc2.index"
+    },
+    {
+      "amount": -0.4,
+      "quantize": false,
+      "source": "key",
+      "target": "amp_env.decay"
+    },
+    {
+      "amount": 0.08,
+      "quantize": false,
+      "source": "note_random",
+      "target": "pitch"
+    },
+    {
+      "amount": 16.0,
+      "quantize": false,
+      "source": "macro1",
+      "target": "osc3.level"
+    },
+    {
+      "amount": 10.0,
+      "quantize": false,
+      "source": "macro1",
+      "target": "osc2.level"
+    },
+    {
+      "amount": 2.0,
+      "quantize": false,
+      "source": "macro2",
+      "target": "amp_env.decay"
+    },
+    {
+      "amount": 0.48571,
+      "quantize": false,
+      "source": "macro3",
+      "target": "fx1.mix"
+    }
+  ],
+  "oscillators": [
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -3.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": false,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "sine"
+    },
+    {
+      "amp_env": {
+        "attack_curve": 0.0,
+        "attack_s": 0.0005,
+        "decay_s": 0.09,
+        "delay_s": 0.0,
+        "hold_s": 0.0,
+        "loop": false,
+        "release_s": 0.05,
+        "sustain": 0.0
+      },
+      "audible": true,
+      "carrier_ratio": 1.0,
+      "cents": 0.0,
+      "feedback": 0.0,
+      "fm_amount": 1.0,
+      "index": 0.6,
+      "level_db": -16.5,
+      "mod_fixed_hz": 0.0,
+      "mod_ratio": 1.59,
+      "pan": 0.0,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "type": "fm",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      }
+    },
+    {
+      "amp_env": {
+        "attack_curve": 0.0,
+        "attack_s": 0.0005,
+        "decay_s": 0.02,
+        "delay_s": 0.0,
+        "hold_s": 0.0,
+        "loop": false,
+        "release_s": 0.01,
+        "sustain": 0.0
+      },
+      "color": "pink",
+      "level_db": -37.2,
+      "pan": 0.0,
+      "stereo": true,
+      "type": "noise"
+    }
+  ],
+  "schema": "mcpsynth/0.1",
+  "seed": 373,
+  "voice": {
+    "bend_range": 2.0,
+    "chord": [],
+    "glide_mode": "legato",
+    "glide_s": 0.0,
+    "mode": "poly",
+    "mpe_bend_range": 48.0
+  },
+  "wavetables": []
+}

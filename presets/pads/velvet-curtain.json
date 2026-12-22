@@ -1,0 +1,196 @@
+{
+  "name": "Velvet Curtain",
+  "description": "Soft FM pad with no filter at all: the overtones themselves open and close like a curtain. Play: C2-C5.",
+  "tags": [
+    "pad",
+    "fm",
+    "soft",
+    "90s"
+  ],
+  "envelopes": {
+    "amp": {
+      "attack_curve": 0.0,
+      "attack_s": 0.7,
+      "decay_s": 1.0,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 2.2,
+      "sustain": 0.9
+    },
+    "env1": {
+      "attack_curve": 0.0,
+      "attack_s": 2.5,
+      "decay_s": 2.0,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 2.0,
+      "sustain": 0.6
+    }
+  },
+  "filter_mix": 0.5,
+  "filter_routing": "series",
+  "filters": [],
+  "fx": [
+    {
+      "delay_ms": 12.0,
+      "depth_ms": 3.0,
+      "mix": 0.35,
+      "rate_hz": 0.3,
+      "type": "chorus",
+      "voices": 2
+    },
+    {
+      "damping_hz": 6000.0,
+      "decay_s": 4.0,
+      "mix": 0.04,
+      "predelay_ms": 20.0,
+      "shimmer": 0.0,
+      "shimmer_semitones": 12.0,
+      "size": 0.7,
+      "type": "reverb",
+      "width": 1.0
+    }
+  ],
+  "lfos": [
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.0,
+      "rate_hz": 0.12,
+      "retrigger": false,
+      "shape": "sine"
+    },
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.0,
+      "rate_hz": 0.19,
+      "retrigger": false,
+      "shape": "triangle"
+    }
+  ],
+  "macros": [
+    {
+      "name": "Curtain",
+      "value": 0.35
+    },
+    {
+      "name": "Octave",
+      "value": 0.5
+    },
+    {
+      "name": "Space",
+      "value": 0.4
+    }
+  ],
+  "master": {
+    "level_db": -7.1,
+    "velocity_sensitivity": 0.3,
+    "width": 1.0
+  },
+  "modulation": [
+    {
+      "amount": 0.5,
+      "quantize": false,
+      "source": "lfo1",
+      "target": "osc1.index"
+    },
+    {
+      "amount": 0.4,
+      "quantize": false,
+      "source": "lfo2",
+      "target": "osc2.index"
+    },
+    {
+      "amount": 0.7,
+      "quantize": false,
+      "source": "env1",
+      "target": "osc1.index"
+    },
+    {
+      "amount": 2.0,
+      "quantize": false,
+      "source": "mod_wheel",
+      "target": "osc1.index"
+    },
+    {
+      "amount": 2.0,
+      "quantize": false,
+      "source": "macro1",
+      "target": "osc1.index"
+    },
+    {
+      "amount": 1.2,
+      "quantize": false,
+      "source": "macro1",
+      "target": "osc2.index"
+    },
+    {
+      "amount": 16.0,
+      "quantize": false,
+      "source": "macro2",
+      "target": "osc2.level"
+    },
+    {
+      "amount": 0.55,
+      "quantize": false,
+      "source": "macro3",
+      "target": "fx2.mix"
+    }
+  ],
+  "oscillators": [
+    {
+      "audible": true,
+      "carrier_ratio": 1.0,
+      "cents": 0.0,
+      "feedback": 0.0,
+      "fm_amount": 1.0,
+      "index": 0.2,
+      "level_db": -8.0,
+      "mod_fixed_hz": 0.0,
+      "mod_ratio": 1.0,
+      "pan": 0.0,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "type": "fm",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.9,
+        "voices": 3
+      }
+    },
+    {
+      "audible": true,
+      "carrier_ratio": 1.0,
+      "cents": 0.0,
+      "feedback": 0.0,
+      "fm_amount": 1.0,
+      "index": 0.08,
+      "level_db": -20.0,
+      "mod_fixed_hz": 0.0,
+      "mod_ratio": 2.0,
+      "pan": 0.0,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 12.0,
+      "type": "fm",
+      "unison": {
+        "detune_cents": 8.0,
+        "spread": 1.0,
+        "voices": 2
+      }
+    }
+  ],
+  "schema": "mcpsynth/0.1",
+  "seed": 391,
+  "voice": {
+    "bend_range": 2.0,
+    "chord": [],
+    "glide_mode": "legato",
+    "glide_s": 0.0,
+    "mode": "poly",
+    "mpe_bend_range": 48.0
+  },
+  "wavetables": []
+}

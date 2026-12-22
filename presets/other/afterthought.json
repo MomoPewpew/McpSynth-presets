@@ -1,0 +1,236 @@
+{
+  "name": "Afterthought",
+  "description": "The note you let go of matters: releasing a key plays a soft answer an octave up, louder the faster you lift. Play: C3-C5, short notes; lift quickly or slowly.",
+  "tags": [
+    "release velocity",
+    "performance",
+    "keys",
+    "unusual"
+  ],
+  "envelopes": {
+    "amp": {
+      "attack_curve": 0.0,
+      "attack_s": 0.003,
+      "decay_s": 0.8,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 1.4,
+      "sustain": 0.5
+    },
+    "env1": {
+      "attack_curve": 0.0,
+      "attack_s": 0.001,
+      "decay_s": 0.001,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.9,
+      "sustain": 1.0
+    },
+    "env2": {
+      "attack_curve": 0.0,
+      "attack_s": 0.001,
+      "decay_s": 0.001,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.001,
+      "sustain": 1.0
+    }
+  },
+  "filter_mix": 0.5,
+  "filter_routing": "series",
+  "filters": [
+    {
+      "cutoff_hz": 1611.1,
+      "drive_db": 0.0,
+      "fm_amount": 1.0,
+      "key_track": 0.0,
+      "resonance": 0.1,
+      "slope_db": 12,
+      "type": "lowpass",
+      "vowel": 0.0
+    }
+  ],
+  "fx": [
+    {
+      "feedback": 0.35,
+      "mix": 0.0,
+      "ping_pong": true,
+      "sync": "1/4",
+      "time_s": 0.375,
+      "tone_hz": 3000.0,
+      "type": "delay"
+    },
+    {
+      "damping_hz": 6000.0,
+      "decay_s": 2.8,
+      "mix": 0.0,
+      "predelay_ms": 20.0,
+      "shimmer": 0.0,
+      "shimmer_semitones": 12.0,
+      "size": 0.7,
+      "type": "reverb",
+      "width": 1.0
+    },
+    {
+      "attack_ms": 0.1,
+      "knee_db": 0.0,
+      "makeup_db": 0.0,
+      "mix": 1.0,
+      "mode": "limiter",
+      "ratio": 4.0,
+      "release_ms": 90.0,
+      "sidechain": false,
+      "threshold_db": -9.0,
+      "type": "compressor"
+    }
+  ],
+  "lfos": [],
+  "macros": [
+    {
+      "name": "Answer",
+      "value": 0.5
+    },
+    {
+      "name": "Tone",
+      "value": 0.45
+    },
+    {
+      "name": "Memory",
+      "value": 0.45
+    }
+  ],
+  "master": {
+    "level_db": 2.4,
+    "velocity_sensitivity": 0.5,
+    "width": 1.0
+  },
+  "modulation": [
+    {
+      "amount": -30.0,
+      "quantize": false,
+      "source": "env2",
+      "target": "osc2.level"
+    },
+    {
+      "amount": -20.0,
+      "quantize": false,
+      "source": "env2",
+      "target": "osc3.level"
+    },
+    {
+      "amount": 8.0,
+      "quantize": false,
+      "source": "release_velocity",
+      "target": "osc2.level"
+    },
+    {
+      "amount": 12.0,
+      "quantize": false,
+      "source": "env2",
+      "target": "osc1.level"
+    },
+    {
+      "amount": 16.0,
+      "quantize": false,
+      "source": "macro1",
+      "target": "osc2.level"
+    },
+    {
+      "amount": 16.0,
+      "quantize": false,
+      "source": "macro1",
+      "target": "osc3.level"
+    },
+    {
+      "amount": 2.2,
+      "quantize": false,
+      "source": "macro2",
+      "target": "filter1.cutoff"
+    },
+    {
+      "amount": 0.35556,
+      "quantize": false,
+      "source": "macro3",
+      "target": "fx1.mix"
+    },
+    {
+      "amount": 0.4,
+      "quantize": false,
+      "source": "macro3",
+      "target": "fx2.mix"
+    }
+  ],
+  "oscillators": [
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -17.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "triangle"
+    },
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -15.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 12.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "sine"
+    },
+    {
+      "audible": true,
+      "carrier_ratio": 1.0,
+      "cents": 0.0,
+      "feedback": 0.0,
+      "fm_amount": 1.0,
+      "index": 0.4,
+      "level_db": -24.0,
+      "mod_fixed_hz": 0.0,
+      "mod_ratio": 3.0,
+      "pan": 0.0,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 12.0,
+      "type": "fm",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      }
+    }
+  ],
+  "schema": "mcpsynth/0.1",
+  "seed": 272,
+  "voice": {
+    "bend_range": 2.0,
+    "chord": [],
+    "glide_mode": "legato",
+    "glide_s": 0.0,
+    "mode": "poly",
+    "mpe_bend_range": 48.0
+  },
+  "wavetables": []
+}

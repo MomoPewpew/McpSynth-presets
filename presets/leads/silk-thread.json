@@ -1,0 +1,214 @@
+{
+  "name": "Silk Thread",
+  "description": "Made for pressure and slide: soft as a flute at rest, it swells, brightens and grows an octave under your fingers. Play: aftertouch, mod wheel or an MPE controller.",
+  "tags": [
+    "lead",
+    "mpe",
+    "expressive",
+    "aftertouch"
+  ],
+  "envelopes": {
+    "amp": {
+      "attack_curve": 0.0,
+      "attack_s": 0.06,
+      "decay_s": 0.4,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.35,
+      "sustain": 0.6
+    }
+  },
+  "filter_mix": 0.5,
+  "filter_routing": "series",
+  "filters": [
+    {
+      "cutoff_hz": 1492.3,
+      "drive_db": 0.0,
+      "fm_amount": 1.0,
+      "key_track": 0.5,
+      "resonance": 0.12,
+      "slope_db": 12,
+      "type": "lowpass",
+      "vowel": 0.0
+    }
+  ],
+  "fx": [
+    {
+      "damping_hz": 6000.0,
+      "decay_s": 3.2,
+      "mix": 0.0,
+      "predelay_ms": 30.0,
+      "shimmer": 0.0,
+      "shimmer_semitones": 12.0,
+      "size": 0.7,
+      "type": "reverb",
+      "width": 1.0
+    },
+    {
+      "attack_ms": 0.1,
+      "knee_db": 0.0,
+      "makeup_db": 0.0,
+      "mix": 1.0,
+      "mode": "limiter",
+      "ratio": 4.0,
+      "release_ms": 90.0,
+      "sidechain": false,
+      "threshold_db": -4.8,
+      "type": "compressor"
+    }
+  ],
+  "lfos": [
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.0,
+      "rate_hz": 4.6,
+      "retrigger": false,
+      "shape": "sine"
+    }
+  ],
+  "macros": [
+    {
+      "name": "Brightness",
+      "value": 0.35
+    },
+    {
+      "name": "Air",
+      "value": 0.3
+    },
+    {
+      "name": "Space",
+      "value": 0.4
+    }
+  ],
+  "master": {
+    "level_db": -3.9,
+    "velocity_sensitivity": 0.4,
+    "width": 1.0
+  },
+  "modulation": [
+    {
+      "amount": 7.0,
+      "quantize": false,
+      "source": "aftertouch",
+      "target": "amp.level"
+    },
+    {
+      "amount": 1.6,
+      "quantize": false,
+      "source": "aftertouch",
+      "target": "filter1.cutoff"
+    },
+    {
+      "amount": 0.55,
+      "quantize": false,
+      "source": "slide",
+      "target": "osc1.position"
+    },
+    {
+      "amount": 16.0,
+      "quantize": false,
+      "source": "slide",
+      "target": "osc2.level"
+    },
+    {
+      "amount": 12.0,
+      "quantize": false,
+      "source": "aftertouch",
+      "target": "osc3.level"
+    },
+    {
+      "amount": 0.22,
+      "quantize": false,
+      "source": "lfo1",
+      "target": "pitch",
+      "via": "mod_wheel"
+    },
+    {
+      "amount": -1.0,
+      "quantize": false,
+      "source": "release_velocity",
+      "target": "amp_env.release"
+    },
+    {
+      "amount": 0.34286,
+      "quantize": false,
+      "source": "macro1",
+      "target": "osc1.position"
+    },
+    {
+      "amount": 1.6,
+      "quantize": false,
+      "source": "macro1",
+      "target": "filter1.cutoff"
+    },
+    {
+      "amount": 22.0,
+      "quantize": false,
+      "source": "macro2",
+      "target": "osc3.level"
+    },
+    {
+      "amount": 0.55,
+      "quantize": false,
+      "source": "macro3",
+      "target": "fx1.mix"
+    }
+  ],
+  "oscillators": [
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -5.0,
+      "pan": 0.0,
+      "position": 0.0,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "table": "harmonic_sweep",
+      "type": "wavetable",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      }
+    },
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -30.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 12.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "triangle"
+    },
+    {
+      "color": "pink",
+      "level_db": -44.6,
+      "pan": 0.0,
+      "stereo": true,
+      "type": "noise"
+    }
+  ],
+  "schema": "mcpsynth/0.1",
+  "seed": 38,
+  "voice": {
+    "bend_range": 2.0,
+    "chord": [],
+    "glide_mode": "legato",
+    "glide_s": 0.0,
+    "mode": "poly",
+    "mpe_bend_range": 48.0
+  },
+  "wavetables": []
+}

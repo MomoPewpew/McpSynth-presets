@@ -1,0 +1,206 @@
+{
+  "name": "Berlin Loom",
+  "description": "Half an hour in 1975: a dry sequence, a slow hand on the filter and tape echoes filling the gaps. Play: hold low chords for a long time.",
+  "tags": [
+    "arp",
+    "berlin school",
+    "analog",
+    "hypnotic"
+  ],
+  "arp": {
+    "gate": 0.4,
+    "mode": "up",
+    "octaves": 2,
+    "rate": "1/16"
+  },
+  "envelopes": {
+    "amp": {
+      "attack_curve": 0.0,
+      "attack_s": 0.002,
+      "decay_s": 0.17,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.07,
+      "sustain": 0.05
+    },
+    "env1": {
+      "attack_curve": 0.0,
+      "attack_s": 0.001,
+      "decay_s": 0.11,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.05,
+      "sustain": 0.0
+    }
+  },
+  "filter_mix": 0.5,
+  "filter_routing": "series",
+  "filters": [
+    {
+      "cutoff_hz": 164.76,
+      "drive_db": 0.0,
+      "fm_amount": 1.0,
+      "key_track": 0.25,
+      "resonance": 0.45,
+      "slope_db": 24,
+      "type": "ladder",
+      "vowel": 0.0
+    }
+  ],
+  "fx": [
+    {
+      "feedback": 0.28,
+      "mix": 0.005,
+      "ping_pong": true,
+      "sync": "3/16",
+      "time_s": 0.375,
+      "tone_hz": 2800.0,
+      "type": "delay"
+    },
+    {
+      "center_hz": 700.0,
+      "depth": 0.7,
+      "feedback": 0.4,
+      "mix": 0.25,
+      "rate_hz": 0.08,
+      "stages": 6,
+      "type": "phaser"
+    },
+    {
+      "damping_hz": 6000.0,
+      "decay_s": 2.2,
+      "mix": 0.12,
+      "predelay_ms": 20.0,
+      "shimmer": 0.0,
+      "shimmer_semitones": 12.0,
+      "size": 0.7,
+      "type": "reverb",
+      "width": 1.0
+    }
+  ],
+  "lfos": [
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.0,
+      "rate_hz": 0.035,
+      "retrigger": false,
+      "shape": "sine"
+    },
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.0,
+      "rate_hz": 0.21,
+      "retrigger": false,
+      "shape": "sine"
+    }
+  ],
+  "macros": [
+    {
+      "name": "Drift",
+      "value": 0.5
+    },
+    {
+      "name": "Cutoff",
+      "value": 0.45
+    },
+    {
+      "name": "Tape",
+      "value": 0.5
+    }
+  ],
+  "master": {
+    "level_db": 9.2,
+    "velocity_sensitivity": 0.2,
+    "width": 1.0
+  },
+  "modulation": [
+    {
+      "amount": 1.6,
+      "quantize": false,
+      "source": "env1",
+      "target": "filter1.cutoff"
+    },
+    {
+      "amount": 0.2,
+      "quantize": false,
+      "source": "lfo2",
+      "target": "osc2.pulse_width"
+    },
+    {
+      "amount": 2.2,
+      "quantize": false,
+      "source": "lfo1",
+      "target": "filter1.cutoff",
+      "via": "macro1"
+    },
+    {
+      "amount": 3.0,
+      "quantize": false,
+      "source": "macro2",
+      "target": "filter1.cutoff"
+    },
+    {
+      "amount": 0.55,
+      "quantize": false,
+      "source": "macro3",
+      "target": "fx1.mix"
+    },
+    {
+      "amount": 0.4,
+      "quantize": false,
+      "source": "macro3",
+      "target": "fx1.feedback"
+    }
+  ],
+  "oscillators": [
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -8.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "saw"
+    },
+    {
+      "audible": true,
+      "cents": 8.0,
+      "fm_amount": 1.0,
+      "level_db": -11.0,
+      "pan": 0.0,
+      "pulse_width": 0.35,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "pulse"
+    }
+  ],
+  "schema": "mcpsynth/0.1",
+  "seed": 46,
+  "voice": {
+    "bend_range": 2.0,
+    "chord": [],
+    "glide_mode": "legato",
+    "glide_s": 0.0,
+    "mode": "poly",
+    "mpe_bend_range": 48.0
+  },
+  "wavetables": []
+}

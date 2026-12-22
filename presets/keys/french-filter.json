@@ -1,0 +1,201 @@
+{
+  "name": "French Filter",
+  "description": "Hold a chord and it chops itself into offbeat eighths behind a resonant phaser sweep: filter-house loop in a box. Play: hold C3-C5 chords.",
+  "tags": [
+    "stab",
+    "french house",
+    "arp chord",
+    "phaser"
+  ],
+  "arp": {
+    "gate": 0.6,
+    "mode": "chord",
+    "octaves": 1,
+    "rate": "1/8"
+  },
+  "envelopes": {
+    "amp": {
+      "attack_curve": 0.0,
+      "attack_s": 0.002,
+      "decay_s": 0.12,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.06,
+      "sustain": 0.5
+    },
+    "env1": {
+      "attack_curve": 0.0,
+      "attack_s": 0.001,
+      "decay_s": 0.09,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.05,
+      "sustain": 0.0
+    }
+  },
+  "filter_mix": 0.5,
+  "filter_routing": "series",
+  "filters": [
+    {
+      "cutoff_hz": 292.8,
+      "drive_db": 0.0,
+      "fm_amount": 1.0,
+      "key_track": 0.0,
+      "resonance": 0.45,
+      "slope_db": 24,
+      "type": "ladder",
+      "vowel": 0.0
+    }
+  ],
+  "fx": [
+    {
+      "center_hz": 700.0,
+      "depth": 0.7,
+      "feedback": 0.5,
+      "mix": 0.4,
+      "rate_hz": 0.3,
+      "stages": 8,
+      "sync": "4/1",
+      "type": "phaser"
+    },
+    {
+      "bits": 8,
+      "drive_db": 6.0,
+      "mix": 0.5,
+      "mode": "soft",
+      "output_db": -2.0,
+      "type": "distortion"
+    },
+    {
+      "attack_ms": 8.0,
+      "knee_db": 6.0,
+      "makeup_db": 3.0,
+      "mix": 1.0,
+      "mode": "compressor",
+      "ratio": 6.0,
+      "release_ms": 120.0,
+      "sidechain": false,
+      "threshold_db": -16.0,
+      "type": "compressor"
+    },
+    {
+      "attack_ms": 0.1,
+      "knee_db": 0.0,
+      "makeup_db": 0.0,
+      "mix": 1.0,
+      "mode": "limiter",
+      "ratio": 4.0,
+      "release_ms": 90.0,
+      "sidechain": false,
+      "threshold_db": -4.9,
+      "type": "compressor"
+    }
+  ],
+  "lfos": [
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.75,
+      "rate_hz": 1.0,
+      "retrigger": false,
+      "shape": "triangle",
+      "sync": "8/1"
+    }
+  ],
+  "macros": [
+    {
+      "name": "Filter",
+      "value": 0.45
+    },
+    {
+      "name": "Auto",
+      "value": 0.5
+    },
+    {
+      "name": "Squash",
+      "value": 0.5
+    }
+  ],
+  "master": {
+    "level_db": 3.3,
+    "velocity_sensitivity": 0.1,
+    "width": 1.0
+  },
+  "modulation": [
+    {
+      "amount": 1.0,
+      "quantize": false,
+      "source": "env1",
+      "target": "filter1.cutoff"
+    },
+    {
+      "amount": 3.6,
+      "quantize": false,
+      "source": "macro1",
+      "target": "filter1.cutoff"
+    },
+    {
+      "amount": 2.0,
+      "quantize": false,
+      "source": "lfo1",
+      "target": "filter1.cutoff",
+      "via": "macro2"
+    },
+    {
+      "amount": -16.0,
+      "quantize": false,
+      "source": "macro3",
+      "target": "fx3.threshold"
+    }
+  ],
+  "oscillators": [
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -10.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 14.0,
+        "spread": 0.8,
+        "voices": 3
+      },
+      "wave": "saw"
+    },
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -14.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 12.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "saw"
+    }
+  ],
+  "schema": "mcpsynth/0.1",
+  "seed": 247,
+  "voice": {
+    "bend_range": 2.0,
+    "chord": [],
+    "glide_mode": "legato",
+    "glide_s": 0.0,
+    "mode": "poly",
+    "mpe_bend_range": 48.0
+  },
+  "wavetables": []
+}

@@ -1,0 +1,221 @@
+{
+  "name": "Deep Lounge Ninth",
+  "description": "Soft, smoky minor-ninth chords with a filter that barely opens its eyes. Play: one key, C2-C4.",
+  "tags": [
+    "stab",
+    "deep house",
+    "chord memory",
+    "warm"
+  ],
+  "envelopes": {
+    "amp": {
+      "attack_curve": 0.0,
+      "attack_s": 0.003,
+      "decay_s": 0.37512,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.3,
+      "sustain": 0.15
+    },
+    "env1": {
+      "attack_curve": 0.0,
+      "attack_s": 0.004,
+      "decay_s": 0.3,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.2,
+      "sustain": 0.0
+    }
+  },
+  "filter_mix": 0.5,
+  "filter_routing": "series",
+  "filters": [
+    {
+      "cutoff_hz": 340.43,
+      "drive_db": 0.0,
+      "fm_amount": 1.0,
+      "key_track": 0.0,
+      "resonance": 0.2,
+      "slope_db": 24,
+      "type": "lowpass",
+      "vowel": 0.0
+    }
+  ],
+  "fx": [
+    {
+      "delay_ms": 12.0,
+      "depth_ms": 3.0,
+      "mix": 0.25,
+      "rate_hz": 0.4,
+      "type": "chorus",
+      "voices": 2
+    },
+    {
+      "feedback": 0.35,
+      "mix": 0.0,
+      "ping_pong": true,
+      "sync": "1/8d",
+      "time_s": 0.375,
+      "tone_hz": 2000.0,
+      "type": "delay"
+    },
+    {
+      "damping_hz": 6000.0,
+      "decay_s": 1.8,
+      "mix": 0.0175,
+      "predelay_ms": 20.0,
+      "shimmer": 0.0,
+      "shimmer_semitones": 12.0,
+      "size": 0.7,
+      "type": "reverb",
+      "width": 1.0
+    },
+    {
+      "attack_ms": 0.1,
+      "knee_db": 0.0,
+      "makeup_db": 0.0,
+      "mix": 1.0,
+      "mode": "limiter",
+      "ratio": 4.0,
+      "release_ms": 90.0,
+      "sidechain": false,
+      "threshold_db": -2.9,
+      "type": "compressor"
+    }
+  ],
+  "lfos": [
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.0,
+      "rate_hz": 0.2,
+      "retrigger": false,
+      "shape": "sine"
+    }
+  ],
+  "macros": [
+    {
+      "name": "Eyes",
+      "value": 0.4
+    },
+    {
+      "name": "Length",
+      "value": 0.45
+    },
+    {
+      "name": "Smoke",
+      "value": 0.35
+    }
+  ],
+  "master": {
+    "level_db": -0.8,
+    "velocity_sensitivity": 0.4,
+    "width": 1.0
+  },
+  "modulation": [
+    {
+      "amount": 1.1,
+      "quantize": false,
+      "source": "env1",
+      "target": "filter1.cutoff"
+    },
+    {
+      "amount": 0.8,
+      "quantize": false,
+      "source": "velocity",
+      "target": "filter1.cutoff"
+    },
+    {
+      "amount": 0.2,
+      "quantize": false,
+      "source": "lfo1",
+      "target": "filter1.cutoff"
+    },
+    {
+      "amount": 1.0,
+      "quantize": false,
+      "source": "note_random",
+      "target": "amp.level"
+    },
+    {
+      "amount": 2.6,
+      "quantize": false,
+      "source": "macro1",
+      "target": "filter1.cutoff"
+    },
+    {
+      "amount": 2.0,
+      "quantize": false,
+      "source": "macro2",
+      "target": "amp_env.decay"
+    },
+    {
+      "amount": 0.37143,
+      "quantize": false,
+      "source": "macro3",
+      "target": "fx2.mix"
+    },
+    {
+      "amount": 0.35,
+      "quantize": false,
+      "source": "macro3",
+      "target": "fx3.mix"
+    }
+  ],
+  "oscillators": [
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -13.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "saw"
+    },
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -11.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "triangle"
+    }
+  ],
+  "schema": "mcpsynth/0.1",
+  "seed": 580,
+  "voice": {
+    "bend_range": 2.0,
+    "chord": [
+      0,
+      7,
+      10,
+      14,
+      15
+    ],
+    "glide_mode": "legato",
+    "glide_s": 0.0,
+    "mode": "poly",
+    "mpe_bend_range": 48.0
+  },
+  "wavetables": []
+}

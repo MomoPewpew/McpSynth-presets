@@ -1,0 +1,193 @@
+{
+  "name": "Voltage Sag",
+  "description": "An analog bass whose power supply can't keep up: every note dips flat and recovers, and hard notes dip deeper. Play: C1-C3.",
+  "tags": [
+    "bass",
+    "analog",
+    "unstable",
+    "character"
+  ],
+  "envelopes": {
+    "amp": {
+      "attack_curve": 0.0,
+      "attack_s": 0.002,
+      "decay_s": 0.6,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.08,
+      "sustain": 0.8
+    },
+    "env1": {
+      "attack_curve": 0.0,
+      "attack_s": 0.001,
+      "decay_s": 0.14,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.08,
+      "sustain": 0.0
+    },
+    "env2": {
+      "attack_curve": 0.5,
+      "attack_s": 0.02,
+      "decay_s": 0.3,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.2,
+      "sustain": 0.0
+    }
+  },
+  "filter_mix": 0.5,
+  "filter_routing": "series",
+  "filters": [
+    {
+      "cutoff_hz": 284.29,
+      "drive_db": 1.6,
+      "fm_amount": 1.0,
+      "key_track": 0.0,
+      "resonance": 0.3,
+      "slope_db": 24,
+      "type": "ladder",
+      "vowel": 0.0
+    }
+  ],
+  "fx": [
+    {
+      "attack_ms": 15.0,
+      "knee_db": 6.0,
+      "makeup_db": 2.0,
+      "mix": 1.0,
+      "mode": "compressor",
+      "ratio": 3.0,
+      "release_ms": 150.0,
+      "sidechain": false,
+      "threshold_db": -18.0,
+      "type": "compressor"
+    }
+  ],
+  "lfos": [
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.0,
+      "rate_hz": 0.7,
+      "retrigger": false,
+      "shape": "smooth_random"
+    }
+  ],
+  "macros": [
+    {
+      "name": "Sag",
+      "value": 0.4
+    },
+    {
+      "name": "Voltage",
+      "value": 0.5
+    },
+    {
+      "name": "Load",
+      "value": 0.4
+    }
+  ],
+  "master": {
+    "level_db": -2.8,
+    "velocity_sensitivity": 0.3,
+    "width": 1.0
+  },
+  "modulation": [
+    {
+      "amount": -0.7,
+      "quantize": false,
+      "source": "env2",
+      "target": "pitch",
+      "via": "velocity"
+    },
+    {
+      "amount": 1.6,
+      "quantize": false,
+      "source": "env1",
+      "target": "filter1.cutoff"
+    },
+    {
+      "amount": 0.12,
+      "quantize": false,
+      "source": "lfo1",
+      "target": "osc2.pitch"
+    },
+    {
+      "amount": 8.0,
+      "quantize": false,
+      "source": "velocity",
+      "target": "filter1.drive"
+    },
+    {
+      "amount": 2.6,
+      "quantize": false,
+      "source": "macro2",
+      "target": "filter1.cutoff"
+    },
+    {
+      "amount": 16.0,
+      "quantize": false,
+      "source": "macro3",
+      "target": "filter1.drive"
+    },
+    {
+      "amount": -2.2,
+      "quantize": false,
+      "source": "env2",
+      "target": "pitch",
+      "via": "macro1"
+    }
+  ],
+  "oscillators": [
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -8.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "square"
+    },
+    {
+      "audible": true,
+      "cents": -9.0,
+      "fm_amount": 1.0,
+      "level_db": -9.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "saw"
+    }
+  ],
+  "schema": "mcpsynth/0.1",
+  "seed": 40,
+  "voice": {
+    "bend_range": 2.0,
+    "chord": [],
+    "glide_mode": "legato",
+    "glide_s": 0.02,
+    "mode": "mono",
+    "mpe_bend_range": 48.0
+  },
+  "wavetables": []
+}

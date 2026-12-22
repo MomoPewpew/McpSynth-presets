@@ -1,0 +1,243 @@
+{
+  "name": "Dust Bowl Harmonica",
+  "description": "Two reeds a hair apart, cupped hands opening and closing: hold a note and the wah appears. Play: C4-C6, bluesy lines and thirds.",
+  "tags": [
+    "lead",
+    "harmonica",
+    "reed",
+    "bluesy"
+  ],
+  "envelopes": {
+    "amp": {
+      "attack_curve": 0.0,
+      "attack_s": 0.03,
+      "decay_s": 0.3,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.08,
+      "sustain": 0.9
+    },
+    "env1": {
+      "attack_curve": 0.0,
+      "attack_s": 0.06,
+      "decay_s": 0.2,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.1,
+      "sustain": 0.0
+    }
+  },
+  "filter_mix": 0.5,
+  "filter_routing": "series",
+  "filters": [
+    {
+      "cutoff_hz": 2400.0,
+      "drive_db": 0.0,
+      "fm_amount": 1.0,
+      "key_track": 0.0,
+      "resonance": 0.25,
+      "slope_db": 24,
+      "type": "formant",
+      "vowel": 0.45
+    },
+    {
+      "cutoff_hz": 220.0,
+      "drive_db": 0.0,
+      "fm_amount": 1.0,
+      "key_track": 0.0,
+      "resonance": 0.05,
+      "slope_db": 12,
+      "type": "highpass",
+      "vowel": 0.0
+    }
+  ],
+  "fx": [
+    {
+      "bits": 8,
+      "drive_db": 6.0,
+      "mix": 0.4,
+      "mode": "soft",
+      "output_db": -1.0,
+      "type": "distortion"
+    },
+    {
+      "damping_hz": 6000.0,
+      "decay_s": 1.0,
+      "mix": 0.0,
+      "predelay_ms": 20.0,
+      "shimmer": 0.0,
+      "shimmer_semitones": 12.0,
+      "size": 0.4,
+      "type": "reverb",
+      "width": 1.0
+    }
+  ],
+  "lfos": [
+    {
+      "fade_in_s": 0.4,
+      "phase": 0.0,
+      "rate_hz": 4.9,
+      "retrigger": true,
+      "shape": "sine"
+    }
+  ],
+  "macros": [
+    {
+      "name": "Hands",
+      "value": 0.45
+    },
+    {
+      "name": "Reed",
+      "value": 0.5
+    },
+    {
+      "name": "Porch",
+      "value": 0.3
+    }
+  ],
+  "master": {
+    "level_db": -9.2,
+    "velocity_sensitivity": 0.4,
+    "width": 1.0
+  },
+  "modulation": [
+    {
+      "amount": -0.35,
+      "quantize": false,
+      "source": "env1",
+      "target": "pitch"
+    },
+    {
+      "amount": 0.2,
+      "quantize": false,
+      "source": "lfo1",
+      "target": "osc1.position"
+    },
+    {
+      "amount": 0.3,
+      "quantize": false,
+      "source": "velocity",
+      "target": "osc2.position"
+    },
+    {
+      "amount": 0.4,
+      "quantize": false,
+      "source": "lfo1",
+      "target": "filter1.vowel",
+      "via": "macro1"
+    },
+    {
+      "amount": 4.0,
+      "quantize": false,
+      "source": "lfo1",
+      "target": "amp.level",
+      "via": "macro1"
+    },
+    {
+      "amount": 0.6,
+      "quantize": false,
+      "source": "macro2",
+      "target": "osc1.position"
+    },
+    {
+      "amount": 0.6,
+      "quantize": false,
+      "source": "macro2",
+      "target": "osc2.position"
+    },
+    {
+      "amount": 0.43333,
+      "quantize": false,
+      "source": "macro3",
+      "target": "fx2.mix"
+    }
+  ],
+  "oscillators": [
+    {
+      "audible": true,
+      "cents": -5.0,
+      "fm_amount": 1.0,
+      "level_db": -7.0,
+      "pan": 0.0,
+      "position": 0.1,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "table": "harp",
+      "type": "wavetable",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      }
+    },
+    {
+      "audible": true,
+      "cents": 6.0,
+      "fm_amount": 1.0,
+      "level_db": -9.0,
+      "pan": 0.0,
+      "position": 0.3,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "table": "harp",
+      "type": "wavetable",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      }
+    },
+    {
+      "color": "pink",
+      "level_db": -30.0,
+      "pan": 0.0,
+      "stereo": true,
+      "type": "noise"
+    }
+  ],
+  "schema": "mcpsynth/0.1",
+  "seed": 801,
+  "voice": {
+    "bend_range": 2.0,
+    "chord": [],
+    "glide_mode": "legato",
+    "glide_s": 0.0,
+    "mode": "poly",
+    "mpe_bend_range": 48.0
+  },
+  "wavetables": [
+    {
+      "harmonics": [
+        [
+          1.0,
+          0.6,
+          0.7,
+          0.4,
+          0.35,
+          0.2,
+          0.18,
+          0.1
+        ],
+        [
+          0.7,
+          0.9,
+          1.0,
+          0.7,
+          0.75,
+          0.5,
+          0.4,
+          0.35,
+          0.25,
+          0.2,
+          0.14,
+          0.1
+        ]
+      ],
+      "name": "harp"
+    }
+  ]
+}

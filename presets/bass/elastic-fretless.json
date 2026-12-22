@@ -1,0 +1,207 @@
+{
+  "name": "Elastic Fretless",
+  "description": "Slides between every note, blooms after the attack and sings a little vibrato when held. Play: E1-C4, legato.",
+  "tags": [
+    "bass",
+    "fretless",
+    "glide",
+    "melodic"
+  ],
+  "envelopes": {
+    "amp": {
+      "attack_curve": 0.0,
+      "attack_s": 0.02,
+      "decay_s": 0.8,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.12,
+      "sustain": 0.75
+    },
+    "env1": {
+      "attack_curve": 0.2,
+      "attack_s": 0.063178,
+      "decay_s": 0.6,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.15,
+      "sustain": 0.35
+    }
+  },
+  "filter_mix": 0.5,
+  "filter_routing": "series",
+  "filters": [
+    {
+      "cutoff_hz": 241.23,
+      "drive_db": 0.0,
+      "fm_amount": 1.0,
+      "key_track": 0.6,
+      "resonance": 0.1,
+      "slope_db": 24,
+      "type": "lowpass",
+      "vowel": 0.0
+    }
+  ],
+  "fx": [
+    {
+      "attack_ms": 20.0,
+      "knee_db": 6.0,
+      "makeup_db": 3.0,
+      "mix": 1.0,
+      "mode": "compressor",
+      "ratio": 3.0,
+      "release_ms": 150.0,
+      "sidechain": false,
+      "threshold_db": -20.0,
+      "type": "compressor"
+    },
+    {
+      "delay_ms": 12.0,
+      "depth_ms": 2.0,
+      "mix": 0.0,
+      "rate_hz": 0.5,
+      "type": "chorus",
+      "voices": 2
+    }
+  ],
+  "lfos": [
+    {
+      "fade_in_s": 0.7,
+      "phase": 0.0,
+      "rate_hz": 4.4,
+      "retrigger": true,
+      "shape": "sine"
+    }
+  ],
+  "macros": [
+    {
+      "name": "Mwah",
+      "value": 0.5
+    },
+    {
+      "name": "Tone",
+      "value": 0.4
+    },
+    {
+      "name": "Chorus",
+      "value": 0.35
+    }
+  ],
+  "master": {
+    "level_db": 0.6,
+    "velocity_sensitivity": 0.4,
+    "width": 1.0
+  },
+  "modulation": [
+    {
+      "amount": 1.7,
+      "quantize": false,
+      "source": "env1",
+      "target": "filter1.cutoff"
+    },
+    {
+      "amount": 0.8,
+      "quantize": false,
+      "source": "velocity",
+      "target": "filter1.cutoff"
+    },
+    {
+      "amount": 0.14,
+      "quantize": false,
+      "source": "lfo1",
+      "target": "pitch"
+    },
+    {
+      "amount": 0.5,
+      "quantize": false,
+      "source": "macro1",
+      "target": "filter1.resonance"
+    },
+    {
+      "amount": 1.6,
+      "quantize": false,
+      "source": "macro1",
+      "target": "env1.attack"
+    },
+    {
+      "amount": 2.0,
+      "quantize": false,
+      "source": "macro2",
+      "target": "filter1.cutoff"
+    },
+    {
+      "amount": 0.6,
+      "quantize": false,
+      "source": "macro3",
+      "target": "fx2.mix"
+    }
+  ],
+  "oscillators": [
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -9.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "saw"
+    },
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -12.0,
+      "pan": 0.0,
+      "pulse_width": 0.4,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "pulse"
+    },
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -9.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "sine"
+    }
+  ],
+  "schema": "mcpsynth/0.1",
+  "seed": 584,
+  "voice": {
+    "bend_range": 2.0,
+    "chord": [],
+    "glide_mode": "always",
+    "glide_s": 0.13,
+    "mode": "legato",
+    "mpe_bend_range": 48.0
+  },
+  "wavetables": []
+}

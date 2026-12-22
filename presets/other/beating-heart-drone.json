@@ -1,0 +1,199 @@
+{
+  "name": "Beating Heart Drone",
+  "description": "Two almost equal tones, one per ear, whose beating becomes a pulse: turn Tune down and the heart slows to a stop. Play: quarter-tone keyboard, an octave is 24 keys; one or two notes.",
+  "tags": [
+    "drone",
+    "beating",
+    "24-edo",
+    "minimal"
+  ],
+  "envelopes": {
+    "amp": {
+      "attack_curve": 0.0,
+      "attack_s": 1.0,
+      "decay_s": 1.0,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 2.5,
+      "sustain": 1.0
+    }
+  },
+  "filter_mix": 0.5,
+  "filter_routing": "series",
+  "filters": [
+    {
+      "cutoff_hz": 1800.0,
+      "drive_db": 0.0,
+      "fm_amount": 1.0,
+      "key_track": 0.0,
+      "resonance": 0.08,
+      "slope_db": 12,
+      "type": "lowpass",
+      "vowel": 0.0
+    }
+  ],
+  "fx": [
+    {
+      "damping_hz": 6000.0,
+      "decay_s": 3.4,
+      "mix": 0.0,
+      "predelay_ms": 20.0,
+      "shimmer": 0.0,
+      "shimmer_semitones": 12.0,
+      "size": 0.7,
+      "type": "reverb",
+      "width": 1.0
+    }
+  ],
+  "lfos": [
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.0,
+      "rate_hz": 0.07,
+      "retrigger": false,
+      "shape": "sine"
+    }
+  ],
+  "macros": [
+    {
+      "name": "Tune",
+      "value": 0.6
+    },
+    {
+      "name": "Glow",
+      "value": 0.4
+    },
+    {
+      "name": "Space",
+      "value": 0.4
+    }
+  ],
+  "master": {
+    "level_db": -10.9,
+    "velocity_sensitivity": 0.1,
+    "width": 1.0
+  },
+  "modulation": [
+    {
+      "amount": 0.2,
+      "quantize": false,
+      "source": "lfo1",
+      "target": "osc4.position"
+    },
+    {
+      "amount": 0.5,
+      "quantize": false,
+      "source": "macro1",
+      "target": "osc2.pitch"
+    },
+    {
+      "amount": 0.25,
+      "quantize": false,
+      "source": "macro1",
+      "target": "osc4.pitch"
+    },
+    {
+      "amount": 18.0,
+      "quantize": false,
+      "source": "macro2",
+      "target": "osc4.level"
+    },
+    {
+      "amount": 0.5,
+      "quantize": false,
+      "source": "macro3",
+      "target": "fx1.mix"
+    }
+  ],
+  "oscillators": [
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -8.0,
+      "pan": -0.6,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "triangle"
+    },
+    {
+      "audible": true,
+      "cents": 30.0,
+      "fm_amount": 1.0,
+      "level_db": -8.0,
+      "pan": 0.6,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": -0.3,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "triangle"
+    },
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -9.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": -12.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "sine"
+    },
+    {
+      "audible": true,
+      "cents": 15.0,
+      "fm_amount": 1.0,
+      "level_db": -25.2,
+      "pan": 0.0,
+      "position": 0.2,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": -0.15,
+      "table": "harmonic_sweep",
+      "type": "wavetable",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      }
+    }
+  ],
+  "schema": "mcpsynth/0.1",
+  "seed": 769,
+  "tuning": {
+    "edo": 24,
+    "period_cents": 1200.0,
+    "root": 60
+  },
+  "voice": {
+    "bend_range": 2.0,
+    "chord": [],
+    "glide_mode": "legato",
+    "glide_s": 0.0,
+    "mode": "poly",
+    "mpe_bend_range": 48.0
+  },
+  "wavetables": []
+}

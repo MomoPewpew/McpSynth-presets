@@ -1,0 +1,192 @@
+{
+  "name": "Overtone Ladder",
+  "description": "The keyboard becomes harmonics 8 to 16 of one low note: any handful of keys fuses into a single glowing chord. Play: 8 keys = an octave, root C3.",
+  "tags": [
+    "drone",
+    "harmonic series",
+    "spectral",
+    "microtonal"
+  ],
+  "envelopes": {
+    "amp": {
+      "attack_curve": 0.0,
+      "attack_s": 0.5,
+      "decay_s": 1.0,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 2.5,
+      "sustain": 0.9
+    }
+  },
+  "filter_mix": 0.5,
+  "filter_routing": "series",
+  "filters": [
+    {
+      "cutoff_hz": 3000.0,
+      "drive_db": 0.0,
+      "fm_amount": 1.0,
+      "key_track": 0.0,
+      "resonance": 0.08,
+      "slope_db": 12,
+      "type": "lowpass",
+      "vowel": 0.0
+    }
+  ],
+  "fx": [
+    {
+      "damping_hz": 6000.0,
+      "decay_s": 5.0,
+      "mix": 0.03,
+      "predelay_ms": 20.0,
+      "shimmer": 0.0,
+      "shimmer_semitones": 12.0,
+      "size": 0.7,
+      "type": "reverb",
+      "width": 1.0
+    }
+  ],
+  "lfos": [
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.0,
+      "rate_hz": 0.3,
+      "retrigger": true,
+      "shape": "smooth_random"
+    },
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.0,
+      "rate_hz": 0.1,
+      "retrigger": false,
+      "shape": "sine"
+    }
+  ],
+  "macros": [
+    {
+      "name": "Glow",
+      "value": 0.35
+    },
+    {
+      "name": "Drift",
+      "value": 0.4
+    },
+    {
+      "name": "Space",
+      "value": 0.45
+    }
+  ],
+  "master": {
+    "level_db": -8.6,
+    "velocity_sensitivity": 0.3,
+    "width": 1.0
+  },
+  "modulation": [
+    {
+      "amount": 3.0,
+      "quantize": false,
+      "source": "lfo1",
+      "target": "amp.level"
+    },
+    {
+      "amount": 0.1,
+      "quantize": false,
+      "source": "lfo2",
+      "target": "osc2.position"
+    },
+    {
+      "amount": 0.5,
+      "quantize": false,
+      "source": "note_random",
+      "target": "amp.pan"
+    },
+    {
+      "amount": 0.28571,
+      "quantize": false,
+      "source": "macro1",
+      "target": "osc2.position"
+    },
+    {
+      "amount": 8.0,
+      "quantize": false,
+      "source": "macro1",
+      "target": "osc2.level"
+    },
+    {
+      "amount": 8.0,
+      "quantize": false,
+      "source": "lfo1",
+      "target": "amp.level",
+      "via": "macro2"
+    },
+    {
+      "amount": 0.6,
+      "quantize": false,
+      "source": "macro3",
+      "target": "fx1.mix"
+    }
+  ],
+  "oscillators": [
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -7.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 3.0,
+        "spread": 0.8,
+        "voices": 2
+      },
+      "wave": "triangle"
+    },
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -16.8,
+      "pan": 0.0,
+      "position": 0.0,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "table": "harmonic_sweep",
+      "type": "wavetable",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      }
+    }
+  ],
+  "schema": "mcpsynth/0.1",
+  "seed": 473,
+  "tuning": {
+    "period_cents": 1200.0,
+    "root": 48,
+    "steps": [
+      "9/8",
+      "10/8",
+      "11/8",
+      "12/8",
+      "13/8",
+      "14/8",
+      "15/8",
+      "2/1"
+    ]
+  },
+  "voice": {
+    "bend_range": 2.0,
+    "chord": [],
+    "glide_mode": "legato",
+    "glide_s": 0.0,
+    "mode": "poly",
+    "mpe_bend_range": 48.0
+  },
+  "wavetables": []
+}

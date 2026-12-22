@@ -1,0 +1,245 @@
+{
+  "name": "Reactor Core",
+  "description": "A containment hum: low FM, mains-like buzz and a slow pressure wave that never repeats. Play: C1-C3, hold.",
+  "tags": [
+    "drone",
+    "sci-fi",
+    "dark",
+    "machine"
+  ],
+  "envelopes": {
+    "amp": {
+      "attack_curve": 0.0,
+      "attack_s": 2.0,
+      "decay_s": 1.0,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 3.0,
+      "sustain": 1.0
+    }
+  },
+  "filter_mix": 0.5,
+  "filter_routing": "series",
+  "filters": [
+    {
+      "cutoff_hz": 316.11,
+      "drive_db": 0.0,
+      "fm_amount": 1.0,
+      "key_track": 0.0,
+      "resonance": 0.35,
+      "slope_db": 24,
+      "type": "lowpass",
+      "vowel": 0.0
+    },
+    {
+      "cutoff_hz": 300.0,
+      "drive_db": 0.0,
+      "fm_amount": 1.0,
+      "key_track": 0.0,
+      "resonance": 0.4,
+      "slope_db": 12,
+      "type": "notch",
+      "vowel": 0.0
+    }
+  ],
+  "fx": [
+    {
+      "damping_hz": 2500.0,
+      "decay_s": 6.0,
+      "mix": 0.01,
+      "predelay_ms": 20.0,
+      "shimmer": 0.0,
+      "shimmer_semitones": 12.0,
+      "size": 0.95,
+      "type": "reverb",
+      "width": 1.0
+    },
+    {
+      "high_cut_hz": 20000.0,
+      "high_shelf_db": 0.0,
+      "low_cut_hz": 28.0,
+      "low_shelf_db": 0.0,
+      "type": "eq"
+    }
+  ],
+  "lfos": [
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.0,
+      "rate_hz": 0.07,
+      "retrigger": false,
+      "shape": "sine"
+    },
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.0,
+      "rate_hz": 0.113,
+      "retrigger": false,
+      "shape": "sine"
+    },
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.0,
+      "rate_hz": 0.25,
+      "retrigger": false,
+      "shape": "smooth_random"
+    },
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.0,
+      "rate_hz": 0.029,
+      "retrigger": false,
+      "shape": "sine"
+    }
+  ],
+  "macros": [
+    {
+      "name": "Output",
+      "value": 0.4
+    },
+    {
+      "name": "Leak",
+      "value": 0.4
+    },
+    {
+      "name": "Shaft",
+      "value": 0.45
+    }
+  ],
+  "master": {
+    "level_db": -8.0,
+    "velocity_sensitivity": 0.1,
+    "width": 1.0
+  },
+  "modulation": [
+    {
+      "amount": 0.8,
+      "quantize": false,
+      "source": "lfo1",
+      "target": "osc1.index"
+    },
+    {
+      "amount": 0.9,
+      "quantize": false,
+      "source": "lfo2",
+      "target": "filter1.cutoff"
+    },
+    {
+      "amount": 5.0,
+      "quantize": false,
+      "source": "lfo3",
+      "target": "osc4.level"
+    },
+    {
+      "amount": 1.2,
+      "quantize": false,
+      "source": "lfo4",
+      "target": "filter2.cutoff"
+    },
+    {
+      "amount": 2.6,
+      "quantize": false,
+      "source": "macro1",
+      "target": "filter1.cutoff"
+    },
+    {
+      "amount": 1.0,
+      "quantize": false,
+      "source": "macro1",
+      "target": "osc1.index"
+    },
+    {
+      "amount": 22.0,
+      "quantize": false,
+      "source": "macro2",
+      "target": "osc4.level"
+    },
+    {
+      "amount": 0.6,
+      "quantize": false,
+      "source": "macro3",
+      "target": "fx1.mix"
+    }
+  ],
+  "oscillators": [
+    {
+      "audible": true,
+      "carrier_ratio": 1.0,
+      "cents": 0.0,
+      "feedback": 0.0,
+      "fm_amount": 1.0,
+      "index": 0.8,
+      "level_db": -6.0,
+      "mod_fixed_hz": 0.0,
+      "mod_ratio": 1.005,
+      "pan": 0.0,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "type": "fm",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      }
+    },
+    {
+      "audible": true,
+      "carrier_ratio": 0.5,
+      "cents": 0.0,
+      "feedback": 0.2,
+      "fm_amount": 1.0,
+      "index": 0.6,
+      "level_db": -9.0,
+      "mod_fixed_hz": 0.0,
+      "mod_ratio": 2.01,
+      "pan": 0.0,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "type": "fm",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      }
+    },
+    {
+      "audible": true,
+      "cents": 9.0,
+      "fm_amount": 1.0,
+      "level_db": -22.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 12.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "saw"
+    },
+    {
+      "color": "brown",
+      "level_db": -28.8,
+      "pan": 0.0,
+      "stereo": true,
+      "type": "noise"
+    }
+  ],
+  "schema": "mcpsynth/0.1",
+  "seed": 148,
+  "voice": {
+    "bend_range": 2.0,
+    "chord": [],
+    "glide_mode": "legato",
+    "glide_s": 0.0,
+    "mode": "poly",
+    "mpe_bend_range": 48.0
+  },
+  "wavetables": []
+}

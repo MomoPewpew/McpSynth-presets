@@ -1,0 +1,185 @@
+{
+  "name": "Toybox Keys",
+  "description": "A cheap little keyboard with its batteries running low: thin, wobbly and charming. Play: C3-C6.",
+  "tags": [
+    "keys",
+    "toy",
+    "lofi",
+    "playful"
+  ],
+  "envelopes": {
+    "amp": {
+      "attack_curve": 0.0,
+      "attack_s": 0.002,
+      "decay_s": 0.9,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.12,
+      "sustain": 0.25
+    }
+  },
+  "filter_mix": 0.5,
+  "filter_routing": "series",
+  "filters": [
+    {
+      "cutoff_hz": 1952.6,
+      "drive_db": 0.0,
+      "fm_amount": 1.0,
+      "key_track": 0.0,
+      "resonance": 0.1,
+      "slope_db": 12,
+      "type": "bandpass",
+      "vowel": 0.0
+    },
+    {
+      "cutoff_hz": 5000.0,
+      "drive_db": 0.0,
+      "fm_amount": 1.0,
+      "key_track": 0.0,
+      "resonance": 0.05,
+      "slope_db": 12,
+      "type": "lowpass",
+      "vowel": 0.0
+    }
+  ],
+  "fx": [
+    {
+      "bits": 6,
+      "drive_db": 0.0,
+      "mix": 5.5511e-17,
+      "mode": "bitcrush",
+      "output_db": 0.0,
+      "type": "distortion"
+    },
+    {
+      "damping_hz": 6000.0,
+      "decay_s": 0.6,
+      "mix": 0.1,
+      "predelay_ms": 20.0,
+      "shimmer": 0.0,
+      "shimmer_semitones": 12.0,
+      "size": 0.3,
+      "type": "reverb",
+      "width": 1.0
+    }
+  ],
+  "lfos": [
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.0,
+      "rate_hz": 4.2,
+      "retrigger": false,
+      "shape": "sine"
+    },
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.0,
+      "rate_hz": 1.2,
+      "retrigger": false,
+      "shape": "smooth_random"
+    }
+  ],
+  "macros": [
+    {
+      "name": "Batteries",
+      "value": 0.1
+    },
+    {
+      "name": "Wobble",
+      "value": 0.3
+    },
+    {
+      "name": "Body",
+      "value": 0.4
+    }
+  ],
+  "master": {
+    "level_db": -0.9,
+    "velocity_sensitivity": 0.2,
+    "width": 1.0
+  },
+  "modulation": [
+    {
+      "amount": 3.0,
+      "quantize": false,
+      "source": "velocity",
+      "target": "osc2.level"
+    },
+    {
+      "amount": 0.6,
+      "quantize": false,
+      "source": "lfo2",
+      "target": "pitch",
+      "via": "macro1"
+    },
+    {
+      "amount": 0.8,
+      "quantize": false,
+      "source": "macro1",
+      "target": "fx1.mix"
+    },
+    {
+      "amount": 0.35,
+      "quantize": false,
+      "source": "lfo1",
+      "target": "pitch",
+      "via": "macro2"
+    },
+    {
+      "amount": -1.2,
+      "quantize": false,
+      "source": "macro3",
+      "target": "filter1.cutoff"
+    }
+  ],
+  "oscillators": [
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -8.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "square"
+    },
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -10.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 12.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "triangle"
+    }
+  ],
+  "schema": "mcpsynth/0.1",
+  "seed": 92,
+  "voice": {
+    "bend_range": 2.0,
+    "chord": [],
+    "glide_mode": "legato",
+    "glide_s": 0.0,
+    "mode": "poly",
+    "mpe_bend_range": 48.0
+  },
+  "wavetables": []
+}

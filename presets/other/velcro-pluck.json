@@ -1,0 +1,209 @@
+{
+  "name": "Velcro Pluck",
+  "description": "A granular pluck: the attack is a burst of grains that thins out into single ticks. Play: C3-C6.",
+  "tags": [
+    "pluck",
+    "granular",
+    "textured",
+    "percussive"
+  ],
+  "envelopes": {
+    "amp": {
+      "attack_curve": 0.0,
+      "attack_s": 0.001,
+      "decay_s": 0.42871,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.25,
+      "sustain": 0.0
+    },
+    "env1": {
+      "attack_curve": 0.0,
+      "attack_s": 0.001,
+      "decay_s": 0.5,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.3,
+      "sustain": 0.0
+    }
+  },
+  "filter_mix": 0.5,
+  "filter_routing": "series",
+  "filters": [
+    {
+      "cutoff_hz": 5200.0,
+      "drive_db": 0.0,
+      "fm_amount": 1.0,
+      "key_track": 0.0,
+      "resonance": 0.1,
+      "slope_db": 12,
+      "type": "lowpass",
+      "vowel": 0.0
+    }
+  ],
+  "fx": [
+    {
+      "feedback": 0.3,
+      "mix": 0.13,
+      "ping_pong": true,
+      "sync": "3/16",
+      "time_s": 0.375,
+      "tone_hz": 4500.0,
+      "type": "delay"
+    },
+    {
+      "damping_hz": 6000.0,
+      "decay_s": 1.6,
+      "mix": 0.0,
+      "predelay_ms": 20.0,
+      "shimmer": 0.0,
+      "shimmer_semitones": 12.0,
+      "size": 0.7,
+      "type": "reverb",
+      "width": 1.0
+    },
+    {
+      "attack_ms": 0.1,
+      "knee_db": 0.0,
+      "makeup_db": 0.0,
+      "mix": 1.0,
+      "mode": "limiter",
+      "ratio": 4.0,
+      "release_ms": 90.0,
+      "sidechain": false,
+      "threshold_db": -4.0,
+      "type": "compressor"
+    }
+  ],
+  "lfos": [],
+  "macros": [
+    {
+      "name": "Velcro",
+      "value": 0.45
+    },
+    {
+      "name": "Length",
+      "value": 0.45
+    },
+    {
+      "name": "Core",
+      "value": 0.5
+    },
+    {
+      "name": "Space",
+      "value": 0.35
+    }
+  ],
+  "master": {
+    "level_db": 0.1,
+    "velocity_sensitivity": 0.4,
+    "width": 1.0
+  },
+  "modulation": [
+    {
+      "amount": 0.3,
+      "quantize": false,
+      "source": "env1",
+      "target": "osc1.position"
+    },
+    {
+      "amount": 0.6,
+      "quantize": false,
+      "source": "velocity",
+      "target": "osc1.grain"
+    },
+    {
+      "amount": 1.6,
+      "quantize": false,
+      "source": "env1",
+      "target": "osc1.density"
+    },
+    {
+      "amount": -2.4,
+      "quantize": false,
+      "source": "macro1",
+      "target": "osc1.density"
+    },
+    {
+      "amount": 2.0,
+      "quantize": false,
+      "source": "macro2",
+      "target": "amp_env.decay"
+    },
+    {
+      "amount": 16.0,
+      "quantize": false,
+      "source": "macro3",
+      "target": "osc2.level"
+    },
+    {
+      "amount": 0.4,
+      "quantize": false,
+      "source": "macro4",
+      "target": "fx2.mix"
+    }
+  ],
+  "oscillators": [
+    {
+      "audible": true,
+      "cents": 0.0,
+      "density_hz": 126.84,
+      "fm_amount": 1.0,
+      "freeze": 0.0,
+      "grain_ms": 30.0,
+      "input_seconds": 4.0,
+      "jitter": 0.35,
+      "level_db": -4.0,
+      "live_input": false,
+      "pan": 0.0,
+      "pan_spread": 0.7,
+      "pitch_snap": "none",
+      "pitch_spread": 0.06,
+      "position": 0.4,
+      "position_spread": 0.2,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "sample_root": 60.0,
+      "semitones": 0.0,
+      "shape": 0.7,
+      "table": "odd_even",
+      "type": "granular",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      }
+    },
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -20.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "triangle"
+    }
+  ],
+  "schema": "mcpsynth/0.1",
+  "seed": 165,
+  "voice": {
+    "bend_range": 2.0,
+    "chord": [],
+    "glide_mode": "legato",
+    "glide_s": 0.0,
+    "mode": "poly",
+    "mpe_bend_range": 48.0
+  },
+  "wavetables": []
+}

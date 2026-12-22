@@ -1,0 +1,205 @@
+{
+  "name": "Snap Judgement",
+  "description": "Finger snaps with a bright wooden pop and a bit of hallway. Play: any key.",
+  "tags": [
+    "drum",
+    "snap",
+    "pop",
+    "r&b"
+  ],
+  "envelopes": {
+    "amp": {
+      "attack_curve": 0.0,
+      "attack_s": 0.0005,
+      "decay_s": 0.16,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.08,
+      "sustain": 0.0
+    },
+    "env1": {
+      "attack_curve": 0.0,
+      "attack_s": 0.0005,
+      "decay_s": 0.01,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.01,
+      "sustain": 0.0
+    }
+  },
+  "filter_mix": 0.5,
+  "filter_routing": "series",
+  "filters": [
+    {
+      "cutoff_hz": 1517.4,
+      "drive_db": 0.0,
+      "fm_amount": 1.0,
+      "key_track": 0.0,
+      "resonance": 0.35,
+      "slope_db": 12,
+      "type": "bandpass",
+      "vowel": 0.0
+    }
+  ],
+  "fx": [
+    {
+      "damping_hz": 6000.0,
+      "decay_s": 1.0,
+      "mix": 0.0,
+      "predelay_ms": 20.0,
+      "shimmer": 0.0,
+      "shimmer_semitones": 12.0,
+      "size": 0.5,
+      "type": "reverb",
+      "width": 1.0
+    },
+    {
+      "attack_ms": 0.1,
+      "knee_db": 0.0,
+      "makeup_db": 0.0,
+      "mix": 1.0,
+      "mode": "limiter",
+      "ratio": 4.0,
+      "release_ms": 90.0,
+      "sidechain": false,
+      "threshold_db": -15.8,
+      "type": "compressor"
+    }
+  ],
+  "lfos": [],
+  "macros": [
+    {
+      "name": "Pop",
+      "value": 0.5
+    },
+    {
+      "name": "Tone",
+      "value": 0.5
+    },
+    {
+      "name": "Hallway",
+      "value": 0.45
+    }
+  ],
+  "master": {
+    "level_db": 9.7,
+    "velocity_sensitivity": 0.4,
+    "width": 1.0
+  },
+  "modulation": [
+    {
+      "amount": 4.0,
+      "quantize": false,
+      "source": "env1",
+      "target": "osc2.pitch"
+    },
+    {
+      "amount": 0.15,
+      "quantize": false,
+      "source": "note_random",
+      "target": "filter1.cutoff"
+    },
+    {
+      "amount": 0.6,
+      "quantize": false,
+      "source": "note_random2",
+      "target": "osc2.pitch"
+    },
+    {
+      "amount": 16.0,
+      "quantize": false,
+      "source": "macro1",
+      "target": "osc2.level"
+    },
+    {
+      "amount": 1.2,
+      "quantize": false,
+      "source": "macro2",
+      "target": "filter1.cutoff"
+    },
+    {
+      "amount": 0.48889,
+      "quantize": false,
+      "source": "macro3",
+      "target": "fx1.mix"
+    }
+  ],
+  "oscillators": [
+    {
+      "amp_env": {
+        "attack_curve": 0.0,
+        "attack_s": 0.0005,
+        "decay_s": 0.02,
+        "delay_s": 0.0,
+        "hold_s": 0.0,
+        "loop": false,
+        "release_s": 0.02,
+        "sustain": 0.0
+      },
+      "color": "white",
+      "level_db": -6.0,
+      "pan": 0.0,
+      "stereo": true,
+      "type": "noise"
+    },
+    {
+      "amp_env": {
+        "attack_curve": 0.0,
+        "attack_s": 0.0005,
+        "decay_s": 0.018,
+        "delay_s": 0.0,
+        "hold_s": 0.0,
+        "loop": false,
+        "release_s": 0.01,
+        "sustain": 0.0
+      },
+      "audible": true,
+      "cents": 0.0,
+      "fixed_hz": 1750.0,
+      "fm_amount": 1.0,
+      "level_db": -20.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": false,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "sine"
+    },
+    {
+      "amp_env": {
+        "attack_curve": 0.0,
+        "attack_s": 0.001,
+        "decay_s": 0.09,
+        "delay_s": 0.012,
+        "hold_s": 0.0,
+        "loop": false,
+        "release_s": 0.05,
+        "sustain": 0.0
+      },
+      "color": "pink",
+      "level_db": 0.0,
+      "pan": 0.0,
+      "stereo": true,
+      "type": "noise"
+    }
+  ],
+  "schema": "mcpsynth/0.1",
+  "seed": 368,
+  "voice": {
+    "bend_range": 2.0,
+    "chord": [],
+    "glide_mode": "legato",
+    "glide_s": 0.0,
+    "mode": "poly",
+    "mpe_bend_range": 48.0
+  },
+  "wavetables": []
+}

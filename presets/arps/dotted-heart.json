@@ -1,0 +1,190 @@
+{
+  "name": "Dotted Heart",
+  "description": "Dotted sixteenths through a tuned comb: a muted pulse that limps beautifully against the beat. Play: hold chords; order you press matters.",
+  "tags": [
+    "arp",
+    "dotted",
+    "comb",
+    "delay"
+  ],
+  "arp": {
+    "gate": 0.5,
+    "mode": "played",
+    "octaves": 2,
+    "rate": "1/16d"
+  },
+  "envelopes": {
+    "amp": {
+      "attack_curve": 0.0,
+      "attack_s": 0.001,
+      "decay_s": 0.22,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.12,
+      "sustain": 0.0
+    },
+    "env1": {
+      "attack_curve": 0.0,
+      "attack_s": 0.001,
+      "decay_s": 0.08,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.05,
+      "sustain": 0.0
+    }
+  },
+  "filter_mix": 0.5,
+  "filter_routing": "series",
+  "filters": [
+    {
+      "cutoff_hz": 261.63,
+      "drive_db": 0.0,
+      "fm_amount": 1.0,
+      "key_track": 1.0,
+      "resonance": 0.33,
+      "slope_db": 24,
+      "type": "comb",
+      "vowel": 0.0
+    },
+    {
+      "cutoff_hz": 709.54,
+      "drive_db": 0.0,
+      "fm_amount": 1.0,
+      "key_track": 0.0,
+      "resonance": 0.15,
+      "slope_db": 12,
+      "type": "lowpass",
+      "vowel": 0.0
+    }
+  ],
+  "fx": [
+    {
+      "feedback": 0.22,
+      "mix": 0.0,
+      "ping_pong": true,
+      "sync": "1/8",
+      "time_s": 0.375,
+      "tone_hz": 3500.0,
+      "type": "delay"
+    },
+    {
+      "damping_hz": 6000.0,
+      "decay_s": 2.0,
+      "mix": 0.17,
+      "predelay_ms": 20.0,
+      "shimmer": 0.0,
+      "shimmer_semitones": 12.0,
+      "size": 0.7,
+      "type": "reverb",
+      "width": 1.0
+    }
+  ],
+  "lfos": [],
+  "macros": [
+    {
+      "name": "Resonance",
+      "value": 0.6
+    },
+    {
+      "name": "Heart",
+      "value": 0.45
+    },
+    {
+      "name": "Echo",
+      "value": 0.45
+    }
+  ],
+  "master": {
+    "level_db": 1.2,
+    "velocity_sensitivity": 0.2,
+    "width": 1.0
+  },
+  "modulation": [
+    {
+      "amount": 1.2,
+      "quantize": false,
+      "source": "env1",
+      "target": "filter2.cutoff"
+    },
+    {
+      "amount": 0.4,
+      "quantize": false,
+      "source": "note_random",
+      "target": "filter2.cutoff"
+    },
+    {
+      "amount": 0.45,
+      "quantize": false,
+      "source": "macro1",
+      "target": "filter1.resonance"
+    },
+    {
+      "amount": 2.4,
+      "quantize": false,
+      "source": "macro2",
+      "target": "filter2.cutoff"
+    },
+    {
+      "amount": 0.48889,
+      "quantize": false,
+      "source": "macro3",
+      "target": "fx1.mix"
+    },
+    {
+      "amount": 0.4,
+      "quantize": false,
+      "source": "macro3",
+      "target": "fx1.feedback"
+    }
+  ],
+  "oscillators": [
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -9.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "square"
+    },
+    {
+      "amp_env": {
+        "attack_curve": 0.0,
+        "attack_s": 0.0005,
+        "decay_s": 0.02,
+        "delay_s": 0.0,
+        "hold_s": 0.0,
+        "loop": false,
+        "release_s": 0.01,
+        "sustain": 0.0
+      },
+      "color": "white",
+      "level_db": -26.0,
+      "pan": 0.0,
+      "stereo": true,
+      "type": "noise"
+    }
+  ],
+  "schema": "mcpsynth/0.1",
+  "seed": 147,
+  "voice": {
+    "bend_range": 2.0,
+    "chord": [],
+    "glide_mode": "legato",
+    "glide_s": 0.0,
+    "mode": "poly",
+    "mpe_bend_range": 48.0
+  },
+  "wavetables": []
+}

@@ -1,0 +1,280 @@
+{
+  "name": "Data Corruption",
+  "description": "Everything you hold gets mangled: bit depth, pitch and time all hiccup on a sixteenth grid. Play: C2-C5, hold.",
+  "tags": [
+    "fx",
+    "glitch",
+    "digital",
+    "synced"
+  ],
+  "envelopes": {
+    "amp": {
+      "attack_curve": 0.0,
+      "attack_s": 0.002,
+      "decay_s": 0.1,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.05,
+      "sustain": 1.0
+    }
+  },
+  "filter_mix": 0.5,
+  "filter_routing": "series",
+  "filters": [
+    {
+      "cutoff_hz": 1800.0,
+      "drive_db": 0.0,
+      "fm_amount": 1.0,
+      "key_track": 0.0,
+      "resonance": 0.15,
+      "slope_db": 12,
+      "type": "bandpass",
+      "vowel": 0.0
+    }
+  ],
+  "fx": [
+    {
+      "bits": 3,
+      "drive_db": 6.0,
+      "mix": 0.0,
+      "mode": "bitcrush",
+      "output_db": -3.0,
+      "type": "distortion"
+    },
+    {
+      "feedback": 0.6,
+      "mix": 0.0,
+      "ping_pong": true,
+      "sync": "1/32",
+      "time_s": 0.375,
+      "tone_hz": 7000.0,
+      "type": "delay"
+    },
+    {
+      "attack_ms": 10.0,
+      "knee_db": 0.0,
+      "makeup_db": -3.1,
+      "mix": 1.0,
+      "mode": "compressor",
+      "ratio": 1.0,
+      "release_ms": 150.0,
+      "sidechain": false,
+      "threshold_db": 0.0,
+      "type": "compressor"
+    },
+    {
+      "attack_ms": 0.1,
+      "knee_db": 0.0,
+      "makeup_db": 0.0,
+      "mix": 1.0,
+      "mode": "limiter",
+      "ratio": 4.0,
+      "release_ms": 90.0,
+      "sidechain": false,
+      "threshold_db": -1.0,
+      "type": "compressor"
+    }
+  ],
+  "lfos": [
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.0,
+      "rate_hz": 1.0,
+      "retrigger": false,
+      "shape": "sample_hold",
+      "sync": "1/16"
+    },
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.0,
+      "rate_hz": 1.0,
+      "retrigger": false,
+      "shape": "sample_hold",
+      "sync": "1/8"
+    },
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.0,
+      "rate_hz": 1.0,
+      "retrigger": false,
+      "shape": "square",
+      "sync": "3/16"
+    }
+  ],
+  "macros": [
+    {
+      "name": "Corrupt",
+      "value": 0.5
+    },
+    {
+      "name": "Dropouts",
+      "value": 0.5
+    },
+    {
+      "name": "Bits",
+      "value": 0.5
+    },
+    {
+      "name": "Buffer",
+      "value": 0.35
+    }
+  ],
+  "master": {
+    "level_db": -3.9,
+    "velocity_sensitivity": 0.1,
+    "width": 1.0
+  },
+  "modulation": [
+    {
+      "amount": 2.0,
+      "quantize": false,
+      "source": "lfo1",
+      "target": "filter1.cutoff"
+    },
+    {
+      "amount": 2.0,
+      "quantize": false,
+      "source": "lfo2",
+      "target": "osc1.index"
+    },
+    {
+      "amount": 18.0,
+      "quantize": false,
+      "source": "lfo3",
+      "target": "osc3.level"
+    },
+    {
+      "amount": 1.5,
+      "quantize": false,
+      "source": "lfo1",
+      "target": "osc3.density"
+    },
+    {
+      "amount": 24.0,
+      "quantize": false,
+      "source": "lfo2",
+      "target": "pitch",
+      "via": "macro1"
+    },
+    {
+      "amount": 50.0,
+      "curve": [
+        [
+          -1.0,
+          -1.0
+        ],
+        [
+          -0.3,
+          -1.0
+        ],
+        [
+          -0.25,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ]
+      ],
+      "quantize": false,
+      "source": "lfo1",
+      "target": "amp.level",
+      "via": "macro2"
+    },
+    {
+      "amount": 1.0,
+      "quantize": false,
+      "source": "macro3",
+      "target": "fx1.mix"
+    },
+    {
+      "amount": 0.48571,
+      "quantize": false,
+      "source": "macro4",
+      "target": "fx2.mix"
+    }
+  ],
+  "oscillators": [
+    {
+      "audible": true,
+      "carrier_ratio": 1.0,
+      "cents": 0.0,
+      "feedback": 0.0,
+      "fm_amount": 1.0,
+      "index": 2.0,
+      "level_db": -9.0,
+      "mod_fixed_hz": 0.0,
+      "mod_ratio": 1.5,
+      "pan": 0.0,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "type": "fm",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      }
+    },
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -12.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": -12.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "square"
+    },
+    {
+      "audible": true,
+      "cents": 0.0,
+      "density_hz": 24.0,
+      "fm_amount": 1.0,
+      "freeze": 0.0,
+      "grain_ms": 22.0,
+      "input_seconds": 4.0,
+      "jitter": 0.0,
+      "level_db": -10.0,
+      "live_input": false,
+      "pan": 0.0,
+      "pan_spread": 1.0,
+      "pitch_snap": "octave",
+      "pitch_spread": 12.0,
+      "position": 0.4,
+      "position_spread": 0.1,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "sample_root": 60.0,
+      "semitones": 12.0,
+      "shape": 0.0,
+      "table": "digital",
+      "type": "granular",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      }
+    }
+  ],
+  "schema": "mcpsynth/0.1",
+  "seed": 490,
+  "voice": {
+    "bend_range": 2.0,
+    "chord": [],
+    "glide_mode": "legato",
+    "glide_s": 0.0,
+    "mode": "poly",
+    "mpe_bend_range": 48.0
+  },
+  "wavetables": []
+}

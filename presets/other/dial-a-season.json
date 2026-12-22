@@ -1,0 +1,325 @@
+{
+  "name": "Dial a Season",
+  "description": "One knob walks a pad through the year: summer glow, autumn haze, winter glass, spring pluck of light. Play: hold chords and turn Season.",
+  "tags": [
+    "morph",
+    "performance",
+    "pad",
+    "macro"
+  ],
+  "envelopes": {
+    "amp": {
+      "attack_curve": 0.0,
+      "attack_s": 0.3,
+      "decay_s": 1.0,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 1.4,
+      "sustain": 0.85
+    }
+  },
+  "filter_mix": 0.5,
+  "filter_routing": "series",
+  "filters": [
+    {
+      "cutoff_hz": 1400.0,
+      "drive_db": 0.0,
+      "fm_amount": 1.0,
+      "key_track": 0.0,
+      "resonance": 0.1,
+      "slope_db": 12,
+      "type": "lowpass",
+      "vowel": 0.0
+    }
+  ],
+  "fx": [
+    {
+      "damping_hz": 6000.0,
+      "decay_s": 2.0,
+      "mix": 0.12,
+      "predelay_ms": 20.0,
+      "shimmer": 0.0,
+      "shimmer_semitones": 12.0,
+      "size": 0.7,
+      "type": "reverb",
+      "width": 1.0
+    },
+    {
+      "damping_hz": 6000.0,
+      "decay_s": 4.5,
+      "mix": 0.0,
+      "predelay_ms": 20.0,
+      "shimmer": 0.0,
+      "shimmer_semitones": 12.0,
+      "size": 0.7,
+      "type": "reverb",
+      "width": 1.0
+    },
+    {
+      "delay_ms": 12.0,
+      "depth_ms": 3.0,
+      "mix": 0.15,
+      "rate_hz": 0.4,
+      "type": "chorus",
+      "voices": 2
+    }
+  ],
+  "lfos": [
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.0,
+      "rate_hz": 0.13,
+      "retrigger": false,
+      "shape": "sine"
+    },
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.0,
+      "rate_hz": 1.5,
+      "retrigger": false,
+      "shape": "smooth_random"
+    }
+  ],
+  "macros": [
+    {
+      "name": "Season",
+      "value": 0.3
+    },
+    {
+      "name": "Weather",
+      "value": 0.4
+    },
+    {
+      "name": "Distance",
+      "value": 0.4
+    }
+  ],
+  "master": {
+    "level_db": -5.8,
+    "velocity_sensitivity": 0.3,
+    "width": 1.0
+  },
+  "modulation": [
+    {
+      "amount": 0.94,
+      "quantize": false,
+      "source": "macro1",
+      "target": "osc1.position"
+    },
+    {
+      "amount": 16.0,
+      "curve": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.35,
+          1.0
+        ],
+        [
+          0.6,
+          0.2
+        ],
+        [
+          1.0,
+          0.0
+        ]
+      ],
+      "quantize": false,
+      "source": "macro1",
+      "target": "osc2.level"
+    },
+    {
+      "amount": 26.0,
+      "curve": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.35,
+          0.0
+        ],
+        [
+          0.7,
+          1.0
+        ],
+        [
+          1.0,
+          0.7
+        ]
+      ],
+      "quantize": false,
+      "source": "macro1",
+      "target": "osc3.level"
+    },
+    {
+      "amount": 2.4,
+      "curve": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.35,
+          -0.3
+        ],
+        [
+          0.7,
+          0.9
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "quantize": false,
+      "source": "macro1",
+      "target": "filter1.cutoff"
+    },
+    {
+      "amount": 0.25,
+      "quantize": false,
+      "source": "macro1",
+      "target": "fx1.mix"
+    },
+    {
+      "amount": 0.3,
+      "quantize": false,
+      "source": "lfo1",
+      "target": "filter1.cutoff"
+    },
+    {
+      "amount": 4.0,
+      "quantize": false,
+      "source": "lfo2",
+      "target": "amp.level",
+      "via": "macro2"
+    },
+    {
+      "amount": 0.12,
+      "quantize": false,
+      "source": "lfo2",
+      "target": "osc1.position",
+      "via": "macro2"
+    },
+    {
+      "amount": 0.5,
+      "quantize": false,
+      "source": "macro3",
+      "target": "fx2.mix"
+    }
+  ],
+  "oscillators": [
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -6.0,
+      "pan": 0.0,
+      "position": 0.02,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "table": "seasons",
+      "type": "wavetable",
+      "unison": {
+        "detune_cents": 11.0,
+        "spread": 0.9,
+        "voices": 4
+      }
+    },
+    {
+      "color": "pink",
+      "level_db": -40.0,
+      "pan": 0.0,
+      "stereo": true,
+      "type": "noise"
+    },
+    {
+      "audible": true,
+      "carrier_ratio": 1.0,
+      "cents": 0.0,
+      "feedback": 0.0,
+      "fm_amount": 1.0,
+      "index": 0.5,
+      "level_db": -40.0,
+      "mod_fixed_hz": 0.0,
+      "mod_ratio": 3.5,
+      "pan": 0.0,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 12.0,
+      "type": "fm",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      }
+    }
+  ],
+  "schema": "mcpsynth/0.1",
+  "seed": 159,
+  "voice": {
+    "bend_range": 2.0,
+    "chord": [],
+    "glide_mode": "legato",
+    "glide_s": 0.0,
+    "mode": "poly",
+    "mpe_bend_range": 48.0
+  },
+  "wavetables": [
+    {
+      "harmonics": [
+        [
+          1.0,
+          0.8,
+          0.5,
+          0.35,
+          0.25,
+          0.15,
+          0.1,
+          0.06
+        ],
+        [
+          1.0,
+          0.2,
+          0.5,
+          0.1,
+          0.3,
+          0.06,
+          0.2,
+          0.04,
+          0.12
+        ],
+        [
+          0.6,
+          0.05,
+          0.1,
+          0.5,
+          0.05,
+          0.1,
+          0.05,
+          0.4,
+          0.02,
+          0.05,
+          0.02,
+          0.3
+        ],
+        [
+          0.8,
+          1.0,
+          0.2,
+          0.6,
+          0.1,
+          0.4,
+          0.05,
+          0.2
+        ]
+      ],
+      "name": "seasons"
+    }
+  ]
+}

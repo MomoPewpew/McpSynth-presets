@@ -1,0 +1,215 @@
+{
+  "name": "Desert Radio Choir",
+  "description": "A choir that may only be static: formants drifting in and out of band noise. Play: C2-C5, fifths.",
+  "tags": [
+    "texture",
+    "vocal",
+    "noise",
+    "haunting"
+  ],
+  "envelopes": {
+    "amp": {
+      "attack_curve": 0.0,
+      "attack_s": 1.5,
+      "decay_s": 1.0,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 3.0,
+      "sustain": 1.0
+    }
+  },
+  "filter_mix": 0.5,
+  "filter_routing": "series",
+  "filters": [
+    {
+      "cutoff_hz": 1900.0,
+      "drive_db": 0.0,
+      "fm_amount": 1.0,
+      "key_track": 0.0,
+      "resonance": 0.9,
+      "slope_db": 24,
+      "type": "formant",
+      "vowel": 0.4
+    },
+    {
+      "cutoff_hz": 1300.0,
+      "drive_db": 0.0,
+      "fm_amount": 1.0,
+      "key_track": 0.0,
+      "resonance": 0.2,
+      "slope_db": 12,
+      "type": "bandpass",
+      "vowel": 0.0
+    }
+  ],
+  "fx": [
+    {
+      "center_hz": 700.0,
+      "depth": 0.7,
+      "feedback": 0.4,
+      "mix": 0.25,
+      "rate_hz": 0.07,
+      "stages": 6,
+      "type": "phaser"
+    },
+    {
+      "damping_hz": 6000.0,
+      "decay_s": 5.5,
+      "mix": 0.05,
+      "predelay_ms": 20.0,
+      "shimmer": 0.0,
+      "shimmer_semitones": 12.0,
+      "size": 0.7,
+      "type": "reverb",
+      "width": 1.0
+    },
+    {
+      "attack_ms": 0.1,
+      "knee_db": 0.0,
+      "makeup_db": 0.0,
+      "mix": 1.0,
+      "mode": "limiter",
+      "ratio": 4.0,
+      "release_ms": 90.0,
+      "sidechain": false,
+      "threshold_db": -11.5,
+      "type": "compressor"
+    }
+  ],
+  "lfos": [
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.0,
+      "rate_hz": 0.35,
+      "retrigger": true,
+      "shape": "smooth_random"
+    },
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.0,
+      "rate_hz": 0.8,
+      "retrigger": true,
+      "shape": "smooth_random"
+    }
+  ],
+  "macros": [
+    {
+      "name": "Choir",
+      "value": 0.5
+    },
+    {
+      "name": "Static",
+      "value": 0.5
+    },
+    {
+      "name": "Desert",
+      "value": 0.45
+    }
+  ],
+  "master": {
+    "level_db": 6.4,
+    "velocity_sensitivity": 0.1,
+    "width": 1.0
+  },
+  "modulation": [
+    {
+      "amount": 0.45,
+      "quantize": false,
+      "source": "lfo1",
+      "target": "filter1.vowel"
+    },
+    {
+      "amount": 9.0,
+      "quantize": false,
+      "source": "lfo2",
+      "target": "osc2.level"
+    },
+    {
+      "amount": -4.0,
+      "quantize": false,
+      "source": "lfo2",
+      "target": "osc1.level"
+    },
+    {
+      "amount": 20.0,
+      "quantize": false,
+      "source": "macro1",
+      "target": "osc2.level"
+    },
+    {
+      "amount": 14.0,
+      "quantize": false,
+      "source": "macro1",
+      "target": "osc3.level"
+    },
+    {
+      "amount": 14.0,
+      "quantize": false,
+      "source": "macro2",
+      "target": "osc1.level"
+    },
+    {
+      "amount": 0.6,
+      "quantize": false,
+      "source": "macro3",
+      "target": "fx2.mix"
+    }
+  ],
+  "oscillators": [
+    {
+      "color": "pink",
+      "level_db": -12.0,
+      "pan": 0.0,
+      "stereo": true,
+      "type": "noise"
+    },
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -25.0,
+      "pan": 0.0,
+      "position": 0.4,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "table": "formant",
+      "type": "wavetable",
+      "unison": {
+        "detune_cents": 16.0,
+        "spread": 1.0,
+        "voices": 3
+      }
+    },
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -31.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "saw"
+    }
+  ],
+  "schema": "mcpsynth/0.1",
+  "seed": 678,
+  "voice": {
+    "bend_range": 2.0,
+    "chord": [],
+    "glide_mode": "legato",
+    "glide_s": 0.0,
+    "mode": "poly",
+    "mpe_bend_range": 48.0
+  },
+  "wavetables": []
+}

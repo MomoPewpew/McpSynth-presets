@@ -1,0 +1,315 @@
+{
+  "name": "Comb Cavern",
+  "description": "Drips and wind excite tuned caves: noise bursts through a comb filter that rings at the note you hold. Play: C3-C5, one or two keys.",
+  "tags": [
+    "texture",
+    "cave",
+    "resonant",
+    "tuned noise"
+  ],
+  "envelopes": {
+    "amp": {
+      "attack_curve": 0.0,
+      "attack_s": 0.1,
+      "decay_s": 1.0,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 2.5,
+      "sustain": 1.0
+    }
+  },
+  "filter_mix": 0.5,
+  "filter_routing": "series",
+  "filters": [
+    {
+      "cutoff_hz": 261.63,
+      "drive_db": 0.0,
+      "fm_amount": 1.0,
+      "key_track": 1.0,
+      "resonance": 0.715,
+      "slope_db": 24,
+      "type": "comb",
+      "vowel": 0.0
+    },
+    {
+      "cutoff_hz": 3200.0,
+      "drive_db": 0.0,
+      "fm_amount": 1.0,
+      "key_track": 0.0,
+      "resonance": 0.05,
+      "slope_db": 12,
+      "type": "lowpass",
+      "vowel": 0.0
+    }
+  ],
+  "fx": [
+    {
+      "high_cut_hz": 20000.0,
+      "high_shelf_db": 0.0,
+      "low_cut_hz": 110.0,
+      "low_shelf_db": 0.0,
+      "type": "eq"
+    },
+    {
+      "feedback": 0.35,
+      "mix": 0.16,
+      "ping_pong": true,
+      "time_s": 0.43,
+      "tone_hz": 2500.0,
+      "type": "delay"
+    },
+    {
+      "damping_hz": 6000.0,
+      "decay_s": 5.0,
+      "mix": 0.02,
+      "predelay_ms": 20.0,
+      "shimmer": 0.0,
+      "shimmer_semitones": 12.0,
+      "size": 1.0,
+      "type": "reverb",
+      "width": 1.0
+    },
+    {
+      "attack_ms": 0.1,
+      "knee_db": 0.0,
+      "makeup_db": 3.0,
+      "mix": 1.0,
+      "mode": "limiter",
+      "ratio": 4.0,
+      "release_ms": 90.0,
+      "sidechain": false,
+      "threshold_db": -17.7,
+      "type": "compressor"
+    }
+  ],
+  "lfos": [
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.0,
+      "rate_hz": 2.6,
+      "retrigger": false,
+      "shape": "sample_hold"
+    },
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.0,
+      "rate_hz": 0.4,
+      "retrigger": false,
+      "shape": "smooth_random"
+    },
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.0,
+      "rate_hz": 2.6,
+      "retrigger": false,
+      "shape": "saw"
+    },
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.6,
+      "rate_hz": 1.13,
+      "retrigger": false,
+      "shape": "saw"
+    }
+  ],
+  "macros": [
+    {
+      "name": "Drips",
+      "value": 0.5
+    },
+    {
+      "name": "Wind",
+      "value": 0.45
+    },
+    {
+      "name": "Ring",
+      "value": 0.7
+    },
+    {
+      "name": "Cavern",
+      "value": 0.5
+    }
+  ],
+  "master": {
+    "level_db": 11.5,
+    "velocity_sensitivity": 0.1,
+    "width": 1.0
+  },
+  "modulation": [
+    {
+      "amount": 55.0,
+      "curve": [
+        [
+          -1.0,
+          0.0
+        ],
+        [
+          -0.955,
+          -0.35
+        ],
+        [
+          -0.9,
+          -1.0
+        ],
+        [
+          1.0,
+          -1.0
+        ]
+      ],
+      "quantize": false,
+      "source": "lfo3",
+      "target": "osc1.level"
+    },
+    {
+      "amount": 55.0,
+      "curve": [
+        [
+          -1.0,
+          0.0
+        ],
+        [
+          -0.955,
+          -0.35
+        ],
+        [
+          -0.9,
+          -1.0
+        ],
+        [
+          1.0,
+          -1.0
+        ]
+      ],
+      "quantize": false,
+      "source": "lfo4",
+      "target": "osc3.level"
+    },
+    {
+      "amount": 30.0,
+      "curve": [
+        [
+          -1.0,
+          -1.0
+        ],
+        [
+          -0.3,
+          -1.0
+        ],
+        [
+          -0.2,
+          0.0
+        ],
+        [
+          1.0,
+          0.15
+        ]
+      ],
+      "quantize": false,
+      "source": "lfo1",
+      "target": "osc1.level"
+    },
+    {
+      "amount": 1.0,
+      "curve": [
+        [
+          -1.0,
+          -1.0
+        ],
+        [
+          -0.34,
+          -1.0
+        ],
+        [
+          -0.33,
+          0.0
+        ],
+        [
+          0.33,
+          0.0
+        ],
+        [
+          0.34,
+          1.0
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "quantize": false,
+      "source": "lfo1",
+      "target": "filter1.cutoff"
+    },
+    {
+      "amount": 7.0,
+      "quantize": false,
+      "source": "lfo2",
+      "target": "osc2.level"
+    },
+    {
+      "amount": 12.0,
+      "quantize": false,
+      "source": "macro1",
+      "target": "osc1.level"
+    },
+    {
+      "amount": 12.0,
+      "quantize": false,
+      "source": "macro1",
+      "target": "osc3.level"
+    },
+    {
+      "amount": 18.0,
+      "quantize": false,
+      "source": "macro2",
+      "target": "osc2.level"
+    },
+    {
+      "amount": 0.35,
+      "quantize": false,
+      "source": "macro3",
+      "target": "filter1.resonance"
+    },
+    {
+      "amount": 0.6,
+      "quantize": false,
+      "source": "macro4",
+      "target": "fx3.mix"
+    }
+  ],
+  "oscillators": [
+    {
+      "color": "white",
+      "level_db": -9.0,
+      "pan": 0.0,
+      "stereo": true,
+      "type": "noise"
+    },
+    {
+      "color": "pink",
+      "level_db": -28.1,
+      "pan": 0.0,
+      "stereo": true,
+      "type": "noise"
+    },
+    {
+      "color": "white",
+      "level_db": -9.0,
+      "pan": 0.0,
+      "stereo": true,
+      "type": "noise"
+    }
+  ],
+  "schema": "mcpsynth/0.1",
+  "seed": 27,
+  "voice": {
+    "bend_range": 2.0,
+    "chord": [],
+    "glide_mode": "legato",
+    "glide_s": 0.0,
+    "mode": "poly",
+    "mpe_bend_range": 48.0
+  },
+  "wavetables": []
+}

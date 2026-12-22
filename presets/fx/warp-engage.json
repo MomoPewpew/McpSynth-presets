@@ -1,0 +1,235 @@
+{
+  "name": "Warp Engage",
+  "description": "Engines spin up, the stars stretch, and on release you drop out the other side. Play: C1-C3, hold 4 s, release.",
+  "tags": [
+    "fx",
+    "sci-fi",
+    "warp",
+    "transition"
+  ],
+  "envelopes": {
+    "amp": {
+      "attack_curve": 0.0,
+      "attack_s": 0.5,
+      "decay_s": 1.0,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 2.2,
+      "sustain": 1.0
+    },
+    "env1": {
+      "attack_curve": -0.6,
+      "attack_s": 1.75,
+      "decay_s": 1.0,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 1.3,
+      "sustain": 1.0
+    }
+  },
+  "filter_mix": 0.5,
+  "filter_routing": "series",
+  "filters": [
+    {
+      "cutoff_hz": 420.0,
+      "drive_db": 5.0,
+      "fm_amount": 1.0,
+      "key_track": 0.0,
+      "resonance": 0.45,
+      "slope_db": 24,
+      "type": "ladder",
+      "vowel": 0.0
+    }
+  ],
+  "fx": [
+    {
+      "delay_ms": 2.0,
+      "depth_ms": 1.5,
+      "feedback": 0.7,
+      "mix": 0.35,
+      "rate_hz": 0.1,
+      "type": "flanger"
+    },
+    {
+      "damping_hz": 6000.0,
+      "decay_s": 4.0,
+      "mix": 0.005,
+      "predelay_ms": 20.0,
+      "shimmer": 0.0,
+      "shimmer_semitones": 12.0,
+      "size": 1.0,
+      "type": "reverb",
+      "width": 1.0
+    },
+    {
+      "attack_ms": 0.5,
+      "knee_db": 0.0,
+      "makeup_db": 0.0,
+      "mix": 1.0,
+      "mode": "limiter",
+      "ratio": 4.0,
+      "release_ms": 80.0,
+      "sidechain": false,
+      "threshold_db": -3.0,
+      "type": "compressor"
+    }
+  ],
+  "lfos": [
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.0,
+      "rate_hz": 3.0,
+      "retrigger": true,
+      "shape": "sine"
+    }
+  ],
+  "macros": [
+    {
+      "name": "Spin-up",
+      "value": 0.5
+    },
+    {
+      "name": "Turbine",
+      "value": 0.45
+    },
+    {
+      "name": "Wake",
+      "value": 0.45
+    }
+  ],
+  "master": {
+    "level_db": -0.8,
+    "velocity_sensitivity": 0.1,
+    "width": 1.0
+  },
+  "modulation": [
+    {
+      "amount": 12.0,
+      "quantize": false,
+      "source": "env1",
+      "target": "pitch"
+    },
+    {
+      "amount": 3.6,
+      "quantize": false,
+      "source": "env1",
+      "target": "filter1.cutoff"
+    },
+    {
+      "amount": 2.5,
+      "quantize": false,
+      "source": "env1",
+      "target": "lfo1.rate"
+    },
+    {
+      "amount": 10.0,
+      "quantize": false,
+      "source": "env1",
+      "target": "osc3.level"
+    },
+    {
+      "amount": 4.0,
+      "quantize": false,
+      "source": "env1",
+      "target": "osc4.index"
+    },
+    {
+      "amount": 2.0,
+      "quantize": false,
+      "source": "macro1",
+      "target": "env1.attack"
+    },
+    {
+      "amount": 1.4,
+      "quantize": false,
+      "source": "lfo1",
+      "target": "filter1.cutoff",
+      "via": "macro2"
+    },
+    {
+      "amount": 0.5,
+      "quantize": false,
+      "source": "macro3",
+      "target": "fx2.mix"
+    }
+  ],
+  "oscillators": [
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -9.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 20.0,
+        "spread": 1.0,
+        "voices": 6
+      },
+      "wave": "saw"
+    },
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -12.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": -12.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "sine"
+    },
+    {
+      "color": "pink",
+      "level_db": -20.0,
+      "pan": 0.0,
+      "stereo": true,
+      "type": "noise"
+    },
+    {
+      "audible": true,
+      "carrier_ratio": 1.0,
+      "cents": 0.0,
+      "feedback": 0.3,
+      "fm_amount": 1.0,
+      "index": 1.0,
+      "level_db": -12.0,
+      "mod_fixed_hz": 0.0,
+      "mod_ratio": 0.5,
+      "pan": 0.0,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "type": "fm",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      }
+    }
+  ],
+  "schema": "mcpsynth/0.1",
+  "seed": 28,
+  "voice": {
+    "bend_range": 2.0,
+    "chord": [],
+    "glide_mode": "legato",
+    "glide_s": 0.0,
+    "mode": "poly",
+    "mpe_bend_range": 48.0
+  },
+  "wavetables": []
+}

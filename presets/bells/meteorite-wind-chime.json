@@ -1,0 +1,169 @@
+{
+  "name": "Meteorite Wind Chime",
+  "description": "Hold one key and a chime of five metal pieces stirs: each step picks a random one. Play: hold two to four keys, C4-C6.",
+  "tags": [
+    "bell",
+    "wind chime",
+    "arp",
+    "random"
+  ],
+  "arp": {
+    "gate": 0.4,
+    "mode": "random",
+    "octaves": 2,
+    "rate": "1/8t"
+  },
+  "envelopes": {
+    "amp": {
+      "attack_curve": 0.0,
+      "attack_s": 0.001,
+      "decay_s": 1.8,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 1.6,
+      "sustain": 0.0
+    }
+  },
+  "filter_mix": 0.5,
+  "filter_routing": "series",
+  "filters": [],
+  "fx": [
+    {
+      "damping_hz": 6000.0,
+      "decay_s": 4.0,
+      "mix": 0.005,
+      "predelay_ms": 20.0,
+      "shimmer": 0.0,
+      "shimmer_semitones": 12.0,
+      "size": 0.7,
+      "type": "reverb",
+      "width": 1.0
+    },
+    {
+      "high_cut_hz": 20000.0,
+      "high_shelf_db": 0.0,
+      "low_cut_hz": 200.0,
+      "low_shelf_db": 0.0,
+      "type": "eq"
+    }
+  ],
+  "lfos": [],
+  "macros": [
+    {
+      "name": "Metal",
+      "value": 0.4
+    },
+    {
+      "name": "Breeze",
+      "value": 0.5
+    },
+    {
+      "name": "Garden",
+      "value": 0.45
+    }
+  ],
+  "master": {
+    "level_db": -6.8,
+    "velocity_sensitivity": 0.2,
+    "width": 1.0
+  },
+  "modulation": [
+    {
+      "amount": 0.8,
+      "quantize": false,
+      "source": "note_random",
+      "target": "amp.pan"
+    },
+    {
+      "amount": 0.5,
+      "quantize": false,
+      "source": "note_random3",
+      "target": "osc1.index"
+    },
+    {
+      "amount": 1.5,
+      "quantize": false,
+      "source": "macro1",
+      "target": "osc1.index"
+    },
+    {
+      "amount": 0.5,
+      "quantize": false,
+      "source": "macro3",
+      "target": "fx1.mix"
+    },
+    {
+      "amount": 14.0,
+      "curve": [
+        [
+          -1.0,
+          -1.0
+        ],
+        [
+          1.0,
+          0.0
+        ]
+      ],
+      "quantize": false,
+      "source": "note_random2",
+      "target": "amp.level",
+      "via": "macro2"
+    }
+  ],
+  "oscillators": [
+    {
+      "audible": true,
+      "carrier_ratio": 1.0,
+      "cents": 0.0,
+      "feedback": 0.0,
+      "fm_amount": 1.0,
+      "index": 0.0,
+      "level_db": -5.0,
+      "mod_fixed_hz": 0.0,
+      "mod_ratio": 2.76,
+      "pan": 0.0,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 12.0,
+      "type": "fm",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      }
+    },
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -14.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 19.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "sine"
+    }
+  ],
+  "schema": "mcpsynth/0.1",
+  "seed": 897,
+  "voice": {
+    "bend_range": 2.0,
+    "chord": [
+      0,
+      7
+    ],
+    "glide_mode": "legato",
+    "glide_s": 0.0,
+    "mode": "poly",
+    "mpe_bend_range": 48.0
+  },
+  "wavetables": []
+}

@@ -1,0 +1,262 @@
+{
+  "name": "Stage Left Synth Piano",
+  "description": "The bright layered piano-pad of nineties ballrooms: attack up front, strings waiting behind. Play: C2-C6 ballads.",
+  "tags": [
+    "keys",
+    "layered",
+    "90s",
+    "bright"
+  ],
+  "envelopes": {
+    "amp": {
+      "attack_curve": 0.0,
+      "attack_s": 0.001,
+      "decay_s": 4.0,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 1.0,
+      "sustain": 0.7
+    },
+    "env1": {
+      "attack_curve": 0.0,
+      "attack_s": 0.001,
+      "decay_s": 0.3,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.2,
+      "sustain": 0.0
+    }
+  },
+  "filter_mix": 0.5,
+  "filter_routing": "series",
+  "filters": [
+    {
+      "cutoff_hz": 5200.0,
+      "drive_db": 0.0,
+      "fm_amount": 1.0,
+      "key_track": 0.0,
+      "resonance": 0.05,
+      "slope_db": 12,
+      "type": "lowpass",
+      "vowel": 0.0
+    }
+  ],
+  "fx": [
+    {
+      "delay_ms": 12.0,
+      "depth_ms": 3.0,
+      "mix": 0.2,
+      "rate_hz": 0.4,
+      "type": "chorus",
+      "voices": 2
+    },
+    {
+      "damping_hz": 6000.0,
+      "decay_s": 2.6,
+      "mix": 0.005,
+      "predelay_ms": 20.0,
+      "shimmer": 0.0,
+      "shimmer_semitones": 12.0,
+      "size": 0.7,
+      "type": "reverb",
+      "width": 1.0
+    },
+    {
+      "attack_ms": 2.0,
+      "knee_db": 6.0,
+      "makeup_db": 4.0,
+      "mix": 1.0,
+      "mode": "compressor",
+      "ratio": 3.0,
+      "release_ms": 150.0,
+      "sidechain": false,
+      "threshold_db": -24.0,
+      "type": "compressor"
+    },
+    {
+      "high_cut_hz": 20000.0,
+      "high_shelf_db": 2.0,
+      "low_cut_hz": 70.0,
+      "low_shelf_db": 0.0,
+      "type": "eq"
+    },
+    {
+      "attack_ms": 0.1,
+      "knee_db": 0.0,
+      "makeup_db": 0.0,
+      "mix": 1.0,
+      "mode": "limiter",
+      "ratio": 4.0,
+      "release_ms": 90.0,
+      "sidechain": false,
+      "threshold_db": -2.8,
+      "type": "compressor"
+    }
+  ],
+  "lfos": [],
+  "macros": [
+    {
+      "name": "Strings",
+      "value": 0.5
+    },
+    {
+      "name": "Hammer",
+      "value": 0.5
+    },
+    {
+      "name": "Ballroom",
+      "value": 0.35
+    }
+  ],
+  "master": {
+    "level_db": 0.3,
+    "velocity_sensitivity": 0.5,
+    "width": 1.0
+  },
+  "modulation": [
+    {
+      "amount": 1.2,
+      "quantize": false,
+      "source": "env1",
+      "target": "osc1.index"
+    },
+    {
+      "amount": 0.8,
+      "quantize": false,
+      "source": "velocity",
+      "target": "osc1.index"
+    },
+    {
+      "amount": 8.0,
+      "quantize": false,
+      "source": "velocity",
+      "target": "osc2.level"
+    },
+    {
+      "amount": 10.0,
+      "quantize": false,
+      "source": "macro1",
+      "target": "osc3.level"
+    },
+    {
+      "amount": 1.0,
+      "quantize": false,
+      "source": "macro2",
+      "target": "osc1.index"
+    },
+    {
+      "amount": 10.0,
+      "quantize": false,
+      "source": "macro2",
+      "target": "osc2.level"
+    },
+    {
+      "amount": 0.5,
+      "quantize": false,
+      "source": "macro3",
+      "target": "fx2.mix"
+    }
+  ],
+  "oscillators": [
+    {
+      "amp_env": {
+        "attack_curve": 0.0,
+        "attack_s": 0.001,
+        "decay_s": 1.8,
+        "delay_s": 0.0,
+        "hold_s": 0.0,
+        "loop": false,
+        "release_s": 0.3,
+        "sustain": 0.0
+      },
+      "audible": true,
+      "carrier_ratio": 1.0,
+      "cents": 0.0,
+      "feedback": 0.0,
+      "fm_amount": 1.0,
+      "index": 0.4,
+      "level_db": -8.0,
+      "mod_fixed_hz": 0.0,
+      "mod_ratio": 2.0,
+      "pan": 0.0,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "type": "fm",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      }
+    },
+    {
+      "amp_env": {
+        "attack_curve": 0.0,
+        "attack_s": 0.001,
+        "decay_s": 0.8,
+        "delay_s": 0.0,
+        "hold_s": 0.0,
+        "loop": false,
+        "release_s": 0.2,
+        "sustain": 0.0
+      },
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -18.0,
+      "pan": 0.0,
+      "position": 0.35,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "table": "odd_even",
+      "type": "wavetable",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      }
+    },
+    {
+      "amp_env": {
+        "attack_curve": 0.0,
+        "attack_s": 0.45,
+        "decay_s": 1.0,
+        "delay_s": 0.0,
+        "hold_s": 0.0,
+        "loop": false,
+        "release_s": 1.0,
+        "sustain": 0.85
+      },
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -18.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 13.0,
+        "spread": 0.9,
+        "voices": 5
+      },
+      "wave": "saw"
+    }
+  ],
+  "schema": "mcpsynth/0.1",
+  "seed": 34,
+  "voice": {
+    "bend_range": 2.0,
+    "chord": [],
+    "glide_mode": "legato",
+    "glide_s": 0.0,
+    "mode": "poly",
+    "mpe_bend_range": 48.0
+  },
+  "wavetables": []
+}

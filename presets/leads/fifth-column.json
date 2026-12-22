@@ -1,0 +1,202 @@
+{
+  "name": "Fifth Column",
+  "description": "One key plays a power fifth through an overdriven amp: synth guitar heroics. Bend range is seven semitones. Play: E2-E4, riffs.",
+  "tags": [
+    "lead",
+    "distorted",
+    "power chord",
+    "chord memory"
+  ],
+  "envelopes": {
+    "amp": {
+      "attack_curve": 0.0,
+      "attack_s": 0.003,
+      "decay_s": 1.5,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.12,
+      "sustain": 0.75
+    }
+  },
+  "filter_mix": 0.5,
+  "filter_routing": "series",
+  "filters": [
+    {
+      "cutoff_hz": 120.0,
+      "drive_db": 0.0,
+      "fm_amount": 1.0,
+      "key_track": 0.0,
+      "resonance": 0.1,
+      "slope_db": 12,
+      "type": "highpass",
+      "vowel": 0.0
+    },
+    {
+      "cutoff_hz": 1772.8,
+      "drive_db": 0.0,
+      "fm_amount": 1.0,
+      "key_track": 0.0,
+      "resonance": 0.15,
+      "slope_db": 12,
+      "type": "lowpass",
+      "vowel": 0.0
+    }
+  ],
+  "fx": [
+    {
+      "bits": 8,
+      "drive_db": 6.0,
+      "mix": 1.0,
+      "mode": "soft",
+      "output_db": -2.0,
+      "type": "distortion"
+    },
+    {
+      "high_cut_hz": 6000.0,
+      "high_shelf_db": 0.0,
+      "low_cut_hz": 90.0,
+      "low_shelf_db": 2.0,
+      "type": "eq"
+    },
+    {
+      "feedback": 0.3,
+      "mix": 0.0,
+      "ping_pong": true,
+      "sync": "1/4",
+      "time_s": 0.375,
+      "tone_hz": 3000.0,
+      "type": "delay"
+    },
+    {
+      "damping_hz": 6000.0,
+      "decay_s": 1.5,
+      "mix": 0.12,
+      "predelay_ms": 20.0,
+      "shimmer": 0.0,
+      "shimmer_semitones": 12.0,
+      "size": 0.7,
+      "type": "reverb",
+      "width": 1.0
+    }
+  ],
+  "lfos": [
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.0,
+      "rate_hz": 4.8,
+      "retrigger": false,
+      "shape": "sine"
+    }
+  ],
+  "macros": [
+    {
+      "name": "Gain",
+      "value": 0.5
+    },
+    {
+      "name": "Tone",
+      "value": 0.5
+    },
+    {
+      "name": "Echo",
+      "value": 0.3
+    }
+  ],
+  "master": {
+    "level_db": -7.9,
+    "velocity_sensitivity": 0.2,
+    "width": 1.0
+  },
+  "modulation": [
+    {
+      "amount": 0.3,
+      "quantize": false,
+      "source": "lfo1",
+      "target": "pitch",
+      "via": "mod_wheel"
+    },
+    {
+      "amount": 0.8,
+      "quantize": false,
+      "source": "velocity",
+      "target": "filter2.cutoff"
+    },
+    {
+      "amount": 28.0,
+      "quantize": false,
+      "source": "macro1",
+      "target": "fx1.drive"
+    },
+    {
+      "amount": -8.0,
+      "quantize": false,
+      "source": "macro1",
+      "target": "fx1.output"
+    },
+    {
+      "amount": 2.2,
+      "quantize": false,
+      "source": "macro2",
+      "target": "filter2.cutoff"
+    },
+    {
+      "amount": 0.5,
+      "quantize": false,
+      "source": "macro3",
+      "target": "fx3.mix"
+    }
+  ],
+  "oscillators": [
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -8.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 8.0,
+        "spread": 0.3,
+        "voices": 2
+      },
+      "wave": "saw"
+    },
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -11.0,
+      "pan": 0.0,
+      "pulse_width": 0.3,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "pulse"
+    }
+  ],
+  "schema": "mcpsynth/0.1",
+  "seed": 154,
+  "voice": {
+    "bend_range": 7.0,
+    "chord": [
+      0,
+      7
+    ],
+    "glide_mode": "legato",
+    "glide_s": 0.05,
+    "mode": "legato",
+    "mpe_bend_range": 48.0
+  },
+  "wavetables": []
+}

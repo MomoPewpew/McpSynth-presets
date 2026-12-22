@@ -1,0 +1,242 @@
+{
+  "name": "Glitch Parliament",
+  "description": "Held chords broken into random pieces: digital tables, stepped filters and crushed bits all rolling separate dice. Play: C2-C5, hold.",
+  "tags": [
+    "fx",
+    "glitch",
+    "idm",
+    "synced"
+  ],
+  "envelopes": {
+    "amp": {
+      "attack_curve": 0.0,
+      "attack_s": 0.002,
+      "decay_s": 0.1,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.04,
+      "sustain": 1.0
+    }
+  },
+  "filter_mix": 0.5,
+  "filter_routing": "series",
+  "filters": [
+    {
+      "cutoff_hz": 750.0,
+      "drive_db": 0.0,
+      "fm_amount": 1.0,
+      "key_track": 0.0,
+      "resonance": 0.45,
+      "slope_db": 12,
+      "type": "bandpass",
+      "vowel": 0.0
+    }
+  ],
+  "fx": [
+    {
+      "bits": 4,
+      "drive_db": 4.0,
+      "mix": 0.0,
+      "mode": "bitcrush",
+      "output_db": -2.0,
+      "type": "distortion"
+    },
+    {
+      "feedback": 0.3,
+      "mix": 0.14,
+      "ping_pong": true,
+      "sync": "1/16",
+      "time_s": 0.375,
+      "tone_hz": 6000.0,
+      "type": "delay"
+    },
+    {
+      "damping_hz": 6000.0,
+      "decay_s": 0.8,
+      "mix": 0.08,
+      "predelay_ms": 20.0,
+      "shimmer": 0.0,
+      "shimmer_semitones": 12.0,
+      "size": 0.7,
+      "type": "reverb",
+      "width": 1.0
+    },
+    {
+      "attack_ms": 0.1,
+      "knee_db": 0.0,
+      "makeup_db": 0.0,
+      "mix": 1.0,
+      "mode": "limiter",
+      "ratio": 4.0,
+      "release_ms": 90.0,
+      "sidechain": false,
+      "threshold_db": -11.5,
+      "type": "compressor"
+    }
+  ],
+  "lfos": [
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.0,
+      "rate_hz": 1.0,
+      "retrigger": false,
+      "shape": "sample_hold",
+      "sync": "1/16"
+    },
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.0,
+      "rate_hz": 1.0,
+      "retrigger": false,
+      "shape": "sample_hold",
+      "sync": "1/32"
+    },
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.0,
+      "rate_hz": 1.0,
+      "retrigger": false,
+      "shape": "sample_hold",
+      "sync": "1/8"
+    },
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.0,
+      "rate_hz": 1.0,
+      "retrigger": false,
+      "shape": "square",
+      "sync": "1/16t"
+    }
+  ],
+  "macros": [
+    {
+      "name": "Debate",
+      "value": 0.5
+    },
+    {
+      "name": "Crush",
+      "value": 0.4
+    },
+    {
+      "name": "Tone",
+      "value": 0.5
+    }
+  ],
+  "master": {
+    "level_db": 7.2,
+    "velocity_sensitivity": 0.1,
+    "width": 1.0
+  },
+  "modulation": [
+    {
+      "amount": 1.8,
+      "quantize": false,
+      "source": "lfo1",
+      "target": "filter1.cutoff"
+    },
+    {
+      "amount": 0.5,
+      "quantize": false,
+      "source": "lfo2",
+      "target": "osc1.position"
+    },
+    {
+      "amount": 0.7,
+      "quantize": false,
+      "source": "lfo3",
+      "target": "amp.pan"
+    },
+    {
+      "amount": 12.0,
+      "quantize": true,
+      "source": "lfo3",
+      "target": "osc2.pitch"
+    },
+    {
+      "amount": 40.0,
+      "curve": [
+        [
+          -1.0,
+          -1.0
+        ],
+        [
+          1.0,
+          0.0
+        ]
+      ],
+      "quantize": false,
+      "source": "lfo4",
+      "target": "amp.level",
+      "via": "macro1"
+    },
+    {
+      "amount": 10.0,
+      "quantize": false,
+      "source": "lfo1",
+      "target": "osc1.level",
+      "via": "macro1"
+    },
+    {
+      "amount": 1.0,
+      "quantize": false,
+      "source": "macro2",
+      "target": "fx1.mix"
+    },
+    {
+      "amount": 2.0,
+      "quantize": false,
+      "source": "macro3",
+      "target": "filter1.cutoff"
+    }
+  ],
+  "oscillators": [
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -8.0,
+      "pan": 0.0,
+      "position": 0.4,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "table": "digital",
+      "type": "wavetable",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      }
+    },
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -10.0,
+      "pan": 0.0,
+      "pulse_width": 0.3,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "pulse"
+    }
+  ],
+  "schema": "mcpsynth/0.1",
+  "seed": 675,
+  "voice": {
+    "bend_range": 2.0,
+    "chord": [],
+    "glide_mode": "legato",
+    "glide_s": 0.0,
+    "mode": "poly",
+    "mpe_bend_range": 48.0
+  },
+  "wavetables": []
+}
