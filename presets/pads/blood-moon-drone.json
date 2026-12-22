@@ -1,0 +1,212 @@
+{
+  "name": "Blood Moon Drone",
+  "description": "Minor second against a low fifth, ring-modulated so slowly it breathes like an animal. Play: C2-C4, one key.",
+  "tags": [
+    "drone",
+    "dark",
+    "horror",
+    "ring mod"
+  ],
+  "envelopes": {
+    "amp": {
+      "attack_curve": 0.0,
+      "attack_s": 2.0,
+      "decay_s": 1.0,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 3.0,
+      "sustain": 1.0
+    }
+  },
+  "filter_mix": 0.5,
+  "filter_routing": "series",
+  "filters": [
+    {
+      "cutoff_hz": 204.26,
+      "drive_db": 6.0,
+      "fm_amount": 1.0,
+      "key_track": 0.0,
+      "resonance": 0.45,
+      "slope_db": 24,
+      "type": "ladder",
+      "vowel": 0.0
+    }
+  ],
+  "fx": [
+    {
+      "damping_hz": 3000.0,
+      "decay_s": 5.5,
+      "mix": 0.03,
+      "predelay_ms": 20.0,
+      "shimmer": 0.0,
+      "shimmer_semitones": 12.0,
+      "size": 0.7,
+      "type": "reverb",
+      "width": 1.0
+    }
+  ],
+  "lfos": [
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.0,
+      "rate_hz": 0.11,
+      "retrigger": false,
+      "shape": "sine"
+    },
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.0,
+      "rate_hz": 0.5,
+      "retrigger": false,
+      "shape": "smooth_random"
+    }
+  ],
+  "macros": [
+    {
+      "name": "Moon",
+      "value": 0.4
+    },
+    {
+      "name": "Tension",
+      "value": 0.5
+    },
+    {
+      "name": "Breath",
+      "value": 0.6
+    },
+    {
+      "name": "Crypt",
+      "value": 0.45
+    }
+  ],
+  "master": {
+    "level_db": -3.7,
+    "velocity_sensitivity": 0.1,
+    "width": 1.0
+  },
+  "modulation": [
+    {
+      "amount": 0.8,
+      "quantize": false,
+      "source": "lfo1",
+      "target": "filter1.cutoff"
+    },
+    {
+      "amount": 0.2,
+      "quantize": false,
+      "source": "lfo2",
+      "target": "osc3.pitch"
+    },
+    {
+      "amount": 2.6,
+      "quantize": false,
+      "source": "macro1",
+      "target": "filter1.cutoff"
+    },
+    {
+      "amount": 18.0,
+      "quantize": false,
+      "source": "macro2",
+      "target": "osc3.level"
+    },
+    {
+      "amount": 0.9,
+      "quantize": false,
+      "source": "macro3",
+      "target": "osc4.ring"
+    },
+    {
+      "amount": 0.6,
+      "quantize": false,
+      "source": "macro4",
+      "target": "fx1.mix"
+    }
+  ],
+  "oscillators": [
+    {
+      "audible": false,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": 0.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": -35.9,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "sine"
+    },
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -9.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": -12.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 9.0,
+        "spread": 0.7,
+        "voices": 3
+      },
+      "wave": "saw"
+    },
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -22.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 1.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 12.0,
+        "spread": 0.9,
+        "voices": 3
+      },
+      "wave": "saw"
+    },
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -9.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 0.26,
+      "ring_with": 1,
+      "semitones": 7.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "triangle"
+    }
+  ],
+  "schema": "mcpsynth/0.1",
+  "seed": 476,
+  "voice": {
+    "bend_range": 2.0,
+    "chord": [],
+    "glide_mode": "legato",
+    "glide_s": 0.0,
+    "mode": "poly",
+    "mpe_bend_range": 48.0
+  },
+  "wavetables": []
+}

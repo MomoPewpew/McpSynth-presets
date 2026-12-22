@@ -1,0 +1,204 @@
+{
+  "name": "Opposite Tides",
+  "description": "A dark sound on the left, a bright one on the right: as one fades in the other fades out. Play: C3-C5, long chords.",
+  "tags": [
+    "pad",
+    "stereo",
+    "evolving",
+    "movement"
+  ],
+  "envelopes": {
+    "amp": {
+      "attack_curve": 0.0,
+      "attack_s": 0.9,
+      "decay_s": 1.0,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 2.5,
+      "sustain": 0.9
+    }
+  },
+  "filter_mix": 0.5,
+  "filter_routing": "series",
+  "filters": [
+    {
+      "cutoff_hz": 1022.2,
+      "drive_db": 0.0,
+      "fm_amount": 1.0,
+      "key_track": 0.0,
+      "resonance": 0.12,
+      "slope_db": 24,
+      "type": "lowpass",
+      "vowel": 0.0
+    }
+  ],
+  "fx": [
+    {
+      "damping_hz": 6000.0,
+      "decay_s": 4.5,
+      "mix": 0.06,
+      "predelay_ms": 20.0,
+      "shimmer": 0.0,
+      "shimmer_semitones": 12.0,
+      "size": 0.7,
+      "type": "reverb",
+      "width": 1.0
+    },
+    {
+      "high_cut_hz": 20000.0,
+      "high_shelf_db": 0.0,
+      "low_cut_hz": 55.0,
+      "low_shelf_db": 0.0,
+      "type": "eq"
+    },
+    {
+      "attack_ms": 0.1,
+      "knee_db": 0.0,
+      "makeup_db": 0.0,
+      "mix": 1.0,
+      "mode": "limiter",
+      "ratio": 4.0,
+      "release_ms": 90.0,
+      "sidechain": false,
+      "threshold_db": -1.0,
+      "type": "compressor"
+    }
+  ],
+  "lfos": [
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.0,
+      "rate_hz": 0.14,
+      "retrigger": false,
+      "shape": "sine"
+    },
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.0,
+      "rate_hz": 0.05,
+      "retrigger": false,
+      "shape": "sine"
+    }
+  ],
+  "macros": [
+    {
+      "name": "Tides",
+      "value": 0.6
+    },
+    {
+      "name": "Brightness",
+      "value": 0.45
+    },
+    {
+      "name": "Space",
+      "value": 0.4
+    }
+  ],
+  "master": {
+    "level_db": -1.3,
+    "velocity_sensitivity": 0.3,
+    "width": 1.0
+  },
+  "modulation": [
+    {
+      "amount": 0.4,
+      "quantize": false,
+      "source": "lfo2",
+      "target": "osc2.position"
+    },
+    {
+      "amount": 9.0,
+      "quantize": false,
+      "source": "lfo1",
+      "target": "osc1.level",
+      "via": "macro1"
+    },
+    {
+      "amount": -9.0,
+      "quantize": false,
+      "source": "lfo1",
+      "target": "osc2.level",
+      "via": "macro1"
+    },
+    {
+      "amount": 2.6,
+      "quantize": false,
+      "source": "macro2",
+      "target": "filter1.cutoff"
+    },
+    {
+      "amount": 0.55,
+      "quantize": false,
+      "source": "macro3",
+      "target": "fx1.mix"
+    }
+  ],
+  "oscillators": [
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -12.0,
+      "pan": -0.75,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": -12.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 13.0,
+        "spread": 0.3,
+        "voices": 3
+      },
+      "wave": "saw"
+    },
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -11.0,
+      "pan": 0.75,
+      "position": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "table": "sparse",
+      "type": "wavetable",
+      "unison": {
+        "detune_cents": 9.0,
+        "spread": 0.3,
+        "voices": 3
+      }
+    },
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -17.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "triangle"
+    }
+  ],
+  "schema": "mcpsynth/0.1",
+  "seed": 391,
+  "voice": {
+    "bend_range": 2.0,
+    "chord": [],
+    "glide_mode": "legato",
+    "glide_s": 0.0,
+    "mode": "poly",
+    "mpe_bend_range": 48.0
+  },
+  "wavetables": []
+}

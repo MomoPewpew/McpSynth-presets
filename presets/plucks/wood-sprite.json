@@ -1,0 +1,189 @@
+{
+  "name": "Wood Sprite",
+  "description": "Dry little wooden blocks in tune, from two FM pairs and nothing else. Play: C3-C7.",
+  "tags": [
+    "pluck",
+    "mallet",
+    "wood",
+    "fm"
+  ],
+  "envelopes": {
+    "amp": {
+      "attack_curve": 0.0,
+      "attack_s": 0.0005,
+      "decay_s": 0.25846,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.2,
+      "sustain": 0.0
+    },
+    "env1": {
+      "attack_curve": 0.0,
+      "attack_s": 0.0005,
+      "decay_s": 0.025,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.02,
+      "sustain": 0.0
+    }
+  },
+  "filter_mix": 0.5,
+  "filter_routing": "series",
+  "filters": [],
+  "fx": [
+    {
+      "damping_hz": 6000.0,
+      "decay_s": 1.6,
+      "mix": 0.0,
+      "predelay_ms": 20.0,
+      "shimmer": 0.0,
+      "shimmer_semitones": 12.0,
+      "size": 0.6,
+      "type": "reverb",
+      "width": 1.0
+    },
+    {
+      "attack_ms": 0.1,
+      "knee_db": 0.0,
+      "makeup_db": 0.0,
+      "mix": 1.0,
+      "mode": "limiter",
+      "ratio": 4.0,
+      "release_ms": 90.0,
+      "sidechain": false,
+      "threshold_db": -4.6,
+      "type": "compressor"
+    }
+  ],
+  "lfos": [],
+  "macros": [
+    {
+      "name": "Mallet",
+      "value": 0.4
+    },
+    {
+      "name": "Length",
+      "value": 0.4
+    },
+    {
+      "name": "Forest",
+      "value": 0.35
+    }
+  ],
+  "master": {
+    "level_db": -0.1,
+    "velocity_sensitivity": 0.6,
+    "width": 1.0
+  },
+  "modulation": [
+    {
+      "amount": 2.4,
+      "quantize": false,
+      "source": "env1",
+      "target": "osc1.index"
+    },
+    {
+      "amount": 9.0,
+      "quantize": false,
+      "source": "velocity",
+      "target": "osc2.level"
+    },
+    {
+      "amount": -0.8,
+      "quantize": false,
+      "source": "key",
+      "target": "amp_env.decay"
+    },
+    {
+      "amount": 0.25,
+      "quantize": false,
+      "source": "macro1",
+      "target": "osc1.index"
+    },
+    {
+      "amount": 16.0,
+      "quantize": false,
+      "source": "macro1",
+      "target": "osc2.level"
+    },
+    {
+      "amount": 2.0,
+      "quantize": false,
+      "source": "macro2",
+      "target": "amp_env.decay"
+    },
+    {
+      "amount": 0.51429,
+      "quantize": false,
+      "source": "macro3",
+      "target": "fx1.mix"
+    }
+  ],
+  "oscillators": [
+    {
+      "audible": true,
+      "carrier_ratio": 1.0,
+      "cents": 0.0,
+      "feedback": 0.0,
+      "fm_amount": 1.0,
+      "index": 0.0,
+      "level_db": -4.0,
+      "mod_fixed_hz": 0.0,
+      "mod_ratio": 3.9,
+      "pan": 0.0,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "type": "fm",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      }
+    },
+    {
+      "amp_env": {
+        "attack_curve": 0.0,
+        "attack_s": 0.0005,
+        "decay_s": 0.09,
+        "delay_s": 0.0,
+        "hold_s": 0.0,
+        "loop": false,
+        "release_s": 0.05,
+        "sustain": 0.0
+      },
+      "audible": true,
+      "carrier_ratio": 4.0,
+      "cents": 0.0,
+      "feedback": 0.0,
+      "fm_amount": 1.0,
+      "index": 0.3,
+      "level_db": -25.4,
+      "mod_fixed_hz": 0.0,
+      "mod_ratio": 1.0,
+      "pan": 0.0,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "type": "fm",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      }
+    }
+  ],
+  "schema": "mcpsynth/0.1",
+  "seed": 75,
+  "voice": {
+    "bend_range": 2.0,
+    "chord": [],
+    "glide_mode": "legato",
+    "glide_s": 0.0,
+    "mode": "poly",
+    "mpe_bend_range": 48.0
+  },
+  "wavetables": []
+}

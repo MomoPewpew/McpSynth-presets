@@ -1,0 +1,274 @@
+{
+  "name": "Four Tempers",
+  "description": "Velocity picks the instrument: whisper for a sine, speak for a triangle, shout for a saw, scream for the fold. Play: C3-C5, use your whole dynamic range.",
+  "tags": [
+    "velocity",
+    "performance",
+    "layers",
+    "expressive"
+  ],
+  "envelopes": {
+    "amp": {
+      "attack_curve": 0.0,
+      "attack_s": 0.004,
+      "decay_s": 0.6,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.25,
+      "sustain": 0.6
+    }
+  },
+  "filter_mix": 0.5,
+  "filter_routing": "series",
+  "filters": [
+    {
+      "cutoff_hz": 1654.0,
+      "drive_db": 0.0,
+      "fm_amount": 1.0,
+      "key_track": 0.0,
+      "resonance": 0.15,
+      "slope_db": 12,
+      "type": "lowpass",
+      "vowel": 0.0
+    }
+  ],
+  "fx": [
+    {
+      "bits": 8,
+      "drive_db": 0.2,
+      "mix": 0.35,
+      "mode": "fold",
+      "output_db": -0.2,
+      "type": "distortion"
+    },
+    {
+      "damping_hz": 6000.0,
+      "decay_s": 1.8,
+      "mix": 0.0,
+      "predelay_ms": 20.0,
+      "shimmer": 0.0,
+      "shimmer_semitones": 12.0,
+      "size": 0.7,
+      "type": "reverb",
+      "width": 1.0
+    }
+  ],
+  "lfos": [],
+  "macros": [
+    {
+      "name": "Anger",
+      "value": 0.2
+    },
+    {
+      "name": "Tone",
+      "value": 0.5
+    },
+    {
+      "name": "Space",
+      "value": 0.35
+    }
+  ],
+  "master": {
+    "level_db": -4.4,
+    "velocity_sensitivity": 0.35,
+    "width": 1.0
+  },
+  "modulation": [
+    {
+      "amount": 40.0,
+      "curve": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.35,
+          0.0
+        ],
+        [
+          0.6,
+          -1.0
+        ]
+      ],
+      "quantize": false,
+      "source": "velocity",
+      "target": "osc1.level"
+    },
+    {
+      "amount": 40.0,
+      "curve": [
+        [
+          0.2,
+          -1.0
+        ],
+        [
+          0.4,
+          0.0
+        ],
+        [
+          0.65,
+          0.0
+        ],
+        [
+          0.8,
+          -1.0
+        ]
+      ],
+      "quantize": false,
+      "source": "velocity",
+      "target": "osc2.level"
+    },
+    {
+      "amount": 40.0,
+      "curve": [
+        [
+          0.5,
+          -1.0
+        ],
+        [
+          0.68,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ]
+      ],
+      "quantize": false,
+      "source": "velocity",
+      "target": "osc3.level"
+    },
+    {
+      "amount": 40.0,
+      "curve": [
+        [
+          0.78,
+          -1.0
+        ],
+        [
+          0.95,
+          0.0
+        ]
+      ],
+      "quantize": false,
+      "source": "velocity",
+      "target": "osc4.level"
+    },
+    {
+      "amount": 1.2,
+      "quantize": false,
+      "source": "velocity",
+      "target": "filter1.cutoff"
+    },
+    {
+      "amount": 22.0,
+      "quantize": false,
+      "source": "macro1",
+      "target": "fx1.drive"
+    },
+    {
+      "amount": -7.0,
+      "quantize": false,
+      "source": "macro1",
+      "target": "fx1.output"
+    },
+    {
+      "amount": 2.4,
+      "quantize": false,
+      "source": "macro2",
+      "target": "filter1.cutoff"
+    },
+    {
+      "amount": 0.42857,
+      "quantize": false,
+      "source": "macro3",
+      "target": "fx2.mix"
+    }
+  ],
+  "oscillators": [
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -4.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "sine"
+    },
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -5.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 12.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "triangle"
+    },
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -7.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "saw"
+    },
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -6.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": -12.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "square"
+    }
+  ],
+  "schema": "mcpsynth/0.1",
+  "seed": 183,
+  "voice": {
+    "bend_range": 2.0,
+    "chord": [],
+    "glide_mode": "legato",
+    "glide_s": 0.0,
+    "mode": "poly",
+    "mpe_bend_range": 48.0
+  },
+  "wavetables": []
+}

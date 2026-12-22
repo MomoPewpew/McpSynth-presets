@@ -1,0 +1,241 @@
+{
+  "name": "Pelog Bronze",
+  "description": "A pair of metal keys tuned slightly apart so they shimmer, in a seven-note pelog: every seven keys is an octave. Play: C4 is the root; white and black keys are all scale steps.",
+  "tags": [
+    "bell",
+    "gamelan",
+    "microtonal",
+    "pelog"
+  ],
+  "envelopes": {
+    "amp": {
+      "attack_curve": 0.0,
+      "attack_s": 0.001,
+      "decay_s": 3.0,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.5,
+      "sustain": 0.0
+    },
+    "env1": {
+      "attack_curve": 0.0,
+      "attack_s": 0.001,
+      "decay_s": 0.25,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.2,
+      "sustain": 0.0
+    }
+  },
+  "filter_mix": 0.5,
+  "filter_routing": "series",
+  "filters": [],
+  "fx": [
+    {
+      "damping_hz": 6000.0,
+      "decay_s": 1.9,
+      "mix": 0.0,
+      "predelay_ms": 20.0,
+      "shimmer": 0.0,
+      "shimmer_semitones": 12.0,
+      "size": 0.6,
+      "type": "reverb",
+      "width": 1.0
+    },
+    {
+      "attack_ms": 0.1,
+      "knee_db": 0.0,
+      "makeup_db": 0.0,
+      "mix": 1.0,
+      "mode": "limiter",
+      "ratio": 4.0,
+      "release_ms": 90.0,
+      "sidechain": false,
+      "threshold_db": -1.0,
+      "type": "compressor"
+    }
+  ],
+  "lfos": [],
+  "macros": [
+    {
+      "name": "Ombak",
+      "value": 0.45
+    },
+    {
+      "name": "Hammer",
+      "value": 0.4
+    },
+    {
+      "name": "Courtyard",
+      "value": 0.35
+    }
+  ],
+  "master": {
+    "level_db": -5.4,
+    "velocity_sensitivity": 0.5,
+    "width": 1.0
+  },
+  "modulation": [
+    {
+      "amount": 1.5,
+      "quantize": false,
+      "source": "env1",
+      "target": "osc1.index"
+    },
+    {
+      "amount": 1.5,
+      "quantize": false,
+      "source": "env1",
+      "target": "osc2.index"
+    },
+    {
+      "amount": 10.0,
+      "quantize": false,
+      "source": "velocity",
+      "target": "osc3.level"
+    },
+    {
+      "amount": -0.5,
+      "quantize": false,
+      "source": "key",
+      "target": "amp_env.decay"
+    },
+    {
+      "amount": -0.16,
+      "quantize": false,
+      "source": "macro1",
+      "target": "osc1.pitch"
+    },
+    {
+      "amount": 0.16,
+      "quantize": false,
+      "source": "macro1",
+      "target": "osc2.pitch"
+    },
+    {
+      "amount": 0.8,
+      "quantize": false,
+      "source": "macro2",
+      "target": "osc1.index"
+    },
+    {
+      "amount": 0.8,
+      "quantize": false,
+      "source": "macro2",
+      "target": "osc2.index"
+    },
+    {
+      "amount": 16.0,
+      "quantize": false,
+      "source": "macro2",
+      "target": "osc3.level"
+    },
+    {
+      "amount": 0.48571,
+      "quantize": false,
+      "source": "macro3",
+      "target": "fx1.mix"
+    }
+  ],
+  "oscillators": [
+    {
+      "audible": true,
+      "carrier_ratio": 1.0,
+      "cents": -7.0,
+      "feedback": 0.0,
+      "fm_amount": 1.0,
+      "index": 0.03,
+      "level_db": -7.7,
+      "mod_fixed_hz": 0.0,
+      "mod_ratio": 2.76,
+      "pan": -0.35,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.072,
+      "type": "fm",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      }
+    },
+    {
+      "audible": true,
+      "carrier_ratio": 1.0,
+      "cents": 7.0,
+      "feedback": 0.0,
+      "fm_amount": 1.0,
+      "index": 0.03,
+      "level_db": -7.7,
+      "mod_fixed_hz": 0.0,
+      "mod_ratio": 2.76,
+      "pan": 0.35,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": -0.072,
+      "type": "fm",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      }
+    },
+    {
+      "amp_env": {
+        "attack_curve": 0.0,
+        "attack_s": 0.0005,
+        "decay_s": 0.3,
+        "delay_s": 0.0,
+        "hold_s": 0.0,
+        "loop": false,
+        "release_s": 0.2,
+        "sustain": 0.0
+      },
+      "audible": true,
+      "carrier_ratio": 2.76,
+      "cents": 0.0,
+      "feedback": 0.0,
+      "fm_amount": 1.0,
+      "index": 0.4,
+      "level_db": -28.1,
+      "mod_fixed_hz": 0.0,
+      "mod_ratio": 1.3,
+      "pan": 0.0,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "type": "fm",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      }
+    }
+  ],
+  "schema": "mcpsynth/0.1",
+  "seed": 162,
+  "tuning": {
+    "period_cents": 1200.0,
+    "root": 60,
+    "steps": [
+      120.0,
+      270.0,
+      540.0,
+      675.0,
+      785.0,
+      950.0,
+      1205.0
+    ]
+  },
+  "voice": {
+    "bend_range": 2.0,
+    "chord": [],
+    "glide_mode": "legato",
+    "glide_s": 0.0,
+    "mode": "poly",
+    "mpe_bend_range": 48.0
+  },
+  "wavetables": []
+}

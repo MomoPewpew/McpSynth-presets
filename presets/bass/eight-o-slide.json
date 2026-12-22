@@ -1,0 +1,163 @@
+{
+  "name": "Eight-O-Slide",
+  "description": "A long 808 boom with a hard click on top; overlapping notes slide. Play: C1-C2.",
+  "tags": [
+    "bass",
+    "808",
+    "trap",
+    "sub"
+  ],
+  "envelopes": {
+    "amp": {
+      "attack_curve": 0.0,
+      "attack_s": 0.001,
+      "decay_s": 0.7835,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.18,
+      "sustain": 0.25
+    },
+    "env1": {
+      "attack_curve": 0.0,
+      "attack_s": 0.0005,
+      "decay_s": 0.05,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.05,
+      "sustain": 0.0
+    }
+  },
+  "filter_mix": 0.5,
+  "filter_routing": "series",
+  "filters": [],
+  "fx": [
+    {
+      "bits": 8,
+      "drive_db": 0.9,
+      "mix": 1.0,
+      "mode": "soft",
+      "output_db": -0.2,
+      "type": "distortion"
+    },
+    {
+      "high_cut_hz": 6000.0,
+      "high_shelf_db": 0.0,
+      "low_cut_hz": 20.0,
+      "low_shelf_db": 0.0,
+      "type": "eq"
+    }
+  ],
+  "lfos": [],
+  "macros": [
+    {
+      "name": "Drive",
+      "value": 0.35
+    },
+    {
+      "name": "Length",
+      "value": 0.5
+    },
+    {
+      "name": "Click",
+      "value": 0.35
+    }
+  ],
+  "master": {
+    "level_db": -10.4,
+    "velocity_sensitivity": 0.3,
+    "width": 1.0
+  },
+  "modulation": [
+    {
+      "amount": 14.0,
+      "quantize": false,
+      "source": "env1",
+      "target": "pitch"
+    },
+    {
+      "amount": 26.0,
+      "quantize": false,
+      "source": "macro1",
+      "target": "fx1.drive"
+    },
+    {
+      "amount": -8.0,
+      "quantize": false,
+      "source": "macro1",
+      "target": "fx1.output"
+    },
+    {
+      "amount": 2.4,
+      "quantize": false,
+      "source": "macro2",
+      "target": "amp_env.decay"
+    },
+    {
+      "amount": 24.0,
+      "quantize": false,
+      "source": "macro3",
+      "target": "osc2.level"
+    }
+  ],
+  "oscillators": [
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -2.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": false,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "sine"
+    },
+    {
+      "amp_env": {
+        "attack_curve": 0.0,
+        "attack_s": 0.001,
+        "decay_s": 0.12,
+        "delay_s": 0.0,
+        "hold_s": 0.0,
+        "loop": false,
+        "release_s": 0.05,
+        "sustain": 0.0
+      },
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -32.4,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 12.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "triangle"
+    }
+  ],
+  "schema": "mcpsynth/0.1",
+  "seed": 166,
+  "voice": {
+    "bend_range": 2.0,
+    "chord": [],
+    "glide_mode": "legato",
+    "glide_s": 0.09,
+    "mode": "legato",
+    "mpe_bend_range": 48.0
+  },
+  "wavetables": []
+}

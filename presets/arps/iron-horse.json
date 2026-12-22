@@ -1,0 +1,221 @@
+{
+  "name": "Iron Horse",
+  "description": "A chugging train of minor triads: chord-mode arp with the accent falling on every third step. Play: hold triads, C2-C4.",
+  "tags": [
+    "arp",
+    "chord gate",
+    "industrial",
+    "driving"
+  ],
+  "arp": {
+    "gate": 0.45,
+    "mode": "chord",
+    "octaves": 1,
+    "rate": "1/16"
+  },
+  "envelopes": {
+    "amp": {
+      "attack_curve": 0.0,
+      "attack_s": 0.001,
+      "decay_s": 0.12,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.05,
+      "sustain": 0.15
+    },
+    "env1": {
+      "attack_curve": 0.0,
+      "attack_s": 0.001,
+      "decay_s": 0.07,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.05,
+      "sustain": 0.0
+    }
+  },
+  "filter_mix": 0.5,
+  "filter_routing": "series",
+  "filters": [
+    {
+      "cutoff_hz": 425.73,
+      "drive_db": 8.0,
+      "fm_amount": 1.0,
+      "key_track": 0.0,
+      "resonance": 0.3,
+      "slope_db": 24,
+      "type": "ladder",
+      "vowel": 0.0
+    }
+  ],
+  "fx": [
+    {
+      "bits": 8,
+      "drive_db": 8.0,
+      "mix": 0.7,
+      "mode": "soft",
+      "output_db": -3.0,
+      "type": "distortion"
+    },
+    {
+      "feedback": 0.2,
+      "mix": 0.08,
+      "ping_pong": true,
+      "sync": "3/16",
+      "time_s": 0.375,
+      "tone_hz": 2500.0,
+      "type": "delay"
+    },
+    {
+      "high_cut_hz": 20000.0,
+      "high_shelf_db": 0.0,
+      "low_cut_hz": 45.0,
+      "low_shelf_db": 0.0,
+      "type": "eq"
+    }
+  ],
+  "lfos": [
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.0,
+      "rate_hz": 1.0,
+      "retrigger": false,
+      "shape": "saw",
+      "sync": "3/16"
+    },
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.75,
+      "rate_hz": 1.0,
+      "retrigger": false,
+      "shape": "sine",
+      "sync": "8/1"
+    }
+  ],
+  "macros": [
+    {
+      "name": "Accent",
+      "value": 0.5
+    },
+    {
+      "name": "Coal",
+      "value": 0.45
+    },
+    {
+      "name": "Steam",
+      "value": 0.4
+    }
+  ],
+  "master": {
+    "level_db": -4.1,
+    "velocity_sensitivity": 0.1,
+    "width": 1.0
+  },
+  "modulation": [
+    {
+      "amount": 1.2,
+      "quantize": false,
+      "source": "env1",
+      "target": "filter1.cutoff"
+    },
+    {
+      "amount": 0.9,
+      "quantize": false,
+      "source": "lfo2",
+      "target": "filter1.cutoff"
+    },
+    {
+      "amount": -9.0,
+      "quantize": false,
+      "source": "lfo1",
+      "target": "amp.level",
+      "via": "macro1"
+    },
+    {
+      "amount": -1.6,
+      "quantize": false,
+      "source": "lfo1",
+      "target": "filter1.cutoff",
+      "via": "macro1"
+    },
+    {
+      "amount": 2.4,
+      "quantize": false,
+      "source": "macro2",
+      "target": "filter1.cutoff"
+    },
+    {
+      "amount": 18.0,
+      "quantize": false,
+      "source": "macro3",
+      "target": "osc3.level"
+    }
+  ],
+  "oscillators": [
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -11.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 14.0,
+        "spread": 0.6,
+        "voices": 3
+      },
+      "wave": "saw"
+    },
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -15.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": -12.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "square"
+    },
+    {
+      "amp_env": {
+        "attack_curve": 0.0,
+        "attack_s": 0.0005,
+        "decay_s": 0.03,
+        "delay_s": 0.0,
+        "hold_s": 0.0,
+        "loop": false,
+        "release_s": 0.02,
+        "sustain": 0.0
+      },
+      "color": "white",
+      "level_db": -7.2,
+      "pan": 0.0,
+      "stereo": true,
+      "type": "noise"
+    }
+  ],
+  "schema": "mcpsynth/0.1",
+  "seed": 953,
+  "voice": {
+    "bend_range": 2.0,
+    "chord": [],
+    "glide_mode": "legato",
+    "glide_s": 0.0,
+    "mode": "poly",
+    "mpe_bend_range": 48.0
+  },
+  "wavetables": []
+}

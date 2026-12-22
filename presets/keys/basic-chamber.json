@@ -1,0 +1,239 @@
+{
+  "name": "Basic Chamber",
+  "description": "Dub techno: one filtered chord, struck rarely, dissolving in a dark feedback loop that never sits still. Play: rarely, C2-C4.",
+  "tags": [
+    "stab",
+    "dub techno",
+    "delay",
+    "atmospheric"
+  ],
+  "envelopes": {
+    "amp": {
+      "attack_curve": 0.0,
+      "attack_s": 0.004,
+      "decay_s": 0.28,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.2,
+      "sustain": 0.0
+    },
+    "env1": {
+      "attack_curve": 0.0,
+      "attack_s": 0.002,
+      "decay_s": 0.16,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.15,
+      "sustain": 0.0
+    }
+  },
+  "filter_mix": 0.5,
+  "filter_routing": "series",
+  "filters": [
+    {
+      "cutoff_hz": 293.28,
+      "drive_db": 0.0,
+      "fm_amount": 1.0,
+      "key_track": 0.0,
+      "resonance": 0.35,
+      "slope_db": 12,
+      "type": "bandpass",
+      "vowel": 0.0
+    },
+    {
+      "cutoff_hz": 2600.0,
+      "drive_db": 0.0,
+      "fm_amount": 1.0,
+      "key_track": 0.0,
+      "resonance": 0.1,
+      "slope_db": 12,
+      "type": "lowpass",
+      "vowel": 0.0
+    }
+  ],
+  "fx": [
+    {
+      "center_hz": 700.0,
+      "depth": 0.7,
+      "feedback": 0.4,
+      "mix": 0.35,
+      "rate_hz": 0.07,
+      "stages": 4,
+      "type": "phaser"
+    },
+    {
+      "feedback": 0.505,
+      "mix": 0.06,
+      "ping_pong": true,
+      "sync": "3/16",
+      "time_s": 0.375,
+      "tone_hz": 1900.0,
+      "type": "delay"
+    },
+    {
+      "damping_hz": 2600.0,
+      "decay_s": 4.0,
+      "mix": 0.0,
+      "predelay_ms": 20.0,
+      "shimmer": 0.0,
+      "shimmer_semitones": 12.0,
+      "size": 0.7,
+      "type": "reverb",
+      "width": 1.0
+    },
+    {
+      "high_cut_hz": 20000.0,
+      "high_shelf_db": 0.0,
+      "low_cut_hz": 90.0,
+      "low_shelf_db": 0.0,
+      "type": "eq"
+    },
+    {
+      "attack_ms": 0.1,
+      "knee_db": 0.0,
+      "makeup_db": 7.9,
+      "mix": 1.0,
+      "mode": "limiter",
+      "ratio": 4.0,
+      "release_ms": 90.0,
+      "sidechain": false,
+      "threshold_db": -25.1,
+      "type": "compressor"
+    }
+  ],
+  "lfos": [
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.0,
+      "rate_hz": 0.07,
+      "retrigger": false,
+      "shape": "sine"
+    },
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.0,
+      "rate_hz": 0.3,
+      "retrigger": false,
+      "shape": "smooth_random"
+    }
+  ],
+  "macros": [
+    {
+      "name": "Smoke",
+      "value": 0.5
+    },
+    {
+      "name": "Tone",
+      "value": 0.45
+    },
+    {
+      "name": "Depth",
+      "value": 0.45
+    }
+  ],
+  "master": {
+    "level_db": 12.0,
+    "velocity_sensitivity": 0.5,
+    "width": 1.0
+  },
+  "modulation": [
+    {
+      "amount": 1.1,
+      "quantize": false,
+      "source": "env1",
+      "target": "filter1.cutoff"
+    },
+    {
+      "amount": 0.7,
+      "quantize": false,
+      "source": "lfo1",
+      "target": "filter1.cutoff"
+    },
+    {
+      "amount": 0.8,
+      "quantize": false,
+      "source": "velocity",
+      "target": "filter1.cutoff"
+    },
+    {
+      "amount": 0.6,
+      "quantize": false,
+      "source": "macro1",
+      "target": "fx2.mix"
+    },
+    {
+      "amount": 0.35,
+      "quantize": false,
+      "source": "macro1",
+      "target": "fx2.feedback"
+    },
+    {
+      "amount": 2.4,
+      "quantize": false,
+      "source": "macro2",
+      "target": "filter1.cutoff"
+    },
+    {
+      "amount": 0.6,
+      "quantize": false,
+      "source": "macro3",
+      "target": "fx3.mix"
+    }
+  ],
+  "oscillators": [
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -11.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 12.0,
+        "spread": 0.7,
+        "voices": 2
+      },
+      "wave": "saw"
+    },
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -15.0,
+      "pan": 0.0,
+      "pulse_width": 0.3,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "pulse"
+    }
+  ],
+  "schema": "mcpsynth/0.1",
+  "seed": 207,
+  "voice": {
+    "bend_range": 2.0,
+    "chord": [
+      0,
+      3,
+      7,
+      14
+    ],
+    "glide_mode": "legato",
+    "glide_s": 0.0,
+    "mode": "poly",
+    "mpe_bend_range": 48.0
+  },
+  "wavetables": []
+}

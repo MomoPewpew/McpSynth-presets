@@ -1,0 +1,238 @@
+{
+  "name": "Cathode Solo",
+  "description": "A screaming, feeding-back amp: hold a note and the octave harmonic slowly takes over. Play: E3-E5, bend range is an octave.",
+  "tags": [
+    "lead",
+    "guitar-like",
+    "feedback",
+    "rock"
+  ],
+  "envelopes": {
+    "amp": {
+      "attack_curve": 0.0,
+      "attack_s": 0.003,
+      "decay_s": 1.0,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.1,
+      "sustain": 0.9
+    },
+    "env1": {
+      "attack_curve": -0.5,
+      "attack_s": 1.8,
+      "decay_s": 1.0,
+      "delay_s": 0.3,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.1,
+      "sustain": 1.0
+    }
+  },
+  "filter_mix": 0.5,
+  "filter_routing": "series",
+  "filters": [
+    {
+      "cutoff_hz": 160.0,
+      "drive_db": 0.0,
+      "fm_amount": 1.0,
+      "key_track": 0.0,
+      "resonance": 0.1,
+      "slope_db": 12,
+      "type": "highpass",
+      "vowel": 0.0
+    },
+    {
+      "cutoff_hz": 3600.0,
+      "drive_db": 0.0,
+      "fm_amount": 1.0,
+      "key_track": 0.0,
+      "resonance": 0.2,
+      "slope_db": 12,
+      "type": "lowpass",
+      "vowel": 0.0
+    }
+  ],
+  "fx": [
+    {
+      "bits": 8,
+      "drive_db": 7.7,
+      "mix": 1.0,
+      "mode": "soft",
+      "output_db": -3.15,
+      "type": "distortion"
+    },
+    {
+      "high_cut_hz": 5500.0,
+      "high_shelf_db": 0.0,
+      "low_cut_hz": 140.0,
+      "low_shelf_db": 0.0,
+      "type": "eq"
+    },
+    {
+      "feedback": 0.3,
+      "mix": 2.7756e-17,
+      "ping_pong": true,
+      "sync": "1/4",
+      "time_s": 0.375,
+      "tone_hz": 2800.0,
+      "type": "delay"
+    },
+    {
+      "damping_hz": 6000.0,
+      "decay_s": 2.2,
+      "mix": 0.0,
+      "predelay_ms": 20.0,
+      "shimmer": 0.0,
+      "shimmer_semitones": 12.0,
+      "size": 0.7,
+      "type": "reverb",
+      "width": 1.0
+    }
+  ],
+  "lfos": [
+    {
+      "fade_in_s": 0.8,
+      "phase": 0.0,
+      "rate_hz": 4.9,
+      "retrigger": true,
+      "shape": "sine"
+    }
+  ],
+  "macros": [
+    {
+      "name": "Gain",
+      "value": 0.55
+    },
+    {
+      "name": "Feedback",
+      "value": 0.5
+    },
+    {
+      "name": "Arena",
+      "value": 0.4
+    }
+  ],
+  "master": {
+    "level_db": -6.8,
+    "velocity_sensitivity": 0.1,
+    "width": 1.0
+  },
+  "modulation": [
+    {
+      "amount": 24.0,
+      "quantize": false,
+      "source": "env1",
+      "target": "osc3.level"
+    },
+    {
+      "amount": 0.25,
+      "quantize": false,
+      "source": "lfo1",
+      "target": "pitch"
+    },
+    {
+      "amount": -5.0,
+      "quantize": false,
+      "source": "env1",
+      "target": "osc1.level"
+    },
+    {
+      "amount": 26.0,
+      "quantize": false,
+      "source": "macro1",
+      "target": "fx1.drive"
+    },
+    {
+      "amount": -7.0,
+      "quantize": false,
+      "source": "macro1",
+      "target": "fx1.output"
+    },
+    {
+      "amount": 16.0,
+      "quantize": false,
+      "source": "macro2",
+      "target": "osc3.level"
+    },
+    {
+      "amount": 0.45,
+      "quantize": false,
+      "source": "macro3",
+      "target": "fx4.mix"
+    },
+    {
+      "amount": 0.35,
+      "quantize": false,
+      "source": "macro3",
+      "target": "fx3.mix"
+    }
+  ],
+  "oscillators": [
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -8.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "saw"
+    },
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -12.0,
+      "pan": 0.0,
+      "pulse_width": 0.35,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "pulse"
+    },
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -38.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 19.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "sine"
+    }
+  ],
+  "schema": "mcpsynth/0.1",
+  "seed": 144,
+  "voice": {
+    "bend_range": 12.0,
+    "chord": [],
+    "glide_mode": "legato",
+    "glide_s": 0.07,
+    "mode": "legato",
+    "mpe_bend_range": 48.0
+  },
+  "wavetables": []
+}

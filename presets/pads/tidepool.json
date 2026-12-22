@@ -1,0 +1,246 @@
+{
+  "name": "Tidepool",
+  "description": "A custom wavetable drawn harmonic by harmonic: mellow, reedy, bell-like and bright, each note on its own tide. Play: C3-C5.",
+  "tags": [
+    "pad",
+    "evolving",
+    "custom wavetable",
+    "organic"
+  ],
+  "envelopes": {
+    "amp": {
+      "attack_curve": 0.0,
+      "attack_s": 0.8,
+      "decay_s": 1.0,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 2.6,
+      "sustain": 0.9
+    }
+  },
+  "filter_mix": 0.5,
+  "filter_routing": "series",
+  "filters": [
+    {
+      "cutoff_hz": 11892.0,
+      "drive_db": 0.0,
+      "fm_amount": 1.0,
+      "key_track": 0.0,
+      "resonance": 0.08,
+      "slope_db": 12,
+      "type": "lowpass",
+      "vowel": 0.0
+    }
+  ],
+  "fx": [
+    {
+      "delay_ms": 12.0,
+      "depth_ms": 3.0,
+      "mix": 0.2,
+      "rate_hz": 0.25,
+      "type": "chorus",
+      "voices": 2
+    },
+    {
+      "damping_hz": 6000.0,
+      "decay_s": 5.0,
+      "mix": 0.0675,
+      "predelay_ms": 20.0,
+      "shimmer": 0.0,
+      "shimmer_semitones": 12.0,
+      "size": 0.7,
+      "type": "reverb",
+      "width": 1.0
+    },
+    {
+      "attack_ms": 0.1,
+      "knee_db": 0.0,
+      "makeup_db": 0.0,
+      "mix": 1.0,
+      "mode": "limiter",
+      "ratio": 4.0,
+      "release_ms": 90.0,
+      "sidechain": false,
+      "threshold_db": -2.2,
+      "type": "compressor"
+    }
+  ],
+  "lfos": [
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.0,
+      "rate_hz": 0.13,
+      "retrigger": true,
+      "shape": "sine"
+    },
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.0,
+      "rate_hz": 0.08,
+      "retrigger": false,
+      "shape": "triangle"
+    }
+  ],
+  "macros": [
+    {
+      "name": "Tide",
+      "value": 0.4
+    },
+    {
+      "name": "Depths",
+      "value": 0.5
+    },
+    {
+      "name": "Space",
+      "value": 0.35
+    }
+  ],
+  "master": {
+    "level_db": -2.6,
+    "velocity_sensitivity": 0.4,
+    "width": 1.0
+  },
+  "modulation": [
+    {
+      "amount": 0.28,
+      "quantize": false,
+      "source": "lfo1",
+      "target": "osc1.position"
+    },
+    {
+      "amount": 0.35,
+      "quantize": false,
+      "source": "lfo2",
+      "target": "osc2.position"
+    },
+    {
+      "amount": 0.6,
+      "quantize": false,
+      "source": "note_random",
+      "target": "lfo1.rate"
+    },
+    {
+      "amount": 0.35,
+      "quantize": false,
+      "source": "note_random2",
+      "target": "osc1.pan"
+    },
+    {
+      "amount": 0.7,
+      "quantize": false,
+      "source": "macro1",
+      "target": "osc1.position"
+    },
+    {
+      "amount": -2.5,
+      "quantize": false,
+      "source": "macro2",
+      "target": "filter1.cutoff"
+    },
+    {
+      "amount": 0.55,
+      "quantize": false,
+      "source": "macro3",
+      "target": "fx2.mix"
+    }
+  ],
+  "oscillators": [
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -7.0,
+      "pan": 0.0,
+      "position": 0.02,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "table": "tide",
+      "type": "wavetable",
+      "unison": {
+        "detune_cents": 9.0,
+        "spread": 0.9,
+        "voices": 3
+      }
+    },
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -13.0,
+      "pan": 0.0,
+      "position": 0.6,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 12.0,
+      "table": "tide",
+      "type": "wavetable",
+      "unison": {
+        "detune_cents": 7.0,
+        "spread": 1.0,
+        "voices": 2
+      }
+    }
+  ],
+  "schema": "mcpsynth/0.1",
+  "seed": 832,
+  "voice": {
+    "bend_range": 2.0,
+    "chord": [],
+    "glide_mode": "legato",
+    "glide_s": 0.0,
+    "mode": "poly",
+    "mpe_bend_range": 48.0
+  },
+  "wavetables": [
+    {
+      "harmonics": [
+        [
+          1.0,
+          0.35,
+          0.1,
+          0.04
+        ],
+        [
+          1.0,
+          0.1,
+          0.55,
+          0.05,
+          0.3,
+          0.03,
+          0.16
+        ],
+        [
+          1.0,
+          0.0,
+          0.1,
+          0.7,
+          0.0,
+          0.12,
+          0.0,
+          0.5,
+          0.0,
+          0.05,
+          0.0,
+          0.2
+        ],
+        [
+          1.0,
+          0.5,
+          0.2,
+          0.1,
+          0.1,
+          0.3,
+          0.55,
+          0.6,
+          0.35,
+          0.15,
+          0.08,
+          0.04
+        ]
+      ],
+      "name": "tide"
+    }
+  ]
+}

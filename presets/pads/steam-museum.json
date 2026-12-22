@@ -1,0 +1,242 @@
+{
+  "name": "Steam Museum",
+  "description": "Machines that hiss in two different meters and thump in a third. Tempo-locked industrial bed. Play: any key, hold.",
+  "tags": [
+    "texture",
+    "industrial",
+    "synced",
+    "rhythmic"
+  ],
+  "envelopes": {
+    "amp": {
+      "attack_curve": 0.0,
+      "attack_s": 0.02,
+      "decay_s": 0.2,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.6,
+      "sustain": 1.0
+    }
+  },
+  "filter_mix": 0.55,
+  "filter_routing": "parallel",
+  "filters": [
+    {
+      "cutoff_hz": 2600.0,
+      "drive_db": 0.0,
+      "fm_amount": 1.0,
+      "key_track": 0.0,
+      "resonance": 0.35,
+      "slope_db": 12,
+      "type": "bandpass",
+      "vowel": 0.0
+    },
+    {
+      "cutoff_hz": 600.0,
+      "drive_db": 0.0,
+      "fm_amount": 1.0,
+      "key_track": 0.0,
+      "resonance": 0.2,
+      "slope_db": 24,
+      "type": "lowpass",
+      "vowel": 0.0
+    }
+  ],
+  "fx": [
+    {
+      "bits": 8,
+      "drive_db": 9.0,
+      "mix": 0.6,
+      "mode": "soft",
+      "output_db": -2.0,
+      "type": "distortion"
+    },
+    {
+      "damping_hz": 6000.0,
+      "decay_s": 1.6,
+      "mix": 0.0,
+      "predelay_ms": 20.0,
+      "shimmer": 0.0,
+      "shimmer_semitones": 12.0,
+      "size": 0.7,
+      "type": "reverb",
+      "width": 1.0
+    },
+    {
+      "attack_ms": 0.1,
+      "knee_db": 0.0,
+      "makeup_db": 0.0,
+      "mix": 1.0,
+      "mode": "limiter",
+      "ratio": 4.0,
+      "release_ms": 90.0,
+      "sidechain": false,
+      "threshold_db": -8.2,
+      "type": "compressor"
+    }
+  ],
+  "lfos": [
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.0,
+      "rate_hz": 1.0,
+      "retrigger": false,
+      "shape": "saw",
+      "sync": "3/16"
+    },
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.0,
+      "rate_hz": 1.0,
+      "retrigger": false,
+      "shape": "saw",
+      "sync": "1/4"
+    },
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.0,
+      "rate_hz": 1.0,
+      "retrigger": false,
+      "shape": "sine",
+      "sync": "2/1"
+    }
+  ],
+  "macros": [
+    {
+      "name": "Hiss",
+      "value": 0.5
+    },
+    {
+      "name": "Pistons",
+      "value": 0.5
+    },
+    {
+      "name": "Boiler",
+      "value": 0.4
+    },
+    {
+      "name": "Hall",
+      "value": 0.4
+    }
+  ],
+  "master": {
+    "level_db": 5.3,
+    "velocity_sensitivity": 0.1,
+    "width": 1.0
+  },
+  "modulation": [
+    {
+      "amount": 44.0,
+      "curve": [
+        [
+          -1.0,
+          0.0
+        ],
+        [
+          1.0,
+          -1.0
+        ]
+      ],
+      "quantize": false,
+      "source": "lfo1",
+      "target": "osc1.level"
+    },
+    {
+      "amount": 36.0,
+      "curve": [
+        [
+          -1.0,
+          0.0
+        ],
+        [
+          0.0,
+          -1.0
+        ],
+        [
+          1.0,
+          -1.0
+        ]
+      ],
+      "quantize": false,
+      "source": "lfo2",
+      "target": "osc2.level"
+    },
+    {
+      "amount": 0.8,
+      "quantize": false,
+      "source": "lfo3",
+      "target": "filter1.cutoff"
+    },
+    {
+      "amount": 12.0,
+      "quantize": false,
+      "source": "macro1",
+      "target": "osc1.level"
+    },
+    {
+      "amount": 12.0,
+      "quantize": false,
+      "source": "macro2",
+      "target": "osc2.level"
+    },
+    {
+      "amount": 13.0,
+      "quantize": false,
+      "source": "macro3",
+      "target": "osc3.level"
+    },
+    {
+      "amount": 0.5,
+      "quantize": false,
+      "source": "macro4",
+      "target": "fx2.mix"
+    }
+  ],
+  "oscillators": [
+    {
+      "color": "white",
+      "level_db": -2.0,
+      "pan": 0.0,
+      "stereo": true,
+      "type": "noise"
+    },
+    {
+      "color": "brown",
+      "level_db": -9.0,
+      "pan": 0.0,
+      "stereo": true,
+      "type": "noise"
+    },
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fixed_hz": 58.0,
+      "fm_amount": 1.0,
+      "level_db": -25.2,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": -12.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "saw"
+    }
+  ],
+  "schema": "mcpsynth/0.1",
+  "seed": 177,
+  "voice": {
+    "bend_range": 2.0,
+    "chord": [],
+    "glide_mode": "legato",
+    "glide_s": 0.0,
+    "mode": "poly",
+    "mpe_bend_range": 48.0
+  },
+  "wavetables": []
+}

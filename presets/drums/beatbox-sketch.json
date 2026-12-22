@@ -1,0 +1,297 @@
+{
+  "name": "Beatbox Sketch",
+  "description": "Three mouth drums on one keyboard: low keys kick, middle keys snare, high keys hat. Play: kick below C3, snare C3-B3, hat from C4.",
+  "tags": [
+    "drum",
+    "kit",
+    "beatbox",
+    "split"
+  ],
+  "envelopes": {
+    "amp": {
+      "attack_curve": 0.0,
+      "attack_s": 0.0005,
+      "decay_s": 0.3,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.05,
+      "sustain": 0.0
+    },
+    "env1": {
+      "attack_curve": 0.0,
+      "attack_s": 0.0005,
+      "decay_s": 0.04,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.03,
+      "sustain": 0.0
+    }
+  },
+  "filter_mix": 0.5,
+  "filter_routing": "series",
+  "filters": [
+    {
+      "cutoff_hz": 2500.0,
+      "drive_db": 0.0,
+      "fm_amount": 1.0,
+      "key_track": 0.0,
+      "resonance": 0.5,
+      "slope_db": 24,
+      "type": "formant",
+      "vowel": 0.06
+    }
+  ],
+  "fx": [
+    {
+      "attack_ms": 8.0,
+      "knee_db": 6.0,
+      "makeup_db": 4.0,
+      "mix": 1.0,
+      "mode": "compressor",
+      "ratio": 4.0,
+      "release_ms": 150.0,
+      "sidechain": false,
+      "threshold_db": -20.0,
+      "type": "compressor"
+    },
+    {
+      "damping_hz": 6000.0,
+      "decay_s": 0.7,
+      "mix": 0.0,
+      "predelay_ms": 20.0,
+      "shimmer": 0.0,
+      "shimmer_semitones": 12.0,
+      "size": 0.35,
+      "type": "reverb",
+      "width": 1.0
+    },
+    {
+      "attack_ms": 0.1,
+      "knee_db": 0.0,
+      "makeup_db": 0.0,
+      "mix": 1.0,
+      "mode": "limiter",
+      "ratio": 4.0,
+      "release_ms": 90.0,
+      "sidechain": false,
+      "threshold_db": -1.3,
+      "type": "compressor"
+    }
+  ],
+  "lfos": [],
+  "macros": [
+    {
+      "name": "Mouth",
+      "value": 0.3
+    },
+    {
+      "name": "Spit",
+      "value": 0.5
+    },
+    {
+      "name": "Bathroom",
+      "value": 0.35
+    }
+  ],
+  "master": {
+    "level_db": -4.0,
+    "velocity_sensitivity": 0.4,
+    "width": 1.0
+  },
+  "modulation": [
+    {
+      "amount": 22.0,
+      "quantize": false,
+      "source": "env1",
+      "target": "osc1.pitch"
+    },
+    {
+      "amount": 60.0,
+      "curve": [
+        [
+          -1.084,
+          0.0
+        ],
+        [
+          -1.0,
+          -1.0
+        ]
+      ],
+      "quantize": false,
+      "source": "key",
+      "target": "osc1.level"
+    },
+    {
+      "amount": 60.0,
+      "curve": [
+        [
+          -1.084,
+          -1.0
+        ],
+        [
+          -1.0,
+          0.0
+        ],
+        [
+          -0.084,
+          0.0
+        ],
+        [
+          0.0,
+          -1.0
+        ]
+      ],
+      "quantize": false,
+      "source": "key",
+      "target": "osc2.level"
+    },
+    {
+      "amount": 60.0,
+      "curve": [
+        [
+          -0.084,
+          -1.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "quantize": false,
+      "source": "key",
+      "target": "osc3.level"
+    },
+    {
+      "amount": 1.6,
+      "curve": [
+        [
+          -1.084,
+          -1.0
+        ],
+        [
+          -1.0,
+          0.0
+        ],
+        [
+          -0.084,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "quantize": false,
+      "source": "key",
+      "target": "filter1.cutoff"
+    },
+    {
+      "amount": 0.15,
+      "quantize": false,
+      "source": "note_random",
+      "target": "filter1.vowel"
+    },
+    {
+      "amount": 0.8,
+      "quantize": false,
+      "source": "macro1",
+      "target": "filter1.vowel"
+    },
+    {
+      "amount": 10.0,
+      "quantize": false,
+      "source": "macro2",
+      "target": "osc3.level"
+    },
+    {
+      "amount": 10.0,
+      "quantize": false,
+      "source": "macro2",
+      "target": "osc2.level"
+    },
+    {
+      "amount": 0.34286,
+      "quantize": false,
+      "source": "macro3",
+      "target": "fx2.mix"
+    }
+  ],
+  "oscillators": [
+    {
+      "amp_env": {
+        "attack_curve": 0.0,
+        "attack_s": 0.0005,
+        "decay_s": 0.15,
+        "delay_s": 0.0,
+        "hold_s": 0.0,
+        "loop": false,
+        "release_s": 0.06,
+        "sustain": 0.0
+      },
+      "audible": true,
+      "cents": 0.0,
+      "fixed_hz": 62.0,
+      "fm_amount": 1.0,
+      "level_db": -2.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": false,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "sine"
+    },
+    {
+      "amp_env": {
+        "attack_curve": 0.0,
+        "attack_s": 0.0005,
+        "decay_s": 0.12,
+        "delay_s": 0.0,
+        "hold_s": 0.0,
+        "loop": false,
+        "release_s": 0.06,
+        "sustain": 0.0
+      },
+      "color": "pink",
+      "level_db": -6.0,
+      "pan": 0.0,
+      "stereo": true,
+      "type": "noise"
+    },
+    {
+      "amp_env": {
+        "attack_curve": 0.0,
+        "attack_s": 0.0005,
+        "decay_s": 0.045,
+        "delay_s": 0.0,
+        "hold_s": 0.0,
+        "loop": false,
+        "release_s": 0.02,
+        "sustain": 0.0
+      },
+      "color": "white",
+      "level_db": -5.0,
+      "pan": 0.0,
+      "stereo": true,
+      "type": "noise"
+    }
+  ],
+  "schema": "mcpsynth/0.1",
+  "seed": 354,
+  "voice": {
+    "bend_range": 2.0,
+    "chord": [],
+    "glide_mode": "legato",
+    "glide_s": 0.0,
+    "mode": "poly",
+    "mpe_bend_range": 48.0
+  },
+  "wavetables": []
+}

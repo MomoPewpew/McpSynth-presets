@@ -1,0 +1,228 @@
+{
+  "name": "Neuro Coil",
+  "description": "Two notches chasing each other through folded saws: the liquid-metal midrange of neurofunk. Play: E1-C3, held.",
+  "tags": [
+    "bass",
+    "neurofunk",
+    "dnb",
+    "notch"
+  ],
+  "envelopes": {
+    "amp": {
+      "attack_curve": 0.0,
+      "attack_s": 0.004,
+      "decay_s": 0.4,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.1,
+      "sustain": 0.95
+    }
+  },
+  "filter_mix": 0.5,
+  "filter_routing": "series",
+  "filters": [
+    {
+      "cutoff_hz": 900.0,
+      "drive_db": 0.0,
+      "fm_amount": 1.0,
+      "key_track": 0.0,
+      "resonance": 0.6,
+      "slope_db": 12,
+      "type": "notch",
+      "vowel": 0.0
+    },
+    {
+      "cutoff_hz": 420.0,
+      "drive_db": 0.0,
+      "fm_amount": 1.0,
+      "key_track": 0.0,
+      "resonance": 0.6,
+      "slope_db": 12,
+      "type": "notch",
+      "vowel": 0.0
+    }
+  ],
+  "fx": [
+    {
+      "bits": 8,
+      "drive_db": 0.8,
+      "mix": 0.5,
+      "mode": "fold",
+      "output_db": -1.0,
+      "type": "distortion"
+    },
+    {
+      "center_hz": 500.0,
+      "depth": 0.7,
+      "feedback": 0.6,
+      "mix": 0.02,
+      "rate_hz": 0.3,
+      "stages": 8,
+      "type": "phaser"
+    },
+    {
+      "high_cut_hz": 4200.0,
+      "high_shelf_db": 0.0,
+      "low_cut_hz": 20.0,
+      "low_shelf_db": 0.0,
+      "type": "eq"
+    },
+    {
+      "mono_below_hz": 150.0,
+      "type": "widener",
+      "width": 1.2
+    }
+  ],
+  "lfos": [
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.0,
+      "rate_hz": 1.0,
+      "retrigger": true,
+      "shape": "sine",
+      "sync": "1/2"
+    },
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.0,
+      "rate_hz": 1.0,
+      "retrigger": true,
+      "shape": "triangle",
+      "sync": "3/8"
+    },
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.0,
+      "rate_hz": 0.13,
+      "retrigger": false,
+      "shape": "sine"
+    }
+  ],
+  "macros": [
+    {
+      "name": "Coil",
+      "value": 0.55
+    },
+    {
+      "name": "Fold",
+      "value": 0.4
+    },
+    {
+      "name": "Swirl",
+      "value": 0.4
+    }
+  ],
+  "master": {
+    "level_db": -2.6,
+    "velocity_sensitivity": 0.1,
+    "width": 1.0
+  },
+  "modulation": [
+    {
+      "amount": 8.0,
+      "quantize": false,
+      "source": "lfo3",
+      "target": "osc1.detune"
+    },
+    {
+      "amount": 2.6,
+      "quantize": false,
+      "source": "lfo1",
+      "target": "filter1.cutoff",
+      "via": "macro1"
+    },
+    {
+      "amount": 2.4,
+      "quantize": false,
+      "source": "lfo2",
+      "target": "filter2.cutoff",
+      "via": "macro1"
+    },
+    {
+      "amount": 18.0,
+      "quantize": false,
+      "source": "macro2",
+      "target": "fx1.drive"
+    },
+    {
+      "amount": -5.0,
+      "quantize": false,
+      "source": "macro2",
+      "target": "fx1.output"
+    },
+    {
+      "amount": 0.7,
+      "quantize": false,
+      "source": "macro3",
+      "target": "fx2.mix"
+    }
+  ],
+  "oscillators": [
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -8.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 20.0,
+        "spread": 0.3,
+        "voices": 3
+      },
+      "wave": "saw"
+    },
+    {
+      "audible": true,
+      "cents": 11.0,
+      "fm_amount": 1.0,
+      "level_db": -11.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "square"
+    },
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -7.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": -12.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "sine"
+    }
+  ],
+  "schema": "mcpsynth/0.1",
+  "seed": 944,
+  "voice": {
+    "bend_range": 2.0,
+    "chord": [],
+    "glide_mode": "legato",
+    "glide_s": 0.0,
+    "mode": "mono",
+    "mpe_bend_range": 48.0
+  },
+  "wavetables": []
+}

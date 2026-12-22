@@ -1,0 +1,174 @@
+{
+  "name": "Shaker Humanoid",
+  "description": "Sixteenth shakers with a soft push and pull: attack, tone and level are rolled per note. Play: any key, sixteenths.",
+  "tags": [
+    "drum",
+    "shaker",
+    "percussion",
+    "human"
+  ],
+  "envelopes": {
+    "amp": {
+      "attack_curve": -0.4,
+      "attack_s": 0.012906,
+      "decay_s": 0.03,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.04,
+      "sustain": 0.0
+    }
+  },
+  "filter_mix": 0.5,
+  "filter_routing": "series",
+  "filters": [
+    {
+      "cutoff_hz": 4090.5,
+      "drive_db": 0.0,
+      "fm_amount": 1.0,
+      "key_track": 0.0,
+      "resonance": 0.25,
+      "slope_db": 12,
+      "type": "bandpass",
+      "vowel": 0.0
+    },
+    {
+      "cutoff_hz": 3000.0,
+      "drive_db": 0.0,
+      "fm_amount": 1.0,
+      "key_track": 0.0,
+      "resonance": 0.05,
+      "slope_db": 12,
+      "type": "highpass",
+      "vowel": 0.0
+    }
+  ],
+  "fx": [
+    {
+      "damping_hz": 6000.0,
+      "decay_s": 0.5,
+      "mix": 0.0,
+      "predelay_ms": 20.0,
+      "shimmer": 0.0,
+      "shimmer_semitones": 12.0,
+      "size": 0.3,
+      "type": "reverb",
+      "width": 1.0
+    },
+    {
+      "attack_ms": 0.1,
+      "knee_db": 0.0,
+      "makeup_db": 0.0,
+      "mix": 1.0,
+      "mode": "limiter",
+      "ratio": 4.0,
+      "release_ms": 90.0,
+      "sidechain": false,
+      "threshold_db": -16.0,
+      "type": "compressor"
+    }
+  ],
+  "lfos": [],
+  "macros": [
+    {
+      "name": "Grain",
+      "value": 0.5
+    },
+    {
+      "name": "Length",
+      "value": 0.4
+    },
+    {
+      "name": "Room",
+      "value": 0.25
+    }
+  ],
+  "master": {
+    "level_db": 11.7,
+    "velocity_sensitivity": 0.7,
+    "width": 1.0
+  },
+  "modulation": [
+    {
+      "amount": -1.0,
+      "quantize": false,
+      "source": "velocity",
+      "target": "amp_env.attack"
+    },
+    {
+      "amount": 2.0,
+      "quantize": false,
+      "source": "note_random",
+      "target": "amp.level"
+    },
+    {
+      "amount": 0.2,
+      "quantize": false,
+      "source": "note_random2",
+      "target": "filter1.cutoff"
+    },
+    {
+      "amount": 0.5,
+      "quantize": false,
+      "source": "note_random3",
+      "target": "amp_env.attack"
+    },
+    {
+      "amount": 0.5,
+      "quantize": false,
+      "source": "velocity",
+      "target": "filter1.cutoff"
+    },
+    {
+      "amount": 1.2,
+      "quantize": false,
+      "source": "macro1",
+      "target": "filter1.cutoff"
+    },
+    {
+      "amount": 2.5,
+      "quantize": false,
+      "source": "macro2",
+      "target": "amp_env.decay"
+    },
+    {
+      "amount": 1.2,
+      "quantize": false,
+      "source": "macro2",
+      "target": "amp_env.attack"
+    },
+    {
+      "amount": 0.48,
+      "quantize": false,
+      "source": "macro3",
+      "target": "fx1.mix"
+    }
+  ],
+  "oscillators": [
+    {
+      "color": "white",
+      "level_db": -8.0,
+      "pan": 0.0,
+      "stereo": true,
+      "type": "noise"
+    },
+    {
+      "color": "pink",
+      "level_db": -14.0,
+      "pan": 0.0,
+      "stereo": true,
+      "type": "noise"
+    }
+  ],
+  "schema": "mcpsynth/0.1",
+  "seed": 462,
+  "voice": {
+    "bend_range": 2.0,
+    "chord": [],
+    "glide_mode": "legato",
+    "glide_s": 0.0,
+    "mode": "poly",
+    "mpe_bend_range": 48.0
+  },
+  "wavetables": []
+}

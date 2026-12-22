@@ -1,0 +1,179 @@
+{
+  "name": "Rust Cathedral",
+  "description": "A crushed, corroded organ drone tuned by a comb filter, in a very large stone room. Play: C2-C4.",
+  "tags": [
+    "pad",
+    "dark",
+    "lofi",
+    "industrial"
+  ],
+  "envelopes": {
+    "amp": {
+      "attack_curve": 0.0,
+      "attack_s": 1.6,
+      "decay_s": 1.0,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 3.0,
+      "sustain": 0.9
+    }
+  },
+  "filter_mix": 0.5,
+  "filter_routing": "series",
+  "filters": [
+    {
+      "cutoff_hz": 261.63,
+      "drive_db": 0.0,
+      "fm_amount": 1.0,
+      "key_track": 1.0,
+      "resonance": 0.62,
+      "slope_db": 24,
+      "type": "comb",
+      "vowel": 0.0
+    },
+    {
+      "cutoff_hz": 745.06,
+      "drive_db": 0.0,
+      "fm_amount": 1.0,
+      "key_track": 0.0,
+      "resonance": 0.15,
+      "slope_db": 24,
+      "type": "lowpass",
+      "vowel": 0.0
+    }
+  ],
+  "fx": [
+    {
+      "bits": 6,
+      "drive_db": 6.0,
+      "mix": 0.0,
+      "mode": "bitcrush",
+      "output_db": -2.0,
+      "type": "distortion"
+    },
+    {
+      "high_cut_hz": 6000.0,
+      "high_shelf_db": 0.0,
+      "low_cut_hz": 55.0,
+      "low_shelf_db": 0.0,
+      "type": "eq"
+    },
+    {
+      "damping_hz": 3500.0,
+      "decay_s": 7.0,
+      "mix": 0.005,
+      "predelay_ms": 20.0,
+      "shimmer": 0.0,
+      "shimmer_semitones": 12.0,
+      "size": 1.0,
+      "type": "reverb",
+      "width": 1.0
+    }
+  ],
+  "lfos": [
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.0,
+      "rate_hz": 0.12,
+      "retrigger": false,
+      "shape": "sine"
+    },
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.0,
+      "rate_hz": 0.4,
+      "retrigger": false,
+      "shape": "smooth_random"
+    }
+  ],
+  "macros": [
+    {
+      "name": "Rust",
+      "value": 0.4
+    },
+    {
+      "name": "Light",
+      "value": 0.35
+    },
+    {
+      "name": "Nave",
+      "value": 0.5
+    }
+  ],
+  "master": {
+    "level_db": -5.0,
+    "velocity_sensitivity": 0.2,
+    "width": 1.0
+  },
+  "modulation": [
+    {
+      "amount": 0.018,
+      "quantize": false,
+      "source": "lfo1",
+      "target": "filter1.cutoff"
+    },
+    {
+      "amount": 0.6,
+      "quantize": false,
+      "source": "lfo2",
+      "target": "filter2.cutoff"
+    },
+    {
+      "amount": 1.0,
+      "quantize": false,
+      "source": "macro1",
+      "target": "fx1.mix"
+    },
+    {
+      "amount": 2.6,
+      "quantize": false,
+      "source": "macro2",
+      "target": "filter2.cutoff"
+    },
+    {
+      "amount": 0.65,
+      "quantize": false,
+      "source": "macro3",
+      "target": "fx3.mix"
+    }
+  ],
+  "oscillators": [
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -9.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 14.0,
+        "spread": 0.6,
+        "voices": 3
+      },
+      "wave": "saw"
+    },
+    {
+      "color": "brown",
+      "level_db": -20.0,
+      "pan": 0.0,
+      "stereo": true,
+      "type": "noise"
+    }
+  ],
+  "schema": "mcpsynth/0.1",
+  "seed": 369,
+  "voice": {
+    "bend_range": 2.0,
+    "chord": [],
+    "glide_mode": "legato",
+    "glide_s": 0.0,
+    "mode": "poly",
+    "mpe_bend_range": 48.0
+  },
+  "wavetables": []
+}

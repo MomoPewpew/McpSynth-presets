@@ -1,0 +1,238 @@
+{
+  "name": "Duet for One",
+  "description": "Every key plays itself and, a moment later, a quiet harmony a sixth above: a partner who listens. Play: C3-C5, slow tunes.",
+  "tags": [
+    "harmony",
+    "performance",
+    "delayed layer",
+    "folk"
+  ],
+  "envelopes": {
+    "amp": {
+      "attack_curve": 0.0,
+      "attack_s": 0.015,
+      "decay_s": 0.6,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.4,
+      "sustain": 0.65
+    }
+  },
+  "filter_mix": 0.5,
+  "filter_routing": "series",
+  "filters": [
+    {
+      "cutoff_hz": 3000.0,
+      "drive_db": 0.0,
+      "fm_amount": 1.0,
+      "key_track": 0.0,
+      "resonance": 0.1,
+      "slope_db": 12,
+      "type": "lowpass",
+      "vowel": 0.0
+    }
+  ],
+  "fx": [
+    {
+      "damping_hz": 6000.0,
+      "decay_s": 1.8,
+      "mix": 0.0,
+      "predelay_ms": 20.0,
+      "shimmer": 0.0,
+      "shimmer_semitones": 12.0,
+      "size": 0.7,
+      "type": "reverb",
+      "width": 1.0
+    },
+    {
+      "attack_ms": 0.1,
+      "knee_db": 0.0,
+      "makeup_db": 0.0,
+      "mix": 1.0,
+      "mode": "limiter",
+      "ratio": 4.0,
+      "release_ms": 90.0,
+      "sidechain": false,
+      "threshold_db": -5.0,
+      "type": "compressor"
+    }
+  ],
+  "lfos": [
+    {
+      "fade_in_s": 0.5,
+      "phase": 0.0,
+      "rate_hz": 4.6,
+      "retrigger": true,
+      "shape": "sine"
+    }
+  ],
+  "macros": [
+    {
+      "name": "Partner",
+      "value": 0.5
+    },
+    {
+      "name": "Reediness",
+      "value": 0.4
+    },
+    {
+      "name": "Barn",
+      "value": 0.35
+    }
+  ],
+  "master": {
+    "level_db": -2.6,
+    "velocity_sensitivity": 0.4,
+    "width": 1.0
+  },
+  "modulation": [
+    {
+      "amount": 0.09,
+      "quantize": false,
+      "source": "lfo1",
+      "target": "pitch"
+    },
+    {
+      "amount": 0.7,
+      "quantize": false,
+      "source": "velocity",
+      "target": "filter1.cutoff"
+    },
+    {
+      "amount": 16.0,
+      "quantize": false,
+      "source": "macro1",
+      "target": "osc3.level"
+    },
+    {
+      "amount": 16.0,
+      "quantize": false,
+      "source": "macro1",
+      "target": "osc4.level"
+    },
+    {
+      "amount": 14.0,
+      "quantize": false,
+      "source": "macro2",
+      "target": "osc2.level"
+    },
+    {
+      "amount": 8.0,
+      "quantize": false,
+      "source": "macro2",
+      "target": "osc4.level"
+    },
+    {
+      "amount": 0.42857,
+      "quantize": false,
+      "source": "macro3",
+      "target": "fx1.mix"
+    }
+  ],
+  "oscillators": [
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -5.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "triangle"
+    },
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -25.6,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "saw"
+    },
+    {
+      "amp_env": {
+        "attack_curve": 0.0,
+        "attack_s": 0.06,
+        "decay_s": 0.6,
+        "delay_s": 0.22,
+        "hold_s": 0.0,
+        "loop": false,
+        "release_s": 0.4,
+        "sustain": 0.6
+      },
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -19.0,
+      "pan": 0.5,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 9.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "triangle"
+    },
+    {
+      "amp_env": {
+        "attack_curve": 0.0,
+        "attack_s": 0.06,
+        "decay_s": 0.6,
+        "delay_s": 0.22,
+        "hold_s": 0.0,
+        "loop": false,
+        "release_s": 0.4,
+        "sustain": 0.6
+      },
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -37.2,
+      "pan": 0.5,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 9.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "saw"
+    }
+  ],
+  "schema": "mcpsynth/0.1",
+  "seed": 86,
+  "voice": {
+    "bend_range": 2.0,
+    "chord": [],
+    "glide_mode": "legato",
+    "glide_s": 0.0,
+    "mode": "poly",
+    "mpe_bend_range": 48.0
+  },
+  "wavetables": []
+}

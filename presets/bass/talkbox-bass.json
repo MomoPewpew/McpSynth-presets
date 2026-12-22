@@ -1,0 +1,190 @@
+{
+  "name": "Talkbox Bass",
+  "description": "Every note says a small 'yaow': a vowel filter sweeps from U to A each time you press a key. Play: C1-C3.",
+  "tags": [
+    "bass",
+    "vowel",
+    "funk",
+    "talkbox"
+  ],
+  "envelopes": {
+    "amp": {
+      "attack_curve": 0.0,
+      "attack_s": 0.004,
+      "decay_s": 0.5,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.1,
+      "sustain": 0.8
+    },
+    "env1": {
+      "attack_curve": 0.4,
+      "attack_s": 0.12,
+      "decay_s": 0.7,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.1,
+      "sustain": 0.15
+    }
+  },
+  "filter_mix": 0.5,
+  "filter_routing": "series",
+  "filters": [
+    {
+      "cutoff_hz": 1202.1,
+      "drive_db": 0.0,
+      "fm_amount": 1.0,
+      "key_track": 0.0,
+      "resonance": 0.65,
+      "slope_db": 24,
+      "type": "formant",
+      "vowel": 0.9
+    },
+    {
+      "cutoff_hz": 3500.0,
+      "drive_db": 0.0,
+      "fm_amount": 1.0,
+      "key_track": 0.0,
+      "resonance": 0.1,
+      "slope_db": 24,
+      "type": "lowpass",
+      "vowel": 0.0
+    }
+  ],
+  "fx": [
+    {
+      "bits": 8,
+      "drive_db": 1.4,
+      "mix": 0.8,
+      "mode": "soft",
+      "output_db": 0.1,
+      "type": "distortion"
+    },
+    {
+      "mono_below_hz": 120.0,
+      "type": "widener",
+      "width": 1.0
+    }
+  ],
+  "lfos": [],
+  "macros": [
+    {
+      "name": "Speed",
+      "value": 0.5
+    },
+    {
+      "name": "Throat",
+      "value": 0.5
+    },
+    {
+      "name": "Drive",
+      "value": 0.3
+    }
+  ],
+  "master": {
+    "level_db": -6.2,
+    "velocity_sensitivity": 0.4,
+    "width": 1.0
+  },
+  "modulation": [
+    {
+      "amount": -0.75,
+      "quantize": false,
+      "source": "env1",
+      "target": "filter1.vowel"
+    },
+    {
+      "amount": 0.8,
+      "quantize": false,
+      "source": "velocity",
+      "target": "filter2.cutoff"
+    },
+    {
+      "amount": -0.5,
+      "quantize": false,
+      "source": "mod_wheel",
+      "target": "filter1.vowel"
+    },
+    {
+      "amount": -2.0,
+      "quantize": false,
+      "source": "macro1",
+      "target": "env1.decay"
+    },
+    {
+      "amount": -2.0,
+      "quantize": false,
+      "source": "macro1",
+      "target": "env1.attack"
+    },
+    {
+      "amount": 1.0,
+      "quantize": false,
+      "source": "macro2",
+      "target": "filter1.cutoff"
+    },
+    {
+      "amount": 22.0,
+      "quantize": false,
+      "source": "macro3",
+      "target": "fx1.drive"
+    },
+    {
+      "amount": -7.0,
+      "quantize": false,
+      "source": "macro3",
+      "target": "fx1.output"
+    }
+  ],
+  "oscillators": [
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -6.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "saw"
+    },
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -9.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": -12.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "square"
+    }
+  ],
+  "schema": "mcpsynth/0.1",
+  "seed": 153,
+  "voice": {
+    "bend_range": 2.0,
+    "chord": [],
+    "glide_mode": "legato",
+    "glide_s": 0.06,
+    "mode": "legato",
+    "mpe_bend_range": 48.0
+  },
+  "wavetables": []
+}

@@ -1,0 +1,213 @@
+{
+  "name": "Swarm of Light",
+  "description": "Every note is a small swarm whose tuning, position and brightness wander on their own; loose at first, then settling. Play: C4-C6.",
+  "tags": [
+    "pad",
+    "organic",
+    "random",
+    "high"
+  ],
+  "envelopes": {
+    "amp": {
+      "attack_curve": 0.0,
+      "attack_s": 0.6,
+      "decay_s": 1.0,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 2.4,
+      "sustain": 0.85
+    },
+    "env1": {
+      "attack_curve": 0.0,
+      "attack_s": 0.001,
+      "decay_s": 1.8,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.5,
+      "sustain": 0.0
+    }
+  },
+  "filter_mix": 0.5,
+  "filter_routing": "series",
+  "filters": [
+    {
+      "cutoff_hz": 2186.3,
+      "drive_db": 0.0,
+      "fm_amount": 1.0,
+      "key_track": 0.3,
+      "resonance": 0.1,
+      "slope_db": 12,
+      "type": "lowpass",
+      "vowel": 0.0
+    }
+  ],
+  "fx": [
+    {
+      "damping_hz": 9000.0,
+      "decay_s": 5.0,
+      "mix": 0.08,
+      "predelay_ms": 20.0,
+      "shimmer": 0.0,
+      "shimmer_semitones": 12.0,
+      "size": 0.7,
+      "type": "reverb",
+      "width": 1.0
+    },
+    {
+      "high_cut_hz": 20000.0,
+      "high_shelf_db": 0.0,
+      "low_cut_hz": 110.0,
+      "low_shelf_db": 0.0,
+      "type": "eq"
+    }
+  ],
+  "lfos": [
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.0,
+      "rate_hz": 0.5,
+      "retrigger": true,
+      "shape": "smooth_random"
+    },
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.0,
+      "rate_hz": 0.8,
+      "retrigger": true,
+      "shape": "smooth_random"
+    },
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.0,
+      "rate_hz": 0.35,
+      "retrigger": true,
+      "shape": "smooth_random"
+    }
+  ],
+  "macros": [
+    {
+      "name": "Swarm",
+      "value": 0.35
+    },
+    {
+      "name": "Light",
+      "value": 0.5
+    },
+    {
+      "name": "Space",
+      "value": 0.4
+    }
+  ],
+  "master": {
+    "level_db": -6.6,
+    "velocity_sensitivity": 0.3,
+    "width": 1.0
+  },
+  "modulation": [
+    {
+      "amount": 0.3,
+      "quantize": false,
+      "source": "lfo1",
+      "target": "osc1.position"
+    },
+    {
+      "amount": 0.35,
+      "quantize": false,
+      "source": "lfo2",
+      "target": "amp.pan"
+    },
+    {
+      "amount": 0.7,
+      "quantize": false,
+      "source": "lfo3",
+      "target": "filter1.cutoff"
+    },
+    {
+      "amount": 34.0,
+      "quantize": false,
+      "source": "env1",
+      "target": "osc1.detune"
+    },
+    {
+      "amount": 0.05,
+      "quantize": false,
+      "source": "note_random",
+      "target": "pitch"
+    },
+    {
+      "amount": 40.0,
+      "quantize": false,
+      "source": "macro1",
+      "target": "osc1.detune"
+    },
+    {
+      "amount": 45.0,
+      "quantize": false,
+      "source": "macro1",
+      "target": "osc2.detune"
+    },
+    {
+      "amount": 2.5,
+      "quantize": false,
+      "source": "macro2",
+      "target": "filter1.cutoff"
+    },
+    {
+      "amount": 0.55,
+      "quantize": false,
+      "source": "macro3",
+      "target": "fx1.mix"
+    }
+  ],
+  "oscillators": [
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -8.0,
+      "pan": 0.0,
+      "position": 0.3,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "table": "sparse",
+      "type": "wavetable",
+      "unison": {
+        "detune_cents": 0.0,
+        "spread": 1.0,
+        "voices": 6
+      }
+    },
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -12.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 12.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 2.25,
+        "spread": 1.0,
+        "voices": 3
+      },
+      "wave": "triangle"
+    }
+  ],
+  "schema": "mcpsynth/0.1",
+  "seed": 306,
+  "voice": {
+    "bend_range": 2.0,
+    "chord": [],
+    "glide_mode": "legato",
+    "glide_s": 0.0,
+    "mode": "poly",
+    "mpe_bend_range": 48.0
+  },
+  "wavetables": []
+}

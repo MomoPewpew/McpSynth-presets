@@ -1,0 +1,236 @@
+{
+  "name": "Paper Reed",
+  "description": "A hand-drawn odd-harmonic wave with a puff of breath on every note: somewhere between a duduk and a harmonica. Play: C3-C5, pressure swells.",
+  "tags": [
+    "lead",
+    "reed",
+    "woody",
+    "custom wavetable"
+  ],
+  "envelopes": {
+    "amp": {
+      "attack_curve": 0.4,
+      "attack_s": 0.05,
+      "decay_s": 0.3,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.14,
+      "sustain": 0.9
+    },
+    "env1": {
+      "attack_curve": 0.0,
+      "attack_s": 0.02,
+      "decay_s": 0.18,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.1,
+      "sustain": 0.25
+    }
+  },
+  "filter_mix": 0.5,
+  "filter_routing": "series",
+  "filters": [
+    {
+      "cutoff_hz": 3200.0,
+      "drive_db": 0.0,
+      "fm_amount": 1.0,
+      "key_track": 0.4,
+      "resonance": 0.1,
+      "slope_db": 12,
+      "type": "lowpass",
+      "vowel": 0.0
+    }
+  ],
+  "fx": [
+    {
+      "damping_hz": 6000.0,
+      "decay_s": 2.2,
+      "mix": 0.005,
+      "predelay_ms": 20.0,
+      "shimmer": 0.0,
+      "shimmer_semitones": 12.0,
+      "size": 0.7,
+      "type": "reverb",
+      "width": 1.0
+    }
+  ],
+  "lfos": [
+    {
+      "fade_in_s": 0.5,
+      "phase": 0.0,
+      "rate_hz": 4.7,
+      "retrigger": true,
+      "shape": "sine"
+    },
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.0,
+      "rate_hz": 3.0,
+      "retrigger": true,
+      "shape": "smooth_random"
+    }
+  ],
+  "macros": [
+    {
+      "name": "Breath",
+      "value": 0.4
+    },
+    {
+      "name": "Reed",
+      "value": 0.3
+    },
+    {
+      "name": "Space",
+      "value": 0.35
+    }
+  ],
+  "master": {
+    "level_db": -3.5,
+    "velocity_sensitivity": 0.5,
+    "width": 1.0
+  },
+  "modulation": [
+    {
+      "amount": 0.35,
+      "quantize": false,
+      "source": "env1",
+      "target": "osc1.position"
+    },
+    {
+      "amount": 0.13,
+      "quantize": false,
+      "source": "lfo1",
+      "target": "pitch"
+    },
+    {
+      "amount": 0.07,
+      "quantize": false,
+      "source": "lfo2",
+      "target": "osc1.position"
+    },
+    {
+      "amount": 0.3,
+      "quantize": false,
+      "source": "velocity",
+      "target": "osc1.position"
+    },
+    {
+      "amount": 0.4,
+      "quantize": false,
+      "source": "aftertouch",
+      "target": "osc1.position"
+    },
+    {
+      "amount": 4.0,
+      "quantize": false,
+      "source": "aftertouch",
+      "target": "amp.level"
+    },
+    {
+      "amount": 22.0,
+      "quantize": false,
+      "source": "macro1",
+      "target": "osc2.level"
+    },
+    {
+      "amount": 0.6,
+      "quantize": false,
+      "source": "macro2",
+      "target": "osc1.position"
+    },
+    {
+      "amount": 0.5,
+      "quantize": false,
+      "source": "macro3",
+      "target": "fx1.mix"
+    }
+  ],
+  "oscillators": [
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -5.0,
+      "pan": 0.0,
+      "position": 0.02,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "table": "reed",
+      "type": "wavetable",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      }
+    },
+    {
+      "color": "pink",
+      "level_db": -38.8,
+      "pan": 0.0,
+      "stereo": true,
+      "type": "noise"
+    },
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -20.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 12.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "sine"
+    }
+  ],
+  "schema": "mcpsynth/0.1",
+  "seed": 920,
+  "voice": {
+    "bend_range": 2.0,
+    "chord": [],
+    "glide_mode": "legato",
+    "glide_s": 0.04,
+    "mode": "legato",
+    "mpe_bend_range": 48.0
+  },
+  "wavetables": [
+    {
+      "harmonics": [
+        [
+          1.0,
+          0.05,
+          0.6,
+          0.04,
+          0.3,
+          0.02,
+          0.12
+        ],
+        [
+          1.0,
+          0.1,
+          0.8,
+          0.12,
+          0.62,
+          0.1,
+          0.45,
+          0.08,
+          0.3,
+          0.05,
+          0.18,
+          0.03,
+          0.1
+        ]
+      ],
+      "name": "reed"
+    }
+  ]
+}

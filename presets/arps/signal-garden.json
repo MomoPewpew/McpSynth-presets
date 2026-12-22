@@ -1,0 +1,228 @@
+{
+  "name": "Signal Garden",
+  "description": "A chord whose echoes do the sequencing: short pings fed to two delays that never agree. Play: hold chords, C3-C5.",
+  "tags": [
+    "sequence",
+    "delay",
+    "polyrhythm",
+    "ambient"
+  ],
+  "envelopes": {
+    "amp": {
+      "attack_curve": 0.0,
+      "attack_s": 0.001,
+      "decay_s": 0.1,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.1,
+      "sustain": 1.0
+    }
+  },
+  "filter_mix": 0.5,
+  "filter_routing": "series",
+  "filters": [
+    {
+      "cutoff_hz": 4200.0,
+      "drive_db": 0.0,
+      "fm_amount": 1.0,
+      "key_track": 0.0,
+      "resonance": 0.1,
+      "slope_db": 12,
+      "type": "lowpass",
+      "vowel": 0.0
+    }
+  ],
+  "fx": [
+    {
+      "feedback": 0.65,
+      "mix": 0.06,
+      "ping_pong": true,
+      "sync": "3/16",
+      "time_s": 0.375,
+      "tone_hz": 4500.0,
+      "type": "delay"
+    },
+    {
+      "feedback": 0.5,
+      "mix": 0.06,
+      "ping_pong": true,
+      "sync": "5/16",
+      "time_s": 0.375,
+      "tone_hz": 2800.0,
+      "type": "delay"
+    },
+    {
+      "damping_hz": 6000.0,
+      "decay_s": 3.0,
+      "mix": 0.0,
+      "predelay_ms": 20.0,
+      "shimmer": 0.0,
+      "shimmer_semitones": 12.0,
+      "size": 0.7,
+      "type": "reverb",
+      "width": 1.0
+    },
+    {
+      "attack_ms": 0.1,
+      "knee_db": 0.0,
+      "makeup_db": 0.0,
+      "mix": 1.0,
+      "mode": "limiter",
+      "ratio": 4.0,
+      "release_ms": 90.0,
+      "sidechain": false,
+      "threshold_db": -3.1,
+      "type": "compressor"
+    }
+  ],
+  "lfos": [
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.0,
+      "rate_hz": 1.0,
+      "retrigger": false,
+      "shape": "saw",
+      "sync": "1/2"
+    },
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.0,
+      "rate_hz": 1.0,
+      "retrigger": false,
+      "shape": "sine",
+      "sync": "6/1"
+    }
+  ],
+  "macros": [
+    {
+      "name": "Ping",
+      "value": 0.4
+    },
+    {
+      "name": "Garden",
+      "value": 0.6
+    },
+    {
+      "name": "Mist",
+      "value": 0.4
+    }
+  ],
+  "master": {
+    "level_db": 0.2,
+    "velocity_sensitivity": 0.1,
+    "width": 1.0
+  },
+  "modulation": [
+    {
+      "amount": 60.0,
+      "curve": [
+        [
+          -1.0,
+          0.0
+        ],
+        [
+          -0.8,
+          -0.1
+        ],
+        [
+          -0.4,
+          -0.5
+        ],
+        [
+          0.0,
+          -1.0
+        ],
+        [
+          1.0,
+          -1.0
+        ]
+      ],
+      "quantize": false,
+      "source": "lfo1",
+      "target": "amp.level"
+    },
+    {
+      "amount": 0.5,
+      "quantize": false,
+      "source": "lfo2",
+      "target": "osc1.index"
+    },
+    {
+      "amount": 1.8,
+      "quantize": false,
+      "source": "macro1",
+      "target": "osc1.index"
+    },
+    {
+      "amount": 0.6,
+      "quantize": false,
+      "source": "macro2",
+      "target": "fx1.mix"
+    },
+    {
+      "amount": 0.5,
+      "quantize": false,
+      "source": "macro2",
+      "target": "fx2.mix"
+    },
+    {
+      "amount": 0.5,
+      "quantize": false,
+      "source": "macro3",
+      "target": "fx3.mix"
+    }
+  ],
+  "oscillators": [
+    {
+      "audible": true,
+      "carrier_ratio": 1.0,
+      "cents": 0.0,
+      "feedback": 0.0,
+      "fm_amount": 1.0,
+      "index": 0.08,
+      "level_db": -5.0,
+      "mod_fixed_hz": 0.0,
+      "mod_ratio": 2.0,
+      "pan": 0.0,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "type": "fm",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      }
+    },
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -9.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "sine"
+    }
+  ],
+  "schema": "mcpsynth/0.1",
+  "seed": 234,
+  "voice": {
+    "bend_range": 2.0,
+    "chord": [],
+    "glide_mode": "legato",
+    "glide_s": 0.0,
+    "mode": "poly",
+    "mpe_bend_range": 48.0
+  },
+  "wavetables": []
+}

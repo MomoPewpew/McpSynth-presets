@@ -1,0 +1,202 @@
+{
+  "name": "Throat Singer",
+  "description": "One low drone, and a whistle that walks up its overtones: Overtone picks which harmonic sings. Play: C2-G3, one held note; turn Overtone.",
+  "tags": [
+    "vocal",
+    "throat singing",
+    "drone",
+    "harmonics"
+  ],
+  "envelopes": {
+    "amp": {
+      "attack_curve": 0.0,
+      "attack_s": 0.2,
+      "decay_s": 0.5,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.4,
+      "sustain": 1.0
+    }
+  },
+  "filter_mix": 0.575,
+  "filter_routing": "parallel",
+  "filters": [
+    {
+      "cutoff_hz": 1206.1,
+      "drive_db": 0.0,
+      "fm_amount": 1.0,
+      "key_track": 1.0,
+      "resonance": 0.95,
+      "slope_db": 24,
+      "type": "bandpass",
+      "vowel": 0.0
+    },
+    {
+      "cutoff_hz": 520.0,
+      "drive_db": 0.0,
+      "fm_amount": 1.0,
+      "key_track": 0.0,
+      "resonance": 0.05,
+      "slope_db": 24,
+      "type": "lowpass",
+      "vowel": 0.0
+    }
+  ],
+  "fx": [
+    {
+      "damping_hz": 6000.0,
+      "decay_s": 2.6,
+      "mix": 0.0,
+      "predelay_ms": 20.0,
+      "shimmer": 0.0,
+      "shimmer_semitones": 12.0,
+      "size": 0.7,
+      "type": "reverb",
+      "width": 1.0
+    },
+    {
+      "high_cut_hz": 6000.0,
+      "high_shelf_db": 0.0,
+      "low_cut_hz": 20.0,
+      "low_shelf_db": 0.0,
+      "type": "eq"
+    }
+  ],
+  "lfos": [
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.0,
+      "rate_hz": 0.7,
+      "retrigger": false,
+      "shape": "smooth_random"
+    },
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.0,
+      "rate_hz": 4.4,
+      "retrigger": false,
+      "shape": "sine"
+    },
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.0,
+      "rate_hz": 1.0,
+      "retrigger": false,
+      "shape": "sample_hold",
+      "sync": "1/4"
+    }
+  ],
+  "macros": [
+    {
+      "name": "Overtone",
+      "value": 0.5
+    },
+    {
+      "name": "Whistle",
+      "value": 0.55
+    },
+    {
+      "name": "Steppe",
+      "value": 0.4
+    }
+  ],
+  "master": {
+    "level_db": 12.0,
+    "velocity_sensitivity": 0.1,
+    "width": 1.0
+  },
+  "modulation": [
+    {
+      "amount": 0.8,
+      "quantize": false,
+      "source": "lfo2",
+      "target": "amp.level"
+    },
+    {
+      "amount": 0.05,
+      "quantize": false,
+      "source": "lfo1",
+      "target": "osc2.pitch"
+    },
+    {
+      "amount": 1.0,
+      "quantize": false,
+      "source": "mod_wheel",
+      "target": "filter1.cutoff"
+    },
+    {
+      "amount": 1.6,
+      "quantize": false,
+      "source": "macro1",
+      "target": "filter1.cutoff"
+    },
+    {
+      "amount": -0.5,
+      "quantize": false,
+      "source": "macro2",
+      "target": "filter_mix"
+    },
+    {
+      "amount": 0.5,
+      "quantize": false,
+      "source": "macro3",
+      "target": "fx1.mix"
+    },
+    {
+      "amount": 0.75,
+      "quantize": false,
+      "source": "lfo3",
+      "target": "filter1.cutoff"
+    }
+  ],
+  "oscillators": [
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -8.0,
+      "pan": 0.0,
+      "pulse_width": 0.12,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "pulse"
+    },
+    {
+      "audible": true,
+      "cents": 3.0,
+      "fm_amount": 1.0,
+      "level_db": -14.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "saw"
+    }
+  ],
+  "schema": "mcpsynth/0.1",
+  "seed": 277,
+  "voice": {
+    "bend_range": 2.0,
+    "chord": [],
+    "glide_mode": "legato",
+    "glide_s": 0.1,
+    "mode": "mono",
+    "mpe_bend_range": 48.0
+  },
+  "wavetables": []
+}

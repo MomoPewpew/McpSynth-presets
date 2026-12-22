@@ -1,0 +1,185 @@
+{
+  "name": "Sidechained Sunset",
+  "description": "A wide saw pad that ducks under your kick: route the kick to McpSynth's Sidechain input. Without one it is simply a wide pad. Play: C3-C5; needs a kick on the Sidechain input.",
+  "tags": [
+    "pad",
+    "sidechain",
+    "house",
+    "wide"
+  ],
+  "envelopes": {
+    "amp": {
+      "attack_curve": 0.0,
+      "attack_s": 0.06,
+      "decay_s": 0.5,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.7,
+      "sustain": 0.9
+    }
+  },
+  "filter_mix": 0.5,
+  "filter_routing": "series",
+  "filters": [
+    {
+      "cutoff_hz": 1085.6,
+      "drive_db": 0.0,
+      "fm_amount": 1.0,
+      "key_track": 0.0,
+      "resonance": 0.12,
+      "slope_db": 24,
+      "type": "lowpass",
+      "vowel": 0.0
+    }
+  ],
+  "fx": [
+    {
+      "delay_ms": 12.0,
+      "depth_ms": 3.0,
+      "mix": 0.2,
+      "rate_hz": 0.4,
+      "type": "chorus",
+      "voices": 2
+    },
+    {
+      "damping_hz": 6000.0,
+      "decay_s": 2.6,
+      "mix": 0.005,
+      "predelay_ms": 20.0,
+      "shimmer": 0.0,
+      "shimmer_semitones": 12.0,
+      "size": 0.7,
+      "type": "reverb",
+      "width": 1.0
+    },
+    {
+      "attack_ms": 2.0,
+      "knee_db": 6.0,
+      "makeup_db": 0.0,
+      "mix": 1.0,
+      "mode": "compressor",
+      "ratio": 10.0,
+      "release_ms": 220.0,
+      "sidechain": true,
+      "threshold_db": -14.0,
+      "type": "compressor"
+    },
+    {
+      "attack_ms": 0.1,
+      "knee_db": 0.0,
+      "makeup_db": 0.0,
+      "mix": 1.0,
+      "mode": "limiter",
+      "ratio": 4.0,
+      "release_ms": 90.0,
+      "sidechain": false,
+      "threshold_db": -4.7,
+      "type": "compressor"
+    }
+  ],
+  "lfos": [
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.0,
+      "rate_hz": 1.0,
+      "retrigger": false,
+      "shape": "sine",
+      "sync": "4/1"
+    }
+  ],
+  "macros": [
+    {
+      "name": "Pump",
+      "value": 0.6
+    },
+    {
+      "name": "Sunset",
+      "value": 0.45
+    },
+    {
+      "name": "Space",
+      "value": 0.35
+    }
+  ],
+  "master": {
+    "level_db": 2.0,
+    "velocity_sensitivity": 0.2,
+    "width": 1.0
+  },
+  "modulation": [
+    {
+      "amount": 0.7,
+      "quantize": false,
+      "source": "lfo1",
+      "target": "filter1.cutoff"
+    },
+    {
+      "amount": -30.0,
+      "quantize": false,
+      "source": "macro1",
+      "target": "fx3.threshold"
+    },
+    {
+      "amount": 2.8,
+      "quantize": false,
+      "source": "macro2",
+      "target": "filter1.cutoff"
+    },
+    {
+      "amount": 0.5,
+      "quantize": false,
+      "source": "macro3",
+      "target": "fx2.mix"
+    }
+  ],
+  "oscillators": [
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -9.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 22.0,
+        "spread": 1.0,
+        "voices": 6
+      },
+      "wave": "saw"
+    },
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -15.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": -12.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 9.0,
+        "spread": 0.4,
+        "voices": 2
+      },
+      "wave": "square"
+    }
+  ],
+  "schema": "mcpsynth/0.1",
+  "seed": 782,
+  "voice": {
+    "bend_range": 2.0,
+    "chord": [],
+    "glide_mode": "legato",
+    "glide_s": 0.0,
+    "mode": "poly",
+    "mpe_bend_range": 48.0
+  },
+  "wavetables": []
+}

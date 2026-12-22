@@ -1,0 +1,193 @@
+{
+  "name": "Dub Cathedral Chords",
+  "description": "Short pads whose reverb opens wide on the last beat of every bar, like a hand on the send knob. Play: C3-C5, stabs or long notes.",
+  "tags": [
+    "pad",
+    "dub",
+    "synced",
+    "reverb throw"
+  ],
+  "envelopes": {
+    "amp": {
+      "attack_curve": 0.0,
+      "attack_s": 0.03,
+      "decay_s": 0.3,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.25,
+      "sustain": 0.4
+    },
+    "env1": {
+      "attack_curve": 0.0,
+      "attack_s": 0.01,
+      "decay_s": 0.5,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.3,
+      "sustain": 0.0
+    }
+  },
+  "filter_mix": 0.5,
+  "filter_routing": "series",
+  "filters": [
+    {
+      "cutoff_hz": 709.54,
+      "drive_db": 0.0,
+      "fm_amount": 1.0,
+      "key_track": 0.0,
+      "resonance": 0.2,
+      "slope_db": 24,
+      "type": "lowpass",
+      "vowel": 0.0
+    }
+  ],
+  "fx": [
+    {
+      "feedback": 0.5,
+      "mix": 0.16,
+      "ping_pong": true,
+      "sync": "1/8d",
+      "time_s": 0.375,
+      "tone_hz": 2600.0,
+      "type": "delay"
+    },
+    {
+      "damping_hz": 3500.0,
+      "decay_s": 5.0,
+      "mix": 0.28,
+      "predelay_ms": 20.0,
+      "shimmer": 0.0,
+      "shimmer_semitones": 12.0,
+      "size": 0.95,
+      "type": "reverb",
+      "width": 1.0
+    },
+    {
+      "high_cut_hz": 20000.0,
+      "high_shelf_db": 0.0,
+      "low_cut_hz": 80.0,
+      "low_shelf_db": 0.0,
+      "type": "eq"
+    }
+  ],
+  "lfos": [
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.5,
+      "rate_hz": 1.0,
+      "retrigger": false,
+      "shape": "sine",
+      "sync": "1/1"
+    }
+  ],
+  "macros": [
+    {
+      "name": "Throw",
+      "value": 0.5
+    },
+    {
+      "name": "Tone",
+      "value": 0.45
+    },
+    {
+      "name": "Length",
+      "value": 0.5
+    }
+  ],
+  "master": {
+    "level_db": -2.0,
+    "velocity_sensitivity": 0.3,
+    "width": 1.0
+  },
+  "modulation": [
+    {
+      "amount": 1.0,
+      "quantize": false,
+      "source": "env1",
+      "target": "filter1.cutoff"
+    },
+    {
+      "amount": 0.45,
+      "quantize": false,
+      "source": "lfo1",
+      "target": "fx2.mix",
+      "via": "macro1"
+    },
+    {
+      "amount": 0.3,
+      "quantize": false,
+      "source": "lfo1",
+      "target": "fx1.mix",
+      "via": "macro1"
+    },
+    {
+      "amount": 2.4,
+      "quantize": false,
+      "source": "macro2",
+      "target": "filter1.cutoff"
+    },
+    {
+      "amount": 2.0,
+      "quantize": false,
+      "source": "macro3",
+      "target": "amp_env.decay"
+    },
+    {
+      "amount": 2.0,
+      "quantize": false,
+      "source": "macro3",
+      "target": "amp_env.release"
+    }
+  ],
+  "oscillators": [
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -10.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 11.0,
+        "spread": 0.7,
+        "voices": 3
+      },
+      "wave": "saw"
+    },
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -9.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "triangle"
+    }
+  ],
+  "schema": "mcpsynth/0.1",
+  "seed": 865,
+  "voice": {
+    "bend_range": 2.0,
+    "chord": [],
+    "glide_mode": "legato",
+    "glide_s": 0.0,
+    "mode": "poly",
+    "mpe_bend_range": 48.0
+  },
+  "wavetables": []
+}

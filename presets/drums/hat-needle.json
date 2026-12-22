@@ -1,0 +1,200 @@
+{
+  "name": "Hat Needle",
+  "description": "Tight closed hat: three clashing cross-modulated squares and a wisp of noise. Play: any key.",
+  "tags": [
+    "drum",
+    "hi-hat",
+    "closed",
+    "metallic"
+  ],
+  "envelopes": {
+    "amp": {
+      "attack_curve": 0.0,
+      "attack_s": 0.0005,
+      "decay_s": 0.025305,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.03,
+      "sustain": 0.0
+    }
+  },
+  "filter_mix": 0.5,
+  "filter_routing": "series",
+  "filters": [
+    {
+      "cutoff_hz": 9700.6,
+      "drive_db": 0.0,
+      "fm_amount": 1.0,
+      "key_track": 0.0,
+      "resonance": 0.15,
+      "slope_db": 24,
+      "type": "highpass",
+      "vowel": 0.0
+    }
+  ],
+  "fx": [
+    {
+      "high_cut_hz": 16000.0,
+      "high_shelf_db": 0.0,
+      "low_cut_hz": 20.0,
+      "low_shelf_db": 0.0,
+      "type": "eq"
+    },
+    {
+      "attack_ms": 0.1,
+      "knee_db": 0.0,
+      "makeup_db": 0.0,
+      "mix": 1.0,
+      "mode": "limiter",
+      "ratio": 4.0,
+      "release_ms": 90.0,
+      "sidechain": false,
+      "threshold_db": -2.9,
+      "type": "compressor"
+    }
+  ],
+  "lfos": [],
+  "macros": [
+    {
+      "name": "Length",
+      "value": 0.35
+    },
+    {
+      "name": "Metal",
+      "value": 0.5
+    },
+    {
+      "name": "Tone",
+      "value": 0.5
+    }
+  ],
+  "master": {
+    "level_db": -5.8,
+    "velocity_sensitivity": 0.7,
+    "width": 1.0
+  },
+  "modulation": [
+    {
+      "amount": 0.6,
+      "quantize": false,
+      "source": "velocity",
+      "target": "amp_env.decay"
+    },
+    {
+      "amount": 1.0,
+      "quantize": false,
+      "source": "note_random",
+      "target": "amp.level"
+    },
+    {
+      "amount": 0.08,
+      "quantize": false,
+      "source": "note_random2",
+      "target": "filter1.cutoff"
+    },
+    {
+      "amount": 3.2,
+      "quantize": false,
+      "source": "macro1",
+      "target": "amp_env.decay"
+    },
+    {
+      "amount": 14.0,
+      "quantize": false,
+      "source": "macro2",
+      "target": "osc2.level"
+    },
+    {
+      "amount": 14.0,
+      "quantize": false,
+      "source": "macro2",
+      "target": "osc3.level"
+    },
+    {
+      "amount": -1.2,
+      "quantize": false,
+      "source": "macro3",
+      "target": "filter1.cutoff"
+    }
+  ],
+  "oscillators": [
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fixed_hz": 1047.0,
+      "fm_amount": 1.0,
+      "level_db": -12.0,
+      "pan": -0.3,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "square"
+    },
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fixed_hz": 1481.0,
+      "fm_amount": 2.2,
+      "fm_from": 1,
+      "level_db": -16.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "square"
+    },
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fixed_hz": 2217.0,
+      "fm_amount": 1.6,
+      "fm_from": 2,
+      "level_db": -16.0,
+      "pan": 0.3,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "square"
+    },
+    {
+      "color": "white",
+      "level_db": -10.0,
+      "pan": 0.0,
+      "stereo": true,
+      "type": "noise"
+    }
+  ],
+  "schema": "mcpsynth/0.1",
+  "seed": 906,
+  "voice": {
+    "bend_range": 2.0,
+    "chord": [],
+    "glide_mode": "legato",
+    "glide_s": 0.0,
+    "mode": "poly",
+    "mpe_bend_range": 48.0
+  },
+  "wavetables": []
+}

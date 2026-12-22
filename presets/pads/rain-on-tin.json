@@ -1,0 +1,223 @@
+{
+  "name": "Rain on Tin",
+  "description": "Hundreds of tiny percussive grains from a glassy table, scattered wide: rain you can play in any key. Play: C2-C5, one or two keys.",
+  "tags": [
+    "texture",
+    "rain",
+    "granular",
+    "nature"
+  ],
+  "envelopes": {
+    "amp": {
+      "attack_curve": 0.0,
+      "attack_s": 1.5,
+      "decay_s": 1.0,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 2.5,
+      "sustain": 1.0
+    }
+  },
+  "filter_mix": 0.5,
+  "filter_routing": "series",
+  "filters": [
+    {
+      "cutoff_hz": 420.0,
+      "drive_db": 0.0,
+      "fm_amount": 1.0,
+      "key_track": 0.0,
+      "resonance": 0.05,
+      "slope_db": 12,
+      "type": "highpass",
+      "vowel": 0.0
+    },
+    {
+      "cutoff_hz": 11368.0,
+      "drive_db": 0.0,
+      "fm_amount": 1.0,
+      "key_track": 0.0,
+      "resonance": 0.05,
+      "slope_db": 12,
+      "type": "lowpass",
+      "vowel": 0.0
+    }
+  ],
+  "fx": [
+    {
+      "damping_hz": 6000.0,
+      "decay_s": 2.2,
+      "mix": 0.0,
+      "predelay_ms": 20.0,
+      "shimmer": 0.0,
+      "shimmer_semitones": 12.0,
+      "size": 0.6,
+      "type": "reverb",
+      "width": 1.0
+    },
+    {
+      "attack_ms": 0.1,
+      "knee_db": 0.0,
+      "makeup_db": 0.0,
+      "mix": 1.0,
+      "mode": "limiter",
+      "ratio": 4.0,
+      "release_ms": 90.0,
+      "sidechain": false,
+      "threshold_db": -1.0,
+      "type": "compressor"
+    }
+  ],
+  "lfos": [
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.0,
+      "rate_hz": 0.12,
+      "retrigger": false,
+      "shape": "smooth_random"
+    }
+  ],
+  "macros": [
+    {
+      "name": "Downpour",
+      "value": 0.45
+    },
+    {
+      "name": "Tin",
+      "value": 0.4
+    },
+    {
+      "name": "Distance",
+      "value": 0.4
+    }
+  ],
+  "master": {
+    "level_db": -1.0,
+    "velocity_sensitivity": 0.1,
+    "width": 1.0
+  },
+  "modulation": [
+    {
+      "amount": 0.8,
+      "quantize": false,
+      "source": "lfo1",
+      "target": "osc1.density"
+    },
+    {
+      "amount": 3.5,
+      "quantize": false,
+      "source": "macro1",
+      "target": "osc1.density"
+    },
+    {
+      "amount": 3.5,
+      "quantize": false,
+      "source": "macro1",
+      "target": "osc2.density"
+    },
+    {
+      "amount": 12.0,
+      "quantize": false,
+      "source": "macro1",
+      "target": "osc3.level"
+    },
+    {
+      "amount": 18.0,
+      "quantize": false,
+      "source": "macro2",
+      "target": "osc2.level"
+    },
+    {
+      "amount": 0.55,
+      "quantize": false,
+      "source": "macro3",
+      "target": "fx1.mix"
+    },
+    {
+      "amount": -1.5,
+      "quantize": false,
+      "source": "macro3",
+      "target": "filter2.cutoff"
+    }
+  ],
+  "oscillators": [
+    {
+      "audible": true,
+      "cents": 0.0,
+      "density_hz": 11.412,
+      "fm_amount": 1.0,
+      "freeze": 0.0,
+      "grain_ms": 18.0,
+      "input_seconds": 4.0,
+      "jitter": 1.0,
+      "level_db": -12.0,
+      "live_input": false,
+      "pan": 0.0,
+      "pan_spread": 1.0,
+      "pitch_snap": "none",
+      "pitch_spread": 14.0,
+      "position": 0.6,
+      "position_spread": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "sample_root": 60.0,
+      "semitones": 24.0,
+      "shape": 1.0,
+      "table": "sparse",
+      "type": "granular",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      }
+    },
+    {
+      "audible": true,
+      "cents": 0.0,
+      "density_hz": 5.3703,
+      "fm_amount": 1.0,
+      "freeze": 0.0,
+      "grain_ms": 9.0,
+      "input_seconds": 4.0,
+      "jitter": 1.0,
+      "level_db": -30.2,
+      "live_input": false,
+      "pan": 0.0,
+      "pan_spread": 1.0,
+      "pitch_snap": "none",
+      "pitch_spread": 20.0,
+      "position": 0.4,
+      "position_spread": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "sample_root": 60.0,
+      "semitones": 36.0,
+      "shape": 1.0,
+      "table": "digital",
+      "type": "granular",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      }
+    },
+    {
+      "color": "pink",
+      "level_db": -45.4,
+      "pan": 0.0,
+      "stereo": true,
+      "type": "noise"
+    }
+  ],
+  "schema": "mcpsynth/0.1",
+  "seed": 978,
+  "voice": {
+    "bend_range": 2.0,
+    "chord": [],
+    "glide_mode": "legato",
+    "glide_s": 0.0,
+    "mode": "poly",
+    "mpe_bend_range": 48.0
+  },
+  "wavetables": []
+}

@@ -1,0 +1,186 @@
+{
+  "name": "Copper Harp",
+  "description": "Ring-modulated triangle strings that start metallic and turn sweet as they ring. Play: C3-C6, rolled chords.",
+  "tags": [
+    "pluck",
+    "harp",
+    "ring mod",
+    "metallic"
+  ],
+  "envelopes": {
+    "amp": {
+      "attack_curve": 0.0,
+      "attack_s": 0.001,
+      "decay_s": 1.2,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 1.1,
+      "sustain": 0.0
+    }
+  },
+  "filter_mix": 0.5,
+  "filter_routing": "series",
+  "filters": [],
+  "fx": [
+    {
+      "damping_hz": 6000.0,
+      "decay_s": 2.8,
+      "mix": 0.0,
+      "predelay_ms": 20.0,
+      "shimmer": 0.0,
+      "shimmer_semitones": 12.0,
+      "size": 0.7,
+      "type": "reverb",
+      "width": 1.0
+    },
+    {
+      "attack_ms": 0.1,
+      "knee_db": 0.0,
+      "makeup_db": 0.0,
+      "mix": 1.0,
+      "mode": "limiter",
+      "ratio": 4.0,
+      "release_ms": 90.0,
+      "sidechain": false,
+      "threshold_db": -2.5,
+      "type": "compressor"
+    }
+  ],
+  "lfos": [],
+  "macros": [
+    {
+      "name": "Copper",
+      "value": 0.5
+    },
+    {
+      "name": "Length",
+      "value": 0.5
+    },
+    {
+      "name": "Hall",
+      "value": 0.4
+    }
+  ],
+  "master": {
+    "level_db": 0.1,
+    "velocity_sensitivity": 0.5,
+    "width": 1.0
+  },
+  "modulation": [
+    {
+      "amount": 0.25,
+      "quantize": false,
+      "source": "velocity",
+      "target": "osc2.ring"
+    },
+    {
+      "amount": -0.6,
+      "quantize": false,
+      "source": "key",
+      "target": "amp_env.decay"
+    },
+    {
+      "amount": 0.2,
+      "quantize": false,
+      "source": "key",
+      "target": "amp.pan"
+    },
+    {
+      "amount": 1.0,
+      "quantize": false,
+      "source": "macro1",
+      "target": "osc2.ring"
+    },
+    {
+      "amount": 2.0,
+      "quantize": false,
+      "source": "macro2",
+      "target": "amp_env.decay"
+    },
+    {
+      "amount": 0.55,
+      "quantize": false,
+      "source": "macro3",
+      "target": "fx1.mix"
+    }
+  ],
+  "oscillators": [
+    {
+      "amp_env": {
+        "attack_curve": 0.0,
+        "attack_s": 0.001,
+        "decay_s": 0.35,
+        "delay_s": 0.0,
+        "hold_s": 0.0,
+        "loop": false,
+        "release_s": 0.2,
+        "sustain": 0.0
+      },
+      "audible": false,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -6.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 19.02,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "sine"
+    },
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -4.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 0.0,
+      "ring_with": 1,
+      "semitones": 0.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "triangle"
+    },
+    {
+      "audible": true,
+      "cents": 4.0,
+      "fm_amount": 1.0,
+      "level_db": -10.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "triangle"
+    }
+  ],
+  "schema": "mcpsynth/0.1",
+  "seed": 47,
+  "voice": {
+    "bend_range": 2.0,
+    "chord": [],
+    "glide_mode": "legato",
+    "glide_s": 0.0,
+    "mode": "poly",
+    "mpe_bend_range": 48.0
+  },
+  "wavetables": []
+}

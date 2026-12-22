@@ -1,0 +1,185 @@
+{
+  "name": "Rubber Walker",
+  "description": "Bouncy pulse-wave pluck bass; the width of the pulse changes a little every note so a riff never sounds copied. Play: staccato, C1-C3.",
+  "tags": [
+    "bass",
+    "funk",
+    "pluck",
+    "analog"
+  ],
+  "envelopes": {
+    "amp": {
+      "attack_curve": 0.0,
+      "attack_s": 0.002,
+      "decay_s": 0.45,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.08,
+      "sustain": 0.15
+    },
+    "env1": {
+      "attack_curve": 0.0,
+      "attack_s": 0.001,
+      "decay_s": 0.08,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.08,
+      "sustain": 0.0
+    }
+  },
+  "filter_mix": 0.5,
+  "filter_routing": "series",
+  "filters": [
+    {
+      "cutoff_hz": 240.0,
+      "drive_db": 4.0,
+      "fm_amount": 1.0,
+      "key_track": 0.3,
+      "resonance": 0.35,
+      "slope_db": 24,
+      "type": "ladder",
+      "vowel": 0.0
+    }
+  ],
+  "fx": [
+    {
+      "attack_ms": 25.0,
+      "knee_db": 6.0,
+      "makeup_db": 3.0,
+      "mix": 1.0,
+      "mode": "compressor",
+      "ratio": 3.0,
+      "release_ms": 150.0,
+      "sidechain": false,
+      "threshold_db": -20.0,
+      "type": "compressor"
+    },
+    {
+      "attack_ms": 0.1,
+      "knee_db": 0.0,
+      "makeup_db": 0.0,
+      "mix": 1.0,
+      "mode": "limiter",
+      "ratio": 4.0,
+      "release_ms": 90.0,
+      "sidechain": false,
+      "threshold_db": -4.4,
+      "type": "compressor"
+    }
+  ],
+  "lfos": [],
+  "macros": [
+    {
+      "name": "Bounce",
+      "value": 0.5
+    },
+    {
+      "name": "Tone",
+      "value": 0.4
+    },
+    {
+      "name": "Nasal",
+      "value": 0.4
+    }
+  ],
+  "master": {
+    "level_db": 0.9,
+    "velocity_sensitivity": 0.5,
+    "width": 1.0
+  },
+  "modulation": [
+    {
+      "amount": 2.8,
+      "quantize": false,
+      "source": "env1",
+      "target": "filter1.cutoff"
+    },
+    {
+      "amount": 1.0,
+      "quantize": false,
+      "source": "velocity",
+      "target": "filter1.cutoff"
+    },
+    {
+      "amount": 0.12,
+      "quantize": false,
+      "source": "note_random",
+      "target": "osc1.pulse_width"
+    },
+    {
+      "amount": 0.25,
+      "quantize": false,
+      "source": "note_random2",
+      "target": "filter1.cutoff"
+    },
+    {
+      "amount": 2.0,
+      "quantize": false,
+      "source": "macro1",
+      "target": "env1.decay"
+    },
+    {
+      "amount": 2.5,
+      "quantize": false,
+      "source": "macro2",
+      "target": "filter1.cutoff"
+    },
+    {
+      "amount": -0.4,
+      "quantize": false,
+      "source": "macro3",
+      "target": "osc1.pulse_width"
+    }
+  ],
+  "oscillators": [
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -6.0,
+      "pan": 0.0,
+      "pulse_width": 0.49,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "pulse"
+    },
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -13.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": -12.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "triangle"
+    }
+  ],
+  "schema": "mcpsynth/0.1",
+  "seed": 259,
+  "voice": {
+    "bend_range": 2.0,
+    "chord": [],
+    "glide_mode": "legato",
+    "glide_s": 0.0,
+    "mode": "poly",
+    "mpe_bend_range": 48.0
+  },
+  "wavetables": []
+}

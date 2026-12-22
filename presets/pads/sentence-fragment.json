@@ -1,0 +1,241 @@
+{
+  "name": "Sentence Fragment",
+  "description": "Syllables without words: sample-and-hold vowels and gaps at talking speed. Play: A1-A3, hold.",
+  "tags": [
+    "vocal",
+    "speech-like",
+    "random",
+    "weird"
+  ],
+  "envelopes": {
+    "amp": {
+      "attack_curve": 0.0,
+      "attack_s": 0.01,
+      "decay_s": 0.2,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.1,
+      "sustain": 1.0
+    }
+  },
+  "filter_mix": 0.5,
+  "filter_routing": "series",
+  "filters": [
+    {
+      "cutoff_hz": 2100.0,
+      "drive_db": 0.0,
+      "fm_amount": 1.0,
+      "key_track": 0.0,
+      "resonance": 0.75,
+      "slope_db": 24,
+      "type": "formant",
+      "vowel": 0.5
+    },
+    {
+      "cutoff_hz": 4200.0,
+      "drive_db": 0.0,
+      "fm_amount": 1.0,
+      "key_track": 0.0,
+      "resonance": 0.05,
+      "slope_db": 12,
+      "type": "lowpass",
+      "vowel": 0.0
+    }
+  ],
+  "fx": [
+    {
+      "bits": 5,
+      "drive_db": 8.0,
+      "mix": 0.0,
+      "mode": "bitcrush",
+      "output_db": -2.0,
+      "type": "distortion"
+    },
+    {
+      "high_cut_hz": 5000.0,
+      "high_shelf_db": 0.0,
+      "low_cut_hz": 120.0,
+      "low_shelf_db": 0.0,
+      "type": "eq"
+    },
+    {
+      "damping_hz": 6000.0,
+      "decay_s": 0.9,
+      "mix": 0.1,
+      "predelay_ms": 20.0,
+      "shimmer": 0.0,
+      "shimmer_semitones": 12.0,
+      "size": 0.7,
+      "type": "reverb",
+      "width": 1.0
+    }
+  ],
+  "lfos": [
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.0,
+      "rate_hz": 5.2,
+      "retrigger": false,
+      "shape": "sample_hold"
+    },
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.0,
+      "rate_hz": 2.2,
+      "retrigger": false,
+      "shape": "smooth_random"
+    },
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.0,
+      "rate_hz": 3.1,
+      "retrigger": false,
+      "shape": "sample_hold"
+    },
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.0,
+      "rate_hz": 5.2,
+      "retrigger": false,
+      "shape": "sine"
+    }
+  ],
+  "macros": [
+    {
+      "name": "Articulate",
+      "value": 0.6
+    },
+    {
+      "name": "Pauses",
+      "value": 0.45
+    },
+    {
+      "name": "Telephone",
+      "value": 0.35
+    }
+  ],
+  "master": {
+    "level_db": 0.1,
+    "velocity_sensitivity": 0.1,
+    "width": 1.0
+  },
+  "modulation": [
+    {
+      "amount": 2.2,
+      "quantize": false,
+      "source": "lfo2",
+      "target": "pitch"
+    },
+    {
+      "amount": 10.0,
+      "curve": [
+        [
+          -1.0,
+          -1.0
+        ],
+        [
+          1.0,
+          0.0
+        ]
+      ],
+      "quantize": false,
+      "source": "lfo4",
+      "target": "amp.level"
+    },
+    {
+      "amount": 0.8,
+      "quantize": false,
+      "source": "lfo1",
+      "target": "filter1.vowel",
+      "via": "macro1"
+    },
+    {
+      "amount": 50.0,
+      "curve": [
+        [
+          -1.0,
+          -1.0
+        ],
+        [
+          -0.3,
+          -1.0
+        ],
+        [
+          -0.2,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ]
+      ],
+      "quantize": false,
+      "source": "lfo3",
+      "target": "amp.level",
+      "via": "macro2"
+    },
+    {
+      "amount": 0.8,
+      "quantize": false,
+      "source": "macro3",
+      "target": "fx1.mix"
+    }
+  ],
+  "oscillators": [
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -8.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "saw"
+    },
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -13.0,
+      "pan": 0.0,
+      "pulse_width": 0.2,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "pulse"
+    },
+    {
+      "color": "white",
+      "level_db": -30.0,
+      "pan": 0.0,
+      "stereo": true,
+      "type": "noise"
+    }
+  ],
+  "schema": "mcpsynth/0.1",
+  "seed": 676,
+  "voice": {
+    "bend_range": 2.0,
+    "chord": [],
+    "glide_mode": "legato",
+    "glide_s": 0.08,
+    "mode": "mono",
+    "mpe_bend_range": 48.0
+  },
+  "wavetables": []
+}

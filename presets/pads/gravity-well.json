@@ -1,0 +1,250 @@
+{
+  "name": "Gravity Well",
+  "description": "A drone that keeps falling into itself: three layers sink and fade while new ones arrive on top. Play: one key, C2-C4.",
+  "tags": [
+    "drone",
+    "illusion",
+    "falling",
+    "evolving"
+  ],
+  "envelopes": {
+    "amp": {
+      "attack_curve": 0.0,
+      "attack_s": 1.2,
+      "decay_s": 1.0,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 2.5,
+      "sustain": 1.0
+    }
+  },
+  "filter_mix": 0.5,
+  "filter_routing": "series",
+  "filters": [
+    {
+      "cutoff_hz": 437.69,
+      "drive_db": 0.0,
+      "fm_amount": 1.0,
+      "key_track": 0.0,
+      "resonance": 0.2,
+      "slope_db": 24,
+      "type": "lowpass",
+      "vowel": 0.0
+    }
+  ],
+  "fx": [
+    {
+      "center_hz": 700.0,
+      "depth": 0.7,
+      "feedback": 0.5,
+      "mix": 0.005,
+      "rate_hz": 0.05,
+      "stages": 8,
+      "type": "phaser"
+    },
+    {
+      "damping_hz": 6000.0,
+      "decay_s": 5.0,
+      "mix": 0.01,
+      "predelay_ms": 20.0,
+      "shimmer": 0.0,
+      "shimmer_semitones": 12.0,
+      "size": 0.7,
+      "type": "reverb",
+      "width": 1.0
+    },
+    {
+      "attack_ms": 0.1,
+      "knee_db": 0.0,
+      "makeup_db": 0.0,
+      "mix": 1.0,
+      "mode": "limiter",
+      "ratio": 4.0,
+      "release_ms": 90.0,
+      "sidechain": false,
+      "threshold_db": -7.8,
+      "type": "compressor"
+    }
+  ],
+  "lfos": [
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.0,
+      "rate_hz": 0.035306,
+      "retrigger": true,
+      "shape": "saw"
+    },
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.0,
+      "rate_hz": 0.13,
+      "retrigger": false,
+      "shape": "sine"
+    }
+  ],
+  "macros": [
+    {
+      "name": "Pull",
+      "value": 0.45
+    },
+    {
+      "name": "Light",
+      "value": 0.4
+    },
+    {
+      "name": "Event Horizon",
+      "value": 0.45
+    }
+  ],
+  "master": {
+    "level_db": 3.0,
+    "velocity_sensitivity": 0.1,
+    "width": 1.0
+  },
+  "modulation": [
+    {
+      "amount": -6.0,
+      "quantize": false,
+      "source": "lfo1",
+      "target": "pitch"
+    },
+    {
+      "amount": 26.0,
+      "curve": [
+        [
+          -1.0,
+          0.1
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          -1.0
+        ]
+      ],
+      "quantize": false,
+      "source": "lfo1",
+      "target": "osc1.level"
+    },
+    {
+      "amount": 26.0,
+      "curve": [
+        [
+          -1.0,
+          -1.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.1
+        ]
+      ],
+      "quantize": false,
+      "source": "lfo1",
+      "target": "osc3.level"
+    },
+    {
+      "amount": 0.4,
+      "quantize": false,
+      "source": "lfo2",
+      "target": "filter1.cutoff"
+    },
+    {
+      "amount": 3.0,
+      "quantize": false,
+      "source": "macro1",
+      "target": "lfo1.rate"
+    },
+    {
+      "amount": 2.6,
+      "quantize": false,
+      "source": "macro2",
+      "target": "filter1.cutoff"
+    },
+    {
+      "amount": 0.6,
+      "quantize": false,
+      "source": "macro3",
+      "target": "fx2.mix"
+    },
+    {
+      "amount": 0.5,
+      "quantize": false,
+      "source": "macro3",
+      "target": "fx1.mix"
+    }
+  ],
+  "oscillators": [
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -13.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": -12.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 12.0,
+        "spread": 0.8,
+        "voices": 3
+      },
+      "wave": "saw"
+    },
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -12.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 12.0,
+        "spread": 0.8,
+        "voices": 3
+      },
+      "wave": "saw"
+    },
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -14.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 12.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 12.0,
+        "spread": 0.8,
+        "voices": 3
+      },
+      "wave": "saw"
+    }
+  ],
+  "schema": "mcpsynth/0.1",
+  "seed": 181,
+  "voice": {
+    "bend_range": 2.0,
+    "chord": [],
+    "glide_mode": "legato",
+    "glide_s": 0.0,
+    "mode": "poly",
+    "mpe_bend_range": 48.0
+  },
+  "wavetables": []
+}

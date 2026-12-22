@@ -1,0 +1,192 @@
+{
+  "name": "Hollow Log",
+  "description": "Lowpass and highpass side by side leave a hole in the middle: a woody, scooped bass that stays out of the vocals' way. Play: E1-E3.",
+  "tags": [
+    "bass",
+    "hollow",
+    "parallel filters",
+    "warm"
+  ],
+  "envelopes": {
+    "amp": {
+      "attack_curve": 0.0,
+      "attack_s": 0.003,
+      "decay_s": 0.9,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.12,
+      "sustain": 0.35
+    },
+    "env1": {
+      "attack_curve": 0.0,
+      "attack_s": 0.001,
+      "decay_s": 0.2,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.1,
+      "sustain": 0.0
+    }
+  },
+  "filter_mix": 0.12,
+  "filter_routing": "parallel",
+  "filters": [
+    {
+      "cutoff_hz": 452.69,
+      "drive_db": 0.0,
+      "fm_amount": 1.0,
+      "key_track": 0.0,
+      "resonance": 0.2,
+      "slope_db": 24,
+      "type": "lowpass",
+      "vowel": 0.0
+    },
+    {
+      "cutoff_hz": 861.52,
+      "drive_db": 0.0,
+      "fm_amount": 1.0,
+      "key_track": 0.0,
+      "resonance": 0.2,
+      "slope_db": 12,
+      "type": "highpass",
+      "vowel": 0.0
+    }
+  ],
+  "fx": [
+    {
+      "high_cut_hz": 3800.0,
+      "high_shelf_db": 0.0,
+      "low_cut_hz": 20.0,
+      "low_shelf_db": 0.0,
+      "type": "eq"
+    },
+    {
+      "attack_ms": 20.0,
+      "knee_db": 6.0,
+      "makeup_db": 3.0,
+      "mix": 1.0,
+      "mode": "compressor",
+      "ratio": 3.0,
+      "release_ms": 150.0,
+      "sidechain": false,
+      "threshold_db": -20.0,
+      "type": "compressor"
+    },
+    {
+      "attack_ms": 0.1,
+      "knee_db": 0.0,
+      "makeup_db": 0.0,
+      "mix": 1.0,
+      "mode": "limiter",
+      "ratio": 4.0,
+      "release_ms": 90.0,
+      "sidechain": false,
+      "threshold_db": -6.2,
+      "type": "compressor"
+    }
+  ],
+  "lfos": [],
+  "macros": [
+    {
+      "name": "Scoop",
+      "value": 0.5
+    },
+    {
+      "name": "Wood",
+      "value": 0.4
+    }
+  ],
+  "master": {
+    "level_db": 1.8,
+    "velocity_sensitivity": 0.4,
+    "width": 1.0
+  },
+  "modulation": [
+    {
+      "amount": 0.3,
+      "quantize": false,
+      "source": "env1",
+      "target": "filter_mix"
+    },
+    {
+      "amount": -0.6,
+      "quantize": false,
+      "source": "velocity",
+      "target": "filter2.cutoff"
+    },
+    {
+      "amount": 0.3,
+      "quantize": false,
+      "source": "velocity",
+      "target": "osc1.position"
+    },
+    {
+      "amount": -1.6,
+      "quantize": false,
+      "source": "macro1",
+      "target": "filter1.cutoff"
+    },
+    {
+      "amount": 1.6,
+      "quantize": false,
+      "source": "macro1",
+      "target": "filter2.cutoff"
+    },
+    {
+      "amount": 0.7,
+      "quantize": false,
+      "source": "macro2",
+      "target": "filter_mix"
+    }
+  ],
+  "oscillators": [
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -6.0,
+      "pan": 0.0,
+      "position": 0.15,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "table": "odd_even",
+      "type": "wavetable",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      }
+    },
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -8.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": -12.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "triangle"
+    }
+  ],
+  "schema": "mcpsynth/0.1",
+  "seed": 951,
+  "voice": {
+    "bend_range": 2.0,
+    "chord": [],
+    "glide_mode": "legato",
+    "glide_s": 0.0,
+    "mode": "poly",
+    "mpe_bend_range": 48.0
+  },
+  "wavetables": []
+}

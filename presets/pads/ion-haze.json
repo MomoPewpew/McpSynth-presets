@@ -1,0 +1,190 @@
+{
+  "name": "Ion Haze",
+  "description": "Pulse-width-modulated square pad with a slow phaser: a soft retro-synth bed for pulse leads and chiptune arps.",
+  "tags": [
+    "pad",
+    "space",
+    "pwm",
+    "retro"
+  ],
+  "schema": "mcpsynth/0.1",
+  "seed": 113,
+  "oscillators": [
+    {
+      "level_db": -10.0,
+      "semitones": 0.0,
+      "cents": 0.0,
+      "pan": 0.0,
+      "unison": {
+        "voices": 3,
+        "detune_cents": 10.0,
+        "spread": 0.7
+      },
+      "random_phase": true,
+      "audible": true,
+      "fm_amount": 1.0,
+      "ring_amount": 1.0,
+      "type": "va",
+      "wave": "pulse",
+      "pulse_width": 0.5
+    },
+    {
+      "level_db": -20.0,
+      "semitones": -12.0,
+      "cents": 0.0,
+      "pan": 0.0,
+      "unison": {
+        "voices": 1,
+        "detune_cents": 10.0,
+        "spread": 0.5
+      },
+      "random_phase": true,
+      "audible": true,
+      "fm_amount": 1.0,
+      "ring_amount": 1.0,
+      "type": "va",
+      "wave": "triangle",
+      "pulse_width": 0.5
+    }
+  ],
+  "filters": [
+    {
+      "type": "lowpass",
+      "slope_db": 12,
+      "cutoff_hz": 1970.0,
+      "resonance": 0.1,
+      "drive_db": 0.0,
+      "key_track": 0.3,
+      "vowel": 0.0,
+      "fm_amount": 1.0
+    }
+  ],
+  "filter_routing": "series",
+  "filter_mix": 0.5,
+  "voice": {
+    "mode": "poly",
+    "glide_s": 0.0,
+    "glide_mode": "legato",
+    "bend_range": 2.0,
+    "mpe_bend_range": 48.0,
+    "chord": []
+  },
+  "envelopes": {
+    "amp": {
+      "attack_s": 0.8,
+      "decay_s": 1.0,
+      "sustain": 0.85,
+      "release_s": 2.5,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "attack_curve": 0.0,
+      "loop": false
+    }
+  },
+  "lfos": [
+    {
+      "shape": "triangle",
+      "rate_hz": 0.35,
+      "phase": 0.0,
+      "fade_in_s": 0.0,
+      "retrigger": true
+    },
+    {
+      "shape": "sine",
+      "rate_hz": 0.07,
+      "phase": 0.0,
+      "fade_in_s": 0.0,
+      "retrigger": false
+    }
+  ],
+  "macros": [
+    {
+      "name": "Movement",
+      "value": 0.5
+    },
+    {
+      "name": "Space",
+      "value": 0.4
+    }
+  ],
+  "modulation": [
+    {
+      "source": "lfo1",
+      "target": "osc1.pulse_width",
+      "amount": 0.1,
+      "quantize": false
+    },
+    {
+      "source": "lfo1",
+      "target": "osc1.pulse_width",
+      "amount": 0.3,
+      "quantize": false,
+      "via": "macro1"
+    },
+    {
+      "source": "lfo2",
+      "target": "filter1.cutoff",
+      "amount": 0.4,
+      "quantize": false
+    },
+    {
+      "source": "mod_wheel",
+      "target": "filter1.cutoff",
+      "amount": 1.5,
+      "quantize": false
+    },
+    {
+      "source": "macro2",
+      "target": "fx2.mix",
+      "amount": 0.4,
+      "quantize": false
+    },
+    {
+      "source": "macro2",
+      "target": "fx2.decay",
+      "amount": 6.0,
+      "quantize": false
+    },
+    {
+      "source": "macro1",
+      "target": "filter1.cutoff",
+      "amount": 0.8,
+      "quantize": false
+    }
+  ],
+  "fx": [
+    {
+      "type": "phaser",
+      "rate_hz": 0.12,
+      "stages": 6,
+      "center_hz": 700.0,
+      "depth": 0.7,
+      "feedback": 0.3,
+      "mix": 0.4
+    },
+    {
+      "type": "reverb",
+      "decay_s": 4.0,
+      "size": 0.9,
+      "predelay_ms": 40.0,
+      "damping_hz": 5500.0,
+      "width": 1.0,
+      "mix": 0.2,
+      "shimmer": 0.0,
+      "shimmer_semitones": 12.0
+    },
+    {
+      "type": "eq",
+      "low_cut_hz": 80.0,
+      "high_cut_hz": 20000.0,
+      "low_shelf_db": 0.0,
+      "high_shelf_db": 0.0
+    }
+  ],
+  "master": {
+    "level_db": 2.7,
+    "velocity_sensitivity": 0.2,
+    "width": 1.0
+  },
+  "wavetables": []
+}

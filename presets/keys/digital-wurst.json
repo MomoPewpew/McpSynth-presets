@@ -1,0 +1,277 @@
+{
+  "name": "Digital Wurst",
+  "description": "Reed piano through an overdriven preamp, where every loud chord trips the tremolo deeper. Play: C2-C5, dig in.",
+  "tags": [
+    "keys",
+    "electric piano",
+    "reed",
+    "overdrive"
+  ],
+  "envelopes": {
+    "amp": {
+      "attack_curve": 0.0,
+      "attack_s": 0.002,
+      "decay_s": 1.6,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.16,
+      "sustain": 0.1
+    },
+    "env1": {
+      "attack_curve": 0.0,
+      "attack_s": 0.001,
+      "decay_s": 0.3,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.2,
+      "sustain": 0.0
+    }
+  },
+  "filter_mix": 0.5,
+  "filter_routing": "series",
+  "filters": [
+    {
+      "cutoff_hz": 2800.0,
+      "drive_db": 0.0,
+      "fm_amount": 1.0,
+      "key_track": 0.3,
+      "resonance": 0.1,
+      "slope_db": 12,
+      "type": "lowpass",
+      "vowel": 0.0
+    },
+    {
+      "cutoff_hz": 90.0,
+      "drive_db": 0.0,
+      "fm_amount": 1.0,
+      "key_track": 0.0,
+      "resonance": 0.05,
+      "slope_db": 12,
+      "type": "highpass",
+      "vowel": 0.0
+    }
+  ],
+  "fx": [
+    {
+      "bits": 8,
+      "drive_db": 0.2,
+      "mix": 0.8,
+      "mode": "soft",
+      "output_db": -0.85,
+      "type": "distortion"
+    },
+    {
+      "delay_ms": 12.0,
+      "depth_ms": 3.0,
+      "mix": 0.1,
+      "rate_hz": 0.4,
+      "type": "chorus",
+      "voices": 2
+    },
+    {
+      "damping_hz": 6000.0,
+      "decay_s": 1.2,
+      "mix": 0.1,
+      "predelay_ms": 20.0,
+      "shimmer": 0.0,
+      "shimmer_semitones": 12.0,
+      "size": 0.7,
+      "type": "reverb",
+      "width": 1.0
+    },
+    {
+      "attack_ms": 0.1,
+      "knee_db": 0.0,
+      "makeup_db": 0.0,
+      "mix": 1.0,
+      "mode": "limiter",
+      "ratio": 4.0,
+      "release_ms": 90.0,
+      "sidechain": false,
+      "threshold_db": -3.3,
+      "type": "compressor"
+    }
+  ],
+  "lfos": [
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.0,
+      "rate_hz": 5.0,
+      "retrigger": false,
+      "shape": "sine"
+    }
+  ],
+  "macros": [
+    {
+      "name": "Preamp",
+      "value": 0.45
+    },
+    {
+      "name": "Tremolo",
+      "value": 0.45
+    },
+    {
+      "name": "Reed",
+      "value": 0.4
+    }
+  ],
+  "master": {
+    "level_db": 1.3,
+    "velocity_sensitivity": 0.5,
+    "width": 1.0
+  },
+  "modulation": [
+    {
+      "amount": 0.6,
+      "quantize": false,
+      "source": "velocity",
+      "target": "osc1.position"
+    },
+    {
+      "amount": 0.25,
+      "quantize": false,
+      "source": "env1",
+      "target": "osc1.position"
+    },
+    {
+      "amount": 5.0,
+      "curve": [
+        [
+          -1.0,
+          -1.0
+        ],
+        [
+          1.0,
+          0.0
+        ]
+      ],
+      "quantize": false,
+      "source": "lfo1",
+      "target": "amp.level",
+      "via": "velocity"
+    },
+    {
+      "amount": 24.0,
+      "quantize": false,
+      "source": "macro1",
+      "target": "fx1.drive"
+    },
+    {
+      "amount": -7.0,
+      "quantize": false,
+      "source": "macro1",
+      "target": "fx1.output"
+    },
+    {
+      "amount": 12.0,
+      "curve": [
+        [
+          -1.0,
+          -1.0
+        ],
+        [
+          1.0,
+          0.0
+        ]
+      ],
+      "quantize": false,
+      "source": "lfo1",
+      "target": "amp.level",
+      "via": "macro2"
+    },
+    {
+      "amount": 0.5,
+      "quantize": false,
+      "source": "macro3",
+      "target": "osc1.position"
+    }
+  ],
+  "oscillators": [
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -5.0,
+      "pan": 0.0,
+      "position": 0.0,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "table": "reedpiano",
+      "type": "wavetable",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      }
+    },
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -12.0,
+      "pan": 0.0,
+      "pulse_width": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "sine"
+    }
+  ],
+  "schema": "mcpsynth/0.1",
+  "seed": 286,
+  "voice": {
+    "bend_range": 2.0,
+    "chord": [],
+    "glide_mode": "legato",
+    "glide_s": 0.0,
+    "mode": "poly",
+    "mpe_bend_range": 48.0
+  },
+  "wavetables": [
+    {
+      "harmonics": [
+        [
+          1.0,
+          0.1,
+          0.3,
+          0.05,
+          0.08
+        ],
+        [
+          1.0,
+          0.45,
+          0.6,
+          0.3,
+          0.32,
+          0.18,
+          0.2,
+          0.1,
+          0.1
+        ],
+        [
+          1.0,
+          0.8,
+          0.95,
+          0.7,
+          0.7,
+          0.5,
+          0.5,
+          0.35,
+          0.3,
+          0.22,
+          0.18
+        ]
+      ],
+      "name": "reedpiano"
+    }
+  ]
+}

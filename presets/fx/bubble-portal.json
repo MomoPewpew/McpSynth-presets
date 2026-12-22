@@ -1,0 +1,190 @@
+{
+  "name": "Bubble Portal",
+  "description": "Bubbles rush upward faster and faster and end in a soft shimmer: a friendly teleporter. Play: C3-C5, hold 3 s.",
+  "tags": [
+    "fx",
+    "bubbles",
+    "transition",
+    "granular"
+  ],
+  "envelopes": {
+    "amp": {
+      "attack_curve": 0.0,
+      "attack_s": 0.05,
+      "decay_s": 1.0,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 1.6,
+      "sustain": 1.0
+    },
+    "env1": {
+      "attack_curve": 0.2,
+      "attack_s": 5.2,
+      "decay_s": 0.2,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.8,
+      "sustain": 1.0
+    }
+  },
+  "filter_mix": 0.5,
+  "filter_routing": "series",
+  "filters": [
+    {
+      "cutoff_hz": 5000.0,
+      "drive_db": 0.0,
+      "fm_amount": 1.0,
+      "key_track": 0.0,
+      "resonance": 0.05,
+      "slope_db": 12,
+      "type": "lowpass",
+      "vowel": 0.0
+    }
+  ],
+  "fx": [
+    {
+      "damping_hz": 6000.0,
+      "decay_s": 3.5,
+      "mix": 0.005,
+      "predelay_ms": 20.0,
+      "shimmer": 0.005,
+      "shimmer_semitones": 12.0,
+      "size": 0.7,
+      "type": "reverb",
+      "width": 1.0
+    }
+  ],
+  "lfos": [],
+  "macros": [
+    {
+      "name": "Speed",
+      "value": 0.5
+    },
+    {
+      "name": "Foam",
+      "value": 0.45
+    },
+    {
+      "name": "Shimmer",
+      "value": 0.45
+    }
+  ],
+  "master": {
+    "level_db": -9.8,
+    "velocity_sensitivity": 0.1,
+    "width": 1.0
+  },
+  "modulation": [
+    {
+      "amount": 2.6,
+      "quantize": false,
+      "source": "env1",
+      "target": "osc1.density"
+    },
+    {
+      "amount": 24.0,
+      "quantize": false,
+      "source": "env1",
+      "target": "osc1.pitch"
+    },
+    {
+      "amount": -0.8,
+      "quantize": false,
+      "source": "env1",
+      "target": "osc1.grain"
+    },
+    {
+      "amount": 16.0,
+      "quantize": false,
+      "source": "env1",
+      "target": "osc2.level"
+    },
+    {
+      "amount": -2.0,
+      "quantize": false,
+      "source": "macro1",
+      "target": "env1.attack"
+    },
+    {
+      "amount": 2.0,
+      "quantize": false,
+      "source": "macro2",
+      "target": "osc1.density"
+    },
+    {
+      "amount": 0.5,
+      "quantize": false,
+      "source": "macro3",
+      "target": "fx1.mix"
+    },
+    {
+      "amount": 0.7,
+      "quantize": false,
+      "source": "macro3",
+      "target": "fx1.shimmer"
+    }
+  ],
+  "oscillators": [
+    {
+      "audible": true,
+      "cents": 0.0,
+      "density_hz": 3.7512,
+      "fm_amount": 1.0,
+      "freeze": 0.0,
+      "grain_ms": 60.0,
+      "input_seconds": 4.0,
+      "jitter": 0.6,
+      "level_db": -4.0,
+      "live_input": false,
+      "pan": 0.0,
+      "pan_spread": 1.0,
+      "pitch_snap": "none",
+      "pitch_spread": 14.0,
+      "position": 0.0,
+      "position_spread": 0.0,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "sample_root": 60.0,
+      "semitones": 0.0,
+      "shape": 0.3,
+      "table": "basic",
+      "type": "granular",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      }
+    },
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -30.0,
+      "pan": 0.0,
+      "position": 0.5,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 12.0,
+      "table": "sparse",
+      "type": "wavetable",
+      "unison": {
+        "detune_cents": 14.0,
+        "spread": 1.0,
+        "voices": 3
+      }
+    }
+  ],
+  "schema": "mcpsynth/0.1",
+  "seed": 249,
+  "voice": {
+    "bend_range": 2.0,
+    "chord": [],
+    "glide_mode": "legato",
+    "glide_s": 0.0,
+    "mode": "poly",
+    "mpe_bend_range": 48.0
+  },
+  "wavetables": []
+}

@@ -1,0 +1,219 @@
+{
+  "name": "Bohlen's Glass",
+  "description": "Glassy keys in the Bohlen-Pierce scale, which has no octave at all: 13 steps fill an octave and a fifth. Play: triad = root, +6, +10 keys.",
+  "tags": [
+    "bell",
+    "bohlen-pierce",
+    "glass",
+    "microtonal"
+  ],
+  "envelopes": {
+    "amp": {
+      "attack_curve": 0.0,
+      "attack_s": 0.003,
+      "decay_s": 1.3,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 1.2,
+      "sustain": 0.0
+    },
+    "env1": {
+      "attack_curve": 0.0,
+      "attack_s": 0.001,
+      "decay_s": 0.6,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.4,
+      "sustain": 0.0
+    }
+  },
+  "filter_mix": 0.5,
+  "filter_routing": "series",
+  "filters": [],
+  "fx": [
+    {
+      "damping_hz": 6000.0,
+      "decay_s": 3.6,
+      "mix": 0.0,
+      "predelay_ms": 20.0,
+      "shimmer": 0.0,
+      "shimmer_semitones": 12.0,
+      "size": 0.7,
+      "type": "reverb",
+      "width": 1.0
+    },
+    {
+      "attack_ms": 0.1,
+      "knee_db": 0.0,
+      "makeup_db": 0.0,
+      "mix": 1.0,
+      "mode": "limiter",
+      "ratio": 4.0,
+      "release_ms": 90.0,
+      "sidechain": false,
+      "threshold_db": -1.0,
+      "type": "compressor"
+    }
+  ],
+  "lfos": [],
+  "macros": [
+    {
+      "name": "Glass",
+      "value": 0.4
+    },
+    {
+      "name": "Length",
+      "value": 0.5
+    },
+    {
+      "name": "Space",
+      "value": 0.45
+    }
+  ],
+  "master": {
+    "level_db": -2.5,
+    "velocity_sensitivity": 0.4,
+    "width": 1.0
+  },
+  "modulation": [
+    {
+      "amount": 0.5,
+      "quantize": false,
+      "source": "env1",
+      "target": "osc1.position"
+    },
+    {
+      "amount": 0.3,
+      "quantize": false,
+      "source": "velocity",
+      "target": "osc1.position"
+    },
+    {
+      "amount": 0.3,
+      "quantize": false,
+      "source": "note_random",
+      "target": "amp.pan"
+    },
+    {
+      "amount": 0.5,
+      "quantize": false,
+      "source": "macro1",
+      "target": "osc1.position"
+    },
+    {
+      "amount": 12.0,
+      "quantize": false,
+      "source": "macro1",
+      "target": "osc2.level"
+    },
+    {
+      "amount": 2.0,
+      "quantize": false,
+      "source": "macro2",
+      "target": "amp_env.decay"
+    },
+    {
+      "amount": 0.6,
+      "quantize": false,
+      "source": "macro3",
+      "target": "fx1.mix"
+    }
+  ],
+  "oscillators": [
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -7.2,
+      "pan": 0.0,
+      "position": 0.0,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "table": "bp",
+      "type": "wavetable",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      }
+    },
+    {
+      "amp_env": {
+        "attack_curve": 0.0,
+        "attack_s": 0.001,
+        "decay_s": 0.5,
+        "delay_s": 0.0,
+        "hold_s": 0.0,
+        "loop": false,
+        "release_s": 0.3,
+        "sustain": 0.0
+      },
+      "audible": true,
+      "carrier_ratio": 1.0,
+      "cents": 0.0,
+      "feedback": 0.0,
+      "fm_amount": 1.0,
+      "index": 0.4,
+      "level_db": -22.0,
+      "mod_fixed_hz": 0.0,
+      "mod_ratio": 3.0,
+      "pan": 0.0,
+      "random_phase": true,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "type": "fm",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      }
+    }
+  ],
+  "schema": "mcpsynth/0.1",
+  "seed": 295,
+  "tuning": {
+    "edo": 13,
+    "period_cents": 1902.0,
+    "root": 60
+  },
+  "voice": {
+    "bend_range": 2.0,
+    "chord": [],
+    "glide_mode": "legato",
+    "glide_s": 0.0,
+    "mode": "poly",
+    "mpe_bend_range": 48.0
+  },
+  "wavetables": [
+    {
+      "harmonics": [
+        [
+          1.0,
+          0.0,
+          0.25,
+          0.0,
+          0.1,
+          0.0,
+          0.04
+        ],
+        [
+          1.0,
+          0.0,
+          0.7,
+          0.0,
+          0.5,
+          0.0,
+          0.35,
+          0.0,
+          0.2,
+          0.0,
+          0.1
+        ]
+      ],
+      "name": "bp"
+    }
+  ]
+}

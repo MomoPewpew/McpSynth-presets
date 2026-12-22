@@ -1,0 +1,130 @@
+{
+  "name": "Cartridge Chords",
+  "description": "Thirty-second-note arpeggio so fast it fakes a chord, as every 8-bit composer knew. Play: hold triads, C3-C6.",
+  "tags": [
+    "arp",
+    "chiptune",
+    "8-bit",
+    "fast"
+  ],
+  "arp": {
+    "gate": 1.0,
+    "mode": "up",
+    "octaves": 1,
+    "rate": "1/32"
+  },
+  "envelopes": {
+    "amp": {
+      "attack_curve": 0.0,
+      "attack_s": 0.0005,
+      "decay_s": 0.05,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "loop": false,
+      "release_s": 0.01,
+      "sustain": 1.0
+    }
+  },
+  "filter_mix": 0.5,
+  "filter_routing": "series",
+  "filters": [],
+  "fx": [
+    {
+      "bits": 4,
+      "drive_db": 0.0,
+      "mix": 0.0,
+      "mode": "bitcrush",
+      "output_db": 0.0,
+      "type": "distortion"
+    },
+    {
+      "feedback": 0.3,
+      "mix": 0.0,
+      "ping_pong": false,
+      "sync": "1/8d",
+      "time_s": 0.375,
+      "tone_hz": 6000.0,
+      "type": "delay"
+    }
+  ],
+  "lfos": [
+    {
+      "fade_in_s": 0.0,
+      "phase": 0.0,
+      "rate_hz": 1.0,
+      "retrigger": false,
+      "shape": "square",
+      "sync": "1/8"
+    }
+  ],
+  "macros": [
+    {
+      "name": "Duty",
+      "value": 0.25
+    },
+    {
+      "name": "Crush",
+      "value": 0.5
+    },
+    {
+      "name": "Echo",
+      "value": 0.3
+    }
+  ],
+  "master": {
+    "level_db": -1.6,
+    "velocity_sensitivity": 0.0,
+    "width": 1.0
+  },
+  "modulation": [
+    {
+      "amount": 0.45,
+      "quantize": false,
+      "source": "macro1",
+      "target": "osc1.pulse_width"
+    },
+    {
+      "amount": 1.0,
+      "quantize": false,
+      "source": "macro2",
+      "target": "fx1.mix"
+    },
+    {
+      "amount": 0.5,
+      "quantize": false,
+      "source": "macro3",
+      "target": "fx2.mix"
+    }
+  ],
+  "oscillators": [
+    {
+      "audible": true,
+      "cents": 0.0,
+      "fm_amount": 1.0,
+      "level_db": -5.0,
+      "pan": 0.0,
+      "pulse_width": 0.1375,
+      "random_phase": false,
+      "ring_amount": 1.0,
+      "semitones": 0.0,
+      "type": "va",
+      "unison": {
+        "detune_cents": 10.0,
+        "spread": 0.5,
+        "voices": 1
+      },
+      "wave": "pulse"
+    }
+  ],
+  "schema": "mcpsynth/0.1",
+  "seed": 563,
+  "voice": {
+    "bend_range": 2.0,
+    "chord": [],
+    "glide_mode": "legato",
+    "glide_s": 0.0,
+    "mode": "poly",
+    "mpe_bend_range": 48.0
+  },
+  "wavetables": []
+}
