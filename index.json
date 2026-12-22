@@ -870,6 +870,36 @@
    "sha256": "7f14939bbb7fafcf37b41891830c6848974e56dcbf9dfde8567dd87485c4ec98"
   },
   {
+   "path": "presets/bells/matched-glass.json",
+   "category": "bells",
+   "name": "Matched Glass",
+   "description": "Struck glass matched from a recording: hard modal bar with sine partials at 2.81x and 5.12x, tuned to the recorded glass and fading like its partials (short sparkles at the strike), and a 2.5 Hz tremolo. Every hit differs like the recorded round robins: in loudness, attack, decay and how strongly the upper partials ring. Brightness: a harder strike and louder upper partials.",
+   "tags": [
+    "glass",
+    "struck",
+    "bell",
+    "physical",
+    "matched"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "a111a1dcf6c4687334e34d4599677663f1f23ef90dd7d398faad8b7ab20c499e"
+  },
+  {
+   "path": "presets/bells/matched-marble-machine.json",
+   "category": "bells",
+   "name": "Matched Marble Machine",
+   "description": "A vibraphone-like mallet tone matched from a recording: a fitted wavetable with a little strike noise and a 3.6 Hz tremolo for the vibraphone beat. Macros: Brightness and Length (the fitted sound sits in the middle of both).",
+   "tags": [
+    "vibraphone",
+    "mallet",
+    "bell",
+    "wavetable",
+    "matched"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "98cd9ae7692b1d2ceb0a8bba0a91985bb63a41e65ded2b1cd2df10f8adc407c9"
+  },
+  {
    "path": "presets/bells/meteorite-wind-chime.json",
    "category": "bells",
    "name": "Meteorite Wind Chime",
@@ -2444,6 +2474,35 @@
    "sha256": "b1e2c89e4a32f1fefe428a50c48db78c8528204c6ac9e6d7530f7f7fad97e639"
   },
   {
+   "path": "presets/leads/matched-clarinet.json",
+   "category": "leads",
+   "name": "Matched Clarinet",
+   "description": "Physical-model clarinet matched to a recorded one (VSCO 2 CE): each key's overtones at three loudnesses, and how they enter. Play softer for a darker tone. Macros: vibrato depth, swell (how slowly notes rise). Best from D3 to D6.",
+   "tags": [
+    "clarinet",
+    "woodwind",
+    "reed",
+    "physical",
+    "matched"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "ba8eb7ca2819fb743777abb910e005a090aea8844851d6df09d80a93289e7180"
+  },
+  {
+   "path": "presets/leads/matched-trumpet.json",
+   "category": "leads",
+   "name": "Matched Trumpet",
+   "description": "Physical-model trumpet matched to a recorded one (VSCO 2 CE): each key's overtones, soft and loud, and how they bloom at the start. Play softer for a mellow tone, harder for a brassy one. Macros: vibrato depth, mellow (darker bell). Best from F3 to C6.",
+   "tags": [
+    "trumpet",
+    "brass",
+    "physical",
+    "matched"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "a8aeea68adacee284a013fc9cb3dbc9920e36bc06befa27612b7f7eca5362d3a"
+  },
+  {
    "path": "presets/leads/moon-theremin.json",
    "category": "leads",
    "name": "Moon Theremin",
@@ -2670,7 +2729,7 @@
    "path": "presets/leads/violin-vibrato.json",
    "category": "leads",
    "name": "Violin - Vibrato",
-   "description": "Physical-model solo violin fitted to a recorded one (VSCO-2-CE, arco vibrato): a bowed string per side, each with that microphone's own tone curve and loudness per key. Macros: Vibrato (depth), Space (room).",
+   "description": "Physical-model solo violin fitted to a recorded one (VSCO-2-CE, arco vibrato): a bowed string per side, each with that microphone's held tone per key, starting the way a bowed string does (slow and uneven), in a short dense room. Macros: Vibrato (depth), Space (room: 0 = dry, 0.4 = as matched, 1 = wet).",
    "tags": [
     "violin",
     "bowed",
@@ -2679,7 +2738,7 @@
     "matched"
    ],
    "author": "MomoPewpew",
-   "sha256": "57aaa92126f437cb5f99b2bb516cb7ab352e9620b678b1d864bab1a2fe2818c2"
+   "sha256": "d25ab2130ffc35149cc72ec5049dea52a42b7f7ee796107a1390f16e480e0abf"
   },
   {
    "path": "presets/leads/violin.json",
