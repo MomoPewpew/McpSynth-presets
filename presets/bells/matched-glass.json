@@ -1,0 +1,319 @@
+{
+  "name": "Matched Glass",
+  "description": "Struck glass matched from a recording: hard modal bar with sine partials at 2.81x and 5.12x, tuned to the recorded glass and fading like its partials (short sparkles at the strike), and a 2.5 Hz tremolo. Every hit differs like the recorded round robins: in loudness, attack, decay and how strongly the upper partials ring. Brightness: a harder strike and louder upper partials.",
+  "tags": [
+    "glass",
+    "struck",
+    "bell",
+    "physical",
+    "matched"
+  ],
+  "schema": "mcpsynth/0.1",
+  "seed": 0,
+  "oscillators": [
+    {
+      "level_db": -6.0,
+      "semitones": 0.0,
+      "cents": 2.32,
+      "pan": 0.0,
+      "unison": {
+        "voices": 1,
+        "detune_cents": 10.0,
+        "spread": 0.5
+      },
+      "random_phase": true,
+      "audible": true,
+      "fm_amount": 1.0,
+      "ring_amount": 1.0,
+      "type": "physical",
+      "model": "modal",
+      "exciter": "strike",
+      "breath_noise": 0.2,
+      "strings": 1,
+      "string_detune_cents": 1.0,
+      "stiffness": 0.0,
+      "material": "bar",
+      "decay_s": 0.903,
+      "brightness": 0.424,
+      "position": 0.1558070895171285,
+      "hardness": 0.65,
+      "body": "none",
+      "body_size": 1.0,
+      "body_mix": 0.8
+    },
+    {
+      "level_db": -21.95,
+      "semitones": 17.0,
+      "cents": 93.57,
+      "pan": 0.0,
+      "unison": {
+        "voices": 1,
+        "detune_cents": 10.0,
+        "spread": 0.5
+      },
+      "random_phase": false,
+      "amp_env": {
+        "attack_s": 0.0005,
+        "decay_s": 0.456,
+        "sustain": 0.0,
+        "release_s": 0.1,
+        "delay_s": 0.0,
+        "hold_s": 0.0,
+        "attack_curve": 0.0,
+        "loop": false
+      },
+      "audible": true,
+      "fm_amount": 1.0,
+      "ring_amount": 1.0,
+      "type": "va",
+      "wave": "sine",
+      "pulse_width": 0.5
+    },
+    {
+      "type": "noise",
+      "color": "white",
+      "level_db": -37.66460225933509,
+      "pan": 0.0,
+      "stereo": true,
+      "amp_env": {
+        "attack_s": 0.001,
+        "decay_s": 0.18082052387005107,
+        "sustain": 0.0,
+        "release_s": 0.05,
+        "delay_s": 0.0,
+        "hold_s": 0.0,
+        "attack_curve": 0.0,
+        "loop": false
+      }
+    },
+    {
+      "level_db": -26.77,
+      "semitones": 28.0,
+      "cents": 28.43,
+      "pan": 0.0,
+      "unison": {
+        "voices": 1,
+        "detune_cents": 10.0,
+        "spread": 0.5
+      },
+      "random_phase": false,
+      "amp_env": {
+        "attack_s": 0.0005,
+        "decay_s": 0.164,
+        "sustain": 0.0,
+        "release_s": 0.1,
+        "delay_s": 0.0,
+        "hold_s": 0.0,
+        "attack_curve": 0.0,
+        "loop": false
+      },
+      "audible": true,
+      "fm_amount": 1.0,
+      "ring_amount": 1.0,
+      "type": "va",
+      "wave": "sine",
+      "pulse_width": 0.5
+    }
+  ],
+  "filters": [],
+  "filter_routing": "series",
+  "filter_mix": 0.5,
+  "voice": {
+    "mode": "poly",
+    "glide_s": 0.0,
+    "glide_mode": "legato",
+    "bend_range": 2.0,
+    "mpe_bend_range": 48.0,
+    "chord": []
+  },
+  "envelopes": {
+    "amp": {
+      "attack_s": 0.0005,
+      "decay_s": 1.0,
+      "sustain": 1.0,
+      "release_s": 0.005,
+      "delay_s": 0.0,
+      "hold_s": 0.0,
+      "attack_curve": 0.0,
+      "loop": false
+    }
+  },
+  "lfos": [
+    {
+      "shape": "sine",
+      "rate_hz": 2.53,
+      "phase": 0.0,
+      "fade_in_s": 0.0,
+      "retrigger": true
+    }
+  ],
+  "macros": [
+    {
+      "name": "Brightness",
+      "value": 0.5
+    },
+    {
+      "name": "Length",
+      "value": 0.5
+    }
+  ],
+  "modulation": [
+    {
+      "source": "macro1",
+      "target": "osc1.hardness",
+      "amount": 0.6,
+      "quantize": false
+    },
+    {
+      "source": "macro1",
+      "target": "osc2.level",
+      "amount": 12.0,
+      "quantize": false
+    },
+    {
+      "source": "macro1",
+      "target": "osc4.level",
+      "amount": 12.0,
+      "quantize": false
+    },
+    {
+      "source": "macro2",
+      "target": "osc1.decay",
+      "amount": 2.0,
+      "quantize": false
+    },
+    {
+      "source": "macro2",
+      "target": "amp_env.release",
+      "amount": 2.0,
+      "quantize": false
+    },
+    {
+      "source": "lfo1",
+      "target": "amp.level",
+      "amount": 0.79,
+      "quantize": false
+    },
+    {
+      "source": "note_random",
+      "target": "amp.level",
+      "amount": 6.581,
+      "quantize": false
+    },
+    {
+      "source": "note_random",
+      "target": "osc1.level",
+      "amount": -3.906,
+      "quantize": false
+    },
+    {
+      "source": "note_random",
+      "target": "osc2.level",
+      "amount": 1.938,
+      "quantize": false
+    },
+    {
+      "source": "note_random",
+      "target": "osc4.level",
+      "amount": 2.64,
+      "quantize": false
+    },
+    {
+      "source": "note_random",
+      "target": "osc1.decay",
+      "amount": -0.117,
+      "quantize": false
+    },
+    {
+      "source": "note_random",
+      "target": "osc1.position",
+      "amount": -0.14,
+      "quantize": false
+    },
+    {
+      "source": "note_random",
+      "target": "amp_env.attack",
+      "amount": -0.879,
+      "quantize": false
+    },
+    {
+      "source": "note_random2",
+      "target": "osc1.level",
+      "amount": 0.603,
+      "quantize": false
+    },
+    {
+      "source": "note_random2",
+      "target": "osc2.level",
+      "amount": -2.785,
+      "quantize": false
+    },
+    {
+      "source": "note_random2",
+      "target": "osc4.level",
+      "amount": 10.784,
+      "quantize": false
+    },
+    {
+      "source": "note_random2",
+      "target": "osc1.position",
+      "amount": 0.024,
+      "quantize": false
+    },
+    {
+      "source": "note_random2",
+      "target": "amp_env.attack",
+      "amount": -0.482,
+      "quantize": false
+    },
+    {
+      "source": "note_random3",
+      "target": "amp.level",
+      "amount": 5.776,
+      "quantize": false
+    },
+    {
+      "source": "note_random3",
+      "target": "osc1.level",
+      "amount": 0.212,
+      "quantize": false
+    },
+    {
+      "source": "note_random3",
+      "target": "osc2.level",
+      "amount": 0.393,
+      "quantize": false
+    },
+    {
+      "source": "note_random3",
+      "target": "osc4.level",
+      "amount": -1.315,
+      "quantize": false
+    },
+    {
+      "source": "note_random3",
+      "target": "osc1.decay",
+      "amount": -0.02,
+      "quantize": false
+    },
+    {
+      "source": "note_random3",
+      "target": "osc1.position",
+      "amount": -0.037,
+      "quantize": false
+    },
+    {
+      "source": "note_random3",
+      "target": "amp_env.attack",
+      "amount": -0.369,
+      "quantize": false
+    }
+  ],
+  "fx": [],
+  "master": {
+    "level_db": -15.5,
+    "velocity_sensitivity": 0.5,
+    "width": 1.0
+  },
+  "wavetables": []
+}
