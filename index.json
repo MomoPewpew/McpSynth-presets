@@ -16,6 +16,846 @@
    "sha256": "a5ae5f080cced0601603cd7c835c61a12f3d910fa8d712bde7ed34a3123f6d7c"
   },
   {
+   "path": "presets/arps/berlin-loom.json",
+   "category": "arps",
+   "name": "Berlin Loom",
+   "description": "Half an hour in 1975: a dry sequence, a slow hand on the filter and tape echoes filling the gaps. Play: hold low chords for a long time.",
+   "tags": [
+    "arp",
+    "berlin school",
+    "analog",
+    "hypnotic"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "825f80cc54710e19863a543c29dd260233e086090490591bb1ab6a906ca3917c"
+  },
+  {
+   "path": "presets/arps/cartridge-chords.json",
+   "category": "arps",
+   "name": "Cartridge Chords",
+   "description": "Thirty-second-note arpeggio so fast it fakes a chord, as every 8-bit composer knew. Play: hold triads, C3-C6.",
+   "tags": [
+    "arp",
+    "chiptune",
+    "8-bit",
+    "fast"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "d6f6f44d6bc066be19bdbba606441c9700de3f743aee0c5a582531bc821eb7a2"
+  },
+  {
+   "path": "presets/arps/cascading-koi.json",
+   "category": "arps",
+   "name": "Cascading Koi",
+   "description": "A descending arp where each note glides in slow ripples of phaser: water garden music. Play: hold 3-4 notes.",
+   "tags": [
+    "arp",
+    "down",
+    "liquid",
+    "calm"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "1e6ee3351a9a3d0fe6ed4dd3c5e24833cb9aedf61ca0d3ce2986aee9eeee88c2"
+  },
+  {
+   "path": "presets/arps/clockwork-beetle.json",
+   "category": "arps",
+   "name": "Clockwork Beetle",
+   "description": "A dry, ticking FM sequence where the modulator jumps to a new value every step. Play: hold chords.",
+   "tags": [
+    "arp",
+    "fm",
+    "minimal",
+    "sample and hold"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "c9f737a37a19c41856e7352948a5ce22832e18120f66fcfa844b5610e382c44c"
+  },
+  {
+   "path": "presets/arps/cloudbusting-cellos.json",
+   "category": "arps",
+   "name": "Cloudbusting Cellos",
+   "description": "Short bowed chords in eighths, chord-mode: pulsing strings without a string section. Play: hold open chords, C2-C5.",
+   "tags": [
+    "arp",
+    "strings",
+    "ostinato",
+    "cinematic"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "ddfc05dd6d913de116b351295c5adc43e8547ed445308e715cca6db6c83ad2fc"
+  },
+  {
+   "path": "presets/arps/conveyor-belt.json",
+   "category": "arps",
+   "name": "Conveyor Belt",
+   "description": "Bass note, click, chord, click: a whole two-step groove from one held key. Play: hold one key, C2-C4: minor chord.",
+   "tags": [
+    "sequence",
+    "groove",
+    "one finger",
+    "house"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "003c823422f2e155d3019239523274fad6a0378150519a029dfbc377a7433123"
+  },
+  {
+   "path": "presets/arps/dotted-heart.json",
+   "category": "arps",
+   "name": "Dotted Heart",
+   "description": "Dotted sixteenths through a tuned comb: a muted pulse that limps beautifully against the beat. Play: hold chords; order you press matters.",
+   "tags": [
+    "arp",
+    "dotted",
+    "comb",
+    "delay"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "aaa436ea1cd3d1351123ad7cde377bc212bff1cf2e37a549e44e0a9cc853eec7"
+  },
+  {
+   "path": "presets/arps/euclid-s-stairs.json",
+   "category": "arps",
+   "name": "Euclid's Stairs",
+   "description": "One held note walks a six-step staircase of octaves and fifths against your four-four. Play: hold one key, C2-C4.",
+   "tags": [
+    "sequence",
+    "polyrhythm",
+    "quantized",
+    "mono"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "ba7e81eb0b792dc4e84152f7fd4dd4eeda75a5c326ab380bd01a56ac6747dee8"
+  },
+  {
+   "path": "presets/arps/gated-angels.json",
+   "category": "arps",
+   "name": "Gated Angels",
+   "description": "A choir chopped into sixteenths by the arpeggiator's chord mode: the trance gate, without a gate. Play: hold big chords.",
+   "tags": [
+    "arp",
+    "trance gate",
+    "choir",
+    "synced"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "362d89eb26f4505567f32cf232603d99f2b94749b1a144bdb3a9988060cb6ca7"
+  },
+  {
+   "path": "presets/arps/ghost-runner.json",
+   "category": "arps",
+   "name": "Ghost Runner",
+   "description": "Legato glides between arpeggiated notes: a quick spirit sliding up and down the stairs. Play: hold 3 notes, C2-C4.",
+   "tags": [
+    "arp",
+    "glide",
+    "mono",
+    "spooky"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "6fa4b9475daab454bba78d31f3334af7b9dcbcbc17b2dcffbef6497947fd99f9"
+  },
+  {
+   "path": "presets/arps/glass-loom.json",
+   "category": "arps",
+   "name": "Glass Loom",
+   "description": "Up and down three octaves in triplets: a harpist with twenty fingers. Play: hold chords, C2-C4.",
+   "tags": [
+    "arp",
+    "harp",
+    "triplets",
+    "pretty"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "48342262c11f36224c4feb34ceb31365e17efe25d25708d5db718e25bf072270"
+  },
+  {
+   "path": "presets/arps/iron-horse.json",
+   "category": "arps",
+   "name": "Iron Horse",
+   "description": "A chugging train of minor triads: chord-mode arp with the accent falling on every third step. Play: hold triads, C2-C4.",
+   "tags": [
+    "arp",
+    "chord gate",
+    "industrial",
+    "driving"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "4826a80fc50d06092e61af7e7c88369f0693bc664e4eb8e4b4e3280fc626cd48"
+  },
+  {
+   "path": "presets/arps/laser-grid.json",
+   "category": "arps",
+   "name": "Laser Grid",
+   "description": "Fast thirty-second sync arps that smear into a buzz of notes: a tunnel with lights. Play: hold 3 notes, C2-C4.",
+   "tags": [
+    "arp",
+    "fast",
+    "sync",
+    "rave"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "74bbee1b2185c435e8994f09a8becbcc701dff9804e71017672030036e25fe60"
+  },
+  {
+   "path": "presets/arps/midnight-runner.json",
+   "category": "arps",
+   "name": "Midnight Runner",
+   "description": "Sixteenths up two octaves over a filter that opens across four bars: synthwave with the windows down. Play: hold chords, C2-C5.",
+   "tags": [
+    "arp",
+    "synthwave",
+    "analog",
+    "drive"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "f9aded9e3b5ba2243d9d899f37c6481b056eb8e0b193217607d53960121da2f0"
+  },
+  {
+   "path": "presets/arps/monsoon-arp.json",
+   "category": "arps",
+   "name": "Monsoon Arp",
+   "description": "Random notes as rain: every drop has its own brightness, place and loudness, and the gutter echoes. Play: hold 3-5 notes.",
+   "tags": [
+    "arp",
+    "random",
+    "ambient",
+    "organic"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "b4eab59c629dc6055933d5e04e4107041e37c63a64721af334d96e20d7937762"
+  },
+  {
+   "path": "presets/arps/morse-garden.json",
+   "category": "arps",
+   "name": "Morse Garden",
+   "description": "Every key taps out a different rhythm, because the pulse speed follows the keyboard: hold a chord and it becomes polyrhythm. Play: hold 3-5 spread notes.",
+   "tags": [
+    "sequence",
+    "polyrhythm",
+    "key tracking",
+    "generative"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "b852d5b387f1eda25519dbbe8e3a702bd7eb26653c736494d0f628aba8b96f38"
+  },
+  {
+   "path": "presets/arps/motherboard-lullaby.json",
+   "category": "arps",
+   "name": "Motherboard Lullaby",
+   "description": "Sample-and-hold notes snapped to semitone steps over a steady root, gated in sixteenths: gentle computer music. Play: hold one key or a fifth, C3-C5.",
+   "tags": [
+    "sequence",
+    "sample and hold",
+    "generative",
+    "soft"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "e142f8f5f9be866948c0bc84373433e2c5327bcbb55ad68562c03b006cb0353b"
+  },
+  {
+   "path": "presets/arps/neon-abacus.json",
+   "category": "arps",
+   "name": "Neon Abacus",
+   "description": "Bead by bead: an up arp over four octaves where every note is a short FM click, counting quietly. Play: hold 3 notes, C2-C4.",
+   "tags": [
+    "arp",
+    "fm",
+    "minimal",
+    "clicks"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "2d167c76d2d8f3b2e7d332e70e7df126a56eb9d60976f579fd291a42b8a8c672"
+  },
+  {
+   "path": "presets/arps/paper-crane-folding.json",
+   "category": "arps",
+   "name": "Paper Crane Folding",
+   "description": "Played-order arpeggio with a soft wooden pluck; the notes fold in half when you raise the wheel. Play: the order you press is the order it plays.",
+   "tags": [
+    "arp",
+    "gentle",
+    "wood",
+    "played order"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "a038069a903a44b433910220c88288fed840690413b606a99b5302d05f11465c"
+  },
+  {
+   "path": "presets/arps/random-constellation.json",
+   "category": "arps",
+   "name": "Random Constellation",
+   "description": "Held notes blink on at random over four octaves like stars coming out. Play: hold low chords.",
+   "tags": [
+    "arp",
+    "random",
+    "space",
+    "bell"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "cd467e07db8f2ed8cd9ffc7dd91ed8deb8657864732564b59812cb13967bb406"
+  },
+  {
+   "path": "presets/arps/rolling-blackout.json",
+   "category": "arps",
+   "name": "Rolling Blackout",
+   "description": "A saw chord chopped in sixteenths, with one long hole in every bar where only the reverb is left. Play: hold chords.",
+   "tags": [
+    "sequence",
+    "trance gate",
+    "dramatic",
+    "synced"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "348f7dc60fcd623a91e400620cd353aa5cc4e09badccd6870617628fa11b1fba"
+  },
+  {
+   "path": "presets/arps/signal-garden.json",
+   "category": "arps",
+   "name": "Signal Garden",
+   "description": "A chord whose echoes do the sequencing: short pings fed to two delays that never agree. Play: hold chords, C3-C5.",
+   "tags": [
+    "sequence",
+    "delay",
+    "polyrhythm",
+    "ambient"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "9528cb468dc377e8d8724907ae6e8ff674d3b24dd99fcc11d25509dd5da52bd4"
+  },
+  {
+   "path": "presets/arps/stairwell-acid.json",
+   "category": "arps",
+   "name": "Stairwell Acid",
+   "description": "The arpeggiator slides: full gate on a legato ladder voice, so every step smears into the next. Play: hold low chords.",
+   "tags": [
+    "arp",
+    "acid",
+    "legato",
+    "ladder"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "0ac9e7d3b54f5d205fe7c256b6209ea034a47691db61407f92b9e7850e041af4"
+  },
+  {
+   "path": "presets/arps/subway-tiles.json",
+   "category": "arps",
+   "name": "Subway Tiles",
+   "description": "Clean square-wave tiles in sixteenths over three octaves, alternately left and right. Play: hold 3 notes, C2-C4.",
+   "tags": [
+    "arp",
+    "clean",
+    "stereo",
+    "minimal"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "dc699376ac1382a6825b9e4f180dcb9cb9e8f32edaf858ab89d32fac677f2f82"
+  },
+  {
+   "path": "presets/arps/three-against-four.json",
+   "category": "arps",
+   "name": "Three Against Four",
+   "description": "A steady sixteenth arp whose brightness cycles every three steps and pan every five, so the accent keeps moving. Play: hold 3-5 note chords.",
+   "tags": [
+    "arp",
+    "polyrhythm",
+    "minimal",
+    "synced"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "8cc2072ff5a0e4e67d193a5903908dcded355849527753f164afd19493d990d7"
+  },
+  {
+   "path": "presets/arps/tidal-lock.json",
+   "category": "arps",
+   "name": "Tidal Lock",
+   "description": "Two filters opening in three against four over a held chord. It comes back around after three bars. Play: hold chords.",
+   "tags": [
+    "sequence",
+    "polymeter",
+    "parallel filters",
+    "evolving"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "8bfad8387931300bac843890f151395fdd9e3fdde2b37566f95bfabca9247829"
+  },
+  {
+   "path": "presets/arps/undersea-cable.json",
+   "category": "arps",
+   "name": "Undersea Cable",
+   "description": "A slow eighth-note pulse under a formant filter: morse code from far away. Play: hold chords.",
+   "tags": [
+    "arp",
+    "slow",
+    "ambient",
+    "vocal"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "e48249ac552c445fde13cddc2c423a6097e3c7b0080f18fb2e0666674051e4fd"
+  },
+  {
+   "path": "presets/arps/wobble-orchard.json",
+   "category": "arps",
+   "name": "Wobble Orchard",
+   "description": "A vowel filter eats through a chord in dotted eighths: yow-yow-yow, but friendly. Play: hold chords, C3-C5.",
+   "tags": [
+    "sequence",
+    "vowel",
+    "synced",
+    "funky"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "9b9ba462d26218687dbfa6c1b5bc7ffd55b6624fca09e3eb91d6e865a63a2461"
+  },
+  {
+   "path": "presets/bass/basement-reese.json",
+   "category": "bass",
+   "name": "Basement Reese",
+   "description": "Two beating saw stacks behind a notch that drifts up and down: the moving, hollow low end of drum and bass. Hold long notes. Play: C1-C3, held notes.",
+   "tags": [
+    "bass",
+    "reese",
+    "dnb",
+    "analog"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "c28a8d82794f2eadfa8b3556c53fcc0c2cd81c45c94d57b1c7e34c870d272b54"
+  },
+  {
+   "path": "presets/bass/copper-acid.json",
+   "category": "bass",
+   "name": "Copper Acid",
+   "description": "Square wave through a screaming ladder, sliding between overlapping notes; hit hard for accents. Play: overlap notes to slide.",
+   "tags": [
+    "bass",
+    "acid",
+    "303",
+    "legato"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "aa516941387cd8550d56df17bd2f6deacc1c37b3309cb343949f8bf3083b0801"
+  },
+  {
+   "path": "presets/bass/eight-o-slide.json",
+   "category": "bass",
+   "name": "Eight-O-Slide",
+   "description": "A long 808 boom with a hard click on top; overlapping notes slide. Play: C1-C2.",
+   "tags": [
+    "bass",
+    "808",
+    "trap",
+    "sub"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "a0d8c1f1de57d1592536039026b8df465465cb4bc0f9a6a2b94e5eaca1bd632e"
+  },
+  {
+   "path": "presets/bass/elastic-fretless.json",
+   "category": "bass",
+   "name": "Elastic Fretless",
+   "description": "Slides between every note, blooms after the attack and sings a little vibrato when held. Play: E1-C4, legato.",
+   "tags": [
+    "bass",
+    "fretless",
+    "glide",
+    "melodic"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "83b542af65a4845c90e90b0630deb64c830103f32935de227a39571164aee3f3"
+  },
+  {
+   "path": "presets/bass/glass-floor.json",
+   "category": "bass",
+   "name": "Glass Floor",
+   "description": "Clean, round FM bass with a bright knock on the front: the polished electric bass of eighties synth pop. Play: E1-C3.",
+   "tags": [
+    "bass",
+    "fm",
+    "80s",
+    "clean"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "22acf4d5f99a1de6bea83fba051369f3e360cc59ed99ad9f3d04ff2e049924ea"
+  },
+  {
+   "path": "presets/bass/hollow-log.json",
+   "category": "bass",
+   "name": "Hollow Log",
+   "description": "Lowpass and highpass side by side leave a hole in the middle: a woody, scooped bass that stays out of the vocals' way. Play: E1-E3.",
+   "tags": [
+    "bass",
+    "hollow",
+    "parallel filters",
+    "warm"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "25cdc3f86f4cc4fc3b41dac69fd2e63918577360a39c1fa71010da9f10ff9e9d"
+  },
+  {
+   "path": "presets/bass/iron-lung.json",
+   "category": "bass",
+   "name": "Iron Lung",
+   "description": "Breathing metallic drone-bass: comb-filtered pulse waves that inhale over a bar. Play: C1-C3, hold a bar or more.",
+   "tags": [
+    "bass",
+    "drone",
+    "comb",
+    "synced"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "1d3bbeb197811b726280173f434d2eee28cd88bb001c92938d29a40d7f8fb12a"
+  },
+  {
+   "path": "presets/bass/moss-pluck.json",
+   "category": "bass",
+   "name": "Moss Pluck",
+   "description": "Round, hushed pluck bass for folk electronics: no click, no top, just the note arriving. Play: C1-C4.",
+   "tags": [
+    "bass",
+    "soft",
+    "organic",
+    "pluck"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "5bc95ab07df7d5b11e3f9c6ef6a061814b474b97bcee9287ced0bec59c154d2f"
+  },
+  {
+   "path": "presets/bass/motorik.json",
+   "category": "bass",
+   "name": "Motorik",
+   "description": "One held key becomes a driving straight-sixteenth bass line whose accents fall three-plus-three-plus-two. Play: hold one low key.",
+   "tags": [
+    "bass",
+    "krautrock",
+    "arp",
+    "synced"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "290fb0e4c1f1f009592bf716106e1f53620d6e6f553673cbccc4e0c84df84d55"
+  },
+  {
+   "path": "presets/bass/neuro-coil.json",
+   "category": "bass",
+   "name": "Neuro Coil",
+   "description": "Two notches chasing each other through folded saws: the liquid-metal midrange of neurofunk. Play: E1-C3, held.",
+   "tags": [
+    "bass",
+    "neurofunk",
+    "dnb",
+    "notch"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "fb5410ee84a17f02eccf5c19760b0ac1e931702f87c6e86e58a64a6ca32d7c7c"
+  },
+  {
+   "path": "presets/bass/octave-walker.json",
+   "category": "bass",
+   "name": "Octave Walker",
+   "description": "Hold one key and the arpeggiator bounces it between octaves: instant disco. Play: hold single low keys.",
+   "tags": [
+    "bass",
+    "disco",
+    "arp",
+    "synced"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "9d3fb5d5a89a9d81bb226e46fc19fa2e0398052ca5934a053bebf58c0f156d8f"
+  },
+  {
+   "path": "presets/bass/razor-wire.json",
+   "category": "bass",
+   "name": "Razor Wire",
+   "description": "Hardcore bass: a fifth-tuned FM pair clipped hard, with the top end left sharp. Play: C1-C3.",
+   "tags": [
+    "bass",
+    "hardcore",
+    "fm",
+    "distorted"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "a6e24a113f853bd73d2b683622a36a3348f7e30af3e805797883cb68376a958e"
+  },
+  {
+   "path": "presets/bass/rubber-walker.json",
+   "category": "bass",
+   "name": "Rubber Walker",
+   "description": "Bouncy pulse-wave pluck bass; the width of the pulse changes a little every note so a riff never sounds copied. Play: staccato, C1-C3.",
+   "tags": [
+    "bass",
+    "funk",
+    "pluck",
+    "analog"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "82f337baaa5ce447406d130e0b07b102a323104a117102f201bd32fcf6fb8578"
+  },
+  {
+   "path": "presets/bass/squelch-frog.json",
+   "category": "bass",
+   "name": "Squelch Frog",
+   "description": "A formant and a ladder in series, both kicked by the same short envelope: wet, rubbery and slightly rude. Play: C1-C3.",
+   "tags": [
+    "bass",
+    "funk",
+    "vowel",
+    "playful"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "847548ce97601a2c8a579281dc9363cec188ce35af35fe7adc4aa61fcdf731bb"
+  },
+  {
+   "path": "presets/bass/sub-pillar.json",
+   "category": "bass",
+   "name": "Sub Pillar",
+   "description": "Almost nothing but a pure fundamental; the Harmonics knob adds just enough overtone to survive a phone speaker. Play: C1-C2.",
+   "tags": [
+    "bass",
+    "sub",
+    "clean",
+    "minimal"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "2be7b069290614311c345d9fd38500bb14e5781659c39ecb7d9ebc73b7d48207"
+  },
+  {
+   "path": "presets/bass/submarine-bell.json",
+   "category": "bass",
+   "name": "Submarine Bell",
+   "description": "A bass that rings: a deep sine with a slow inharmonic chime on top, for dub and downtempo. Play: C1-C3, leave gaps.",
+   "tags": [
+    "bass",
+    "dub",
+    "fm",
+    "bell"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "9f1ba186408391f9569cbff8d3a80b884358d663c84afbf00c2db114036312c6"
+  },
+  {
+   "path": "presets/bass/talkbox-bass.json",
+   "category": "bass",
+   "name": "Talkbox Bass",
+   "description": "Every note says a small 'yaow': a vowel filter sweeps from U to A each time you press a key. Play: C1-C3.",
+   "tags": [
+    "bass",
+    "vowel",
+    "funk",
+    "talkbox"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "178f02de491171cc4aeefbd0a95dc398d18fc17df6fa1590b811e4bcaaeac9e6"
+  },
+  {
+   "path": "presets/bass/tank-tread.json",
+   "category": "bass",
+   "name": "Tank Tread",
+   "description": "Cross-modulated saws folded over on themselves: ugly, metallic and heavy, for industrial and techno. Play: C1-C2, short notes.",
+   "tags": [
+    "bass",
+    "industrial",
+    "distorted",
+    "cross fm"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "8fa863fa43b773f049bdb355d00c250c5deac99f294fa4871239c3e778f14087"
+  },
+  {
+   "path": "presets/bass/tunnel-roller.json",
+   "category": "bass",
+   "name": "Tunnel Roller",
+   "description": "A rolling techno low end: each note triggers a short soft thump and a dark tail that breathes back in behind the kick. Play: C1-C2, offbeat sixteenths.",
+   "tags": [
+    "bass",
+    "techno",
+    "rolling",
+    "dark"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "ebaf3b79b6315a6390ea38452ae2d1db9cd7e347a0fb9b605768cd596526e3bf"
+  },
+  {
+   "path": "presets/bass/two-storeys.json",
+   "category": "bass",
+   "name": "Two Storeys",
+   "description": "A keyboard split: solid sub bass below C4, a plucky square two octaves down above it, so one hand can do both parts. Play: left hand under C4, right hand over it.",
+   "tags": [
+    "bass",
+    "split",
+    "performance",
+    "key curve"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "42b2f05d6037f7a1ea5fe5f226de01845e6ebc2c4e2353990228f3b55cdca81b"
+  },
+  {
+   "path": "presets/bass/undertow.json",
+   "category": "bass",
+   "name": "Undertow",
+   "description": "Slow, dark, tape-worn bass: a filtered triangle with drifting pitch that leans into each new note. Play: slow lines.",
+   "tags": [
+    "bass",
+    "lofi",
+    "ambient",
+    "legato"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "2ea847289ed5b95ff8c2d3f57c6f3f10d52f4567b870ae030c87e8e0bc6235e7"
+  },
+  {
+   "path": "presets/bass/upright-ghost.json",
+   "category": "bass",
+   "name": "Upright Ghost",
+   "description": "A walking double bass suggested with two sines and a thud; it blooms, then leans off the note. Play: E1-G3, walking lines.",
+   "tags": [
+    "bass",
+    "jazz",
+    "acoustic-like",
+    "soft"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "34e191b2c0aaf028230aaed74a626c9757f01d19050c8693b3d6c27c3c1a139c"
+  },
+  {
+   "path": "presets/bass/voltage-sag.json",
+   "category": "bass",
+   "name": "Voltage Sag",
+   "description": "An analog bass whose power supply can't keep up: every note dips flat and recovers, and hard notes dip deeper. Play: C1-C3.",
+   "tags": [
+    "bass",
+    "analog",
+    "unstable",
+    "character"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "43e7feb2ad58d3d50412d09a58e664fbbb5554ca41d14b29d71db54a5665e764"
+  },
+  {
+   "path": "presets/bass/wheel-wobbler.json",
+   "category": "bass",
+   "name": "Wheel Wobbler",
+   "description": "A deep bass whose wobble winds up faster the longer you hold it; the mod wheel makes it wilder. Play: long held notes.",
+   "tags": [
+    "bass",
+    "wobble",
+    "dubstep",
+    "mod wheel"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "ecdf2c43f571cebf0d9990e25082bc5db14be5104110823ed25905267c2e9e49"
+  },
+  {
+   "path": "presets/bells/aluminium-rain.json",
+   "category": "bells",
+   "name": "Aluminium Rain",
+   "description": "A single key sprays a random shower of tiny bells up three octaves, for as long as it's held. Play: hold C4-C5 chords.",
+   "tags": [
+    "bell",
+    "arp",
+    "random",
+    "sparkle"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "0f6932ce5a332fa6f415b8f2827d934284bdfd2d1a0d3c632bc36d743812b7e7"
+  },
+  {
+   "path": "presets/bells/bellwether.json",
+   "category": "bells",
+   "name": "Bellwether",
+   "description": "Bells through a vowel filter: each strike opens its mouth from O to A. Play: C3-C6.",
+   "tags": [
+    "bell",
+    "vocal",
+    "formant",
+    "strange"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "102246409846b9d5c794e9a892e1ff99a7505f37de2bebd2724db3a703f12980"
+  },
+  {
+   "path": "presets/bells/bronze-hour.json",
+   "category": "bells",
+   "name": "Bronze Hour",
+   "description": "A big tower bell: hum, prime, minor third and strike as four tuned layers, each dying at its own pace. Play: C2-C4, slowly.",
+   "tags": [
+    "bell",
+    "church",
+    "cinematic",
+    "inharmonic"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "a54be90b980909100b7aa0ec26712f8d16a93ca8b7c9a5fed2af360d6a522aa9"
+  },
+  {
+   "path": "presets/bells/chrome-glock.json",
+   "category": "bells",
+   "name": "Chrome Glock",
+   "description": "A robot's glockenspiel: hard-edged, bit-reduced and very short. Play: C4-C6.",
+   "tags": [
+    "bell",
+    "digital",
+    "bitcrush",
+    "bright"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "fdbb8281af1f0b9dcfc0ad63df6939d982a1bca4b146f3abe57e99e52b6cf5b1"
+  },
+  {
+   "path": "presets/bells/frozen-doorbell.json",
+   "category": "bells",
+   "name": "Frozen Doorbell",
+   "description": "Ding-dong in one key press: the second, lower note is already on its way. Play: C4-C6, hold for the second note.",
+   "tags": [
+    "bell",
+    "doorbell",
+    "delayed layer",
+    "playful"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "84efd5dc2cea32101288e73e611beca0671c1aaf21ef4c34a27c153b3d7d8a97"
+  },
+  {
+   "path": "presets/bells/gamelan-motor.json",
+   "category": "bells",
+   "name": "Gamelan Motor",
+   "description": "Metal pots whose beating is locked to the keyboard register: low ones throb, high ones purr. Play: C3-C5, interlocking patterns.",
+   "tags": [
+    "bell",
+    "gamelan",
+    "metallic",
+    "beating"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "ebd9ea714512917bf7f84c3ef87bbd5616cf3083c596a2d5fe8bc6cdc263331d"
+  },
+  {
+   "path": "presets/bells/handbell-choir.json",
+   "category": "bells",
+   "name": "Handbell Choir",
+   "description": "Clean brass handbells with the tell-tale minor-tenth overtone, spread across a line of players. Play: C4-C7; release damps the bell.",
+   "tags": [
+    "bell",
+    "handbell",
+    "bright",
+    "christmas"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "c6d8cdae881e492ec0c8baec7b406890c721a7fd605fc0f0b1c4b6e760b0896c"
+  },
+  {
+   "path": "presets/bells/ice-lanterns.json",
+   "category": "bells",
+   "name": "Ice Lanterns",
+   "description": "High glass chimes scattered over the stereo field, each with a small halo an octave up. Play: C5-C7, random patterns.",
+   "tags": [
+    "bell",
+    "glass",
+    "shimmer",
+    "high"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "ce72ae41709e6d9641376df81406dfab19a0ffd4443ba0f78aad05133eda9836"
+  },
+  {
    "path": "presets/bells/marimba.json",
    "category": "bells",
    "name": "Marimba",
@@ -28,6 +868,105 @@
    ],
    "author": "MomoPewpew",
    "sha256": "7f14939bbb7fafcf37b41891830c6848974e56dcbf9dfde8567dd87485c4ec98"
+  },
+  {
+   "path": "presets/bells/meteorite-wind-chime.json",
+   "category": "bells",
+   "name": "Meteorite Wind Chime",
+   "description": "Hold one key and a chime of five metal pieces stirs: each step picks a random one. Play: hold two to four keys, C4-C6.",
+   "tags": [
+    "bell",
+    "wind chime",
+    "arp",
+    "random"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "0856f11ef71c40bff5a5b05d739e59a37bf0e5ec21d4f53f4246b56e089c41e9"
+  },
+  {
+   "path": "presets/bells/nebula-bell.json",
+   "category": "bells",
+   "name": "Nebula Bell",
+   "description": "Sine-and-FM bell with a long shimmering reverb halo: slow, sparse melodies drifting through a nebula.",
+   "tags": [
+    "bell",
+    "space",
+    "fm",
+    "shimmer",
+    "melody"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "8f6cc64d329a06a48f1f2a4be2733db29602cc8899b1f36722d7802f9daef63b"
+  },
+  {
+   "path": "presets/bells/obsidian-gong.json",
+   "category": "bells",
+   "name": "Obsidian Gong",
+   "description": "A dark plate that swells after you hit it: the overtones arrive late and leave slowly. Play: C2-C4.",
+   "tags": [
+    "bell",
+    "gong",
+    "dark",
+    "cinematic"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "c608f9a2becc0cef424bc8c28b08b905682b2b237b587d349977ea5dbaef0830"
+  },
+  {
+   "path": "presets/bells/pelog-bronze.json",
+   "category": "bells",
+   "name": "Pelog Bronze",
+   "description": "A pair of metal keys tuned slightly apart so they shimmer, in a seven-note pelog: every seven keys is an octave. Play: C4 is the root; white and black keys are all scale steps.",
+   "tags": [
+    "bell",
+    "gamelan",
+    "microtonal",
+    "pelog"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "105403f29891ea5beeac925d891b94923114588b5cf2b349e95f025d22da125e"
+  },
+  {
+   "path": "presets/bells/quartz-vibes.json",
+   "category": "bells",
+   "name": "Quartz Vibes",
+   "description": "Vibraphone-like bars with a motor whose speed follows the keyboard and whose depth is a knob. Play: F3-F6.",
+   "tags": [
+    "bell",
+    "vibraphone",
+    "motor",
+    "jazz"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "11e1dd373006099d43a7a6abc86978f836b63026c3e082a17322d4ff2dc95a76"
+  },
+  {
+   "path": "presets/bells/radio-tower-chime.json",
+   "category": "bells",
+   "name": "Radio Tower Chime",
+   "description": "An FM call sign, broadcast and received badly: band-limited, gently crackled, oddly moving. Play: C4-C6.",
+   "tags": [
+    "bell",
+    "lofi",
+    "radio",
+    "fm"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "a525887cc2516e4deac6cc5dcea772fd23200392b022339dabf63fdac16f0d11"
+  },
+  {
+   "path": "presets/bells/singing-bowl.json",
+   "category": "bells",
+   "name": "Singing Bowl",
+   "description": "Rubbed rather than struck: beating sines that gather slowly and take a very long time to leave. Play: C3-C5, single notes.",
+   "tags": [
+    "bell",
+    "bowl",
+    "meditation",
+    "slow"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "5cd84bdf83331106f8e677f7a766607a05e4299a75a90170366204f0bac416d1"
   },
   {
    "path": "presets/bells/slendro-bells.json",
@@ -44,6 +983,34 @@
    "sha256": "474a16c549275a963857c80ebea3dded46106772736278cb71efcf9d1b3f5679"
   },
   {
+   "path": "presets/bells/snow-globe.json",
+   "category": "bells",
+   "name": "Snow Globe",
+   "description": "A music box with a tiny mechanical click before each note and tuning that isn't quite perfect. Play: C5-C7.",
+   "tags": [
+    "bell",
+    "music box",
+    "delicate",
+    "nostalgic"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "9cecda6cd14c39d14ddc278f76a5cef5bc50055a92fc0ddb4f02594c9a7b4afa"
+  },
+  {
+   "path": "presets/bells/temple-of-rings.json",
+   "category": "bells",
+   "name": "Temple of Rings",
+   "description": "Two sines multiplied at an odd interval: gongs and bowls that never existed. Play: C3-C5.",
+   "tags": [
+    "bell",
+    "ring mod",
+    "gong",
+    "dark"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "3b84a0813f5cf88eaeff9b293285fe737b36c37ebaae58e025f67f2781fa4e41"
+  },
+  {
    "path": "presets/bells/tubular-bells.json",
    "category": "bells",
    "name": "Tubular Bells",
@@ -58,6 +1025,118 @@
    "sha256": "4bb73e71a4a673eb18a7545d4bf145e69770905df2901fc785b00570a52eea27"
   },
   {
+   "path": "presets/bells/tubular-dawn.json",
+   "category": "bells",
+   "name": "Tubular Dawn",
+   "description": "Orchestral chimes: bright octave-and-a-bit partials over a missing fundamental, with a broad hall. Play: C3-C5.",
+   "tags": [
+    "bell",
+    "tubular",
+    "orchestral",
+    "fm"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "7cb5253d396ca8dd69280cdf7992b80898eb0d31e1fae5d68fe16ebbcdcc6135"
+  },
+  {
+   "path": "presets/bells/village-clock.json",
+   "category": "bells",
+   "name": "Village Clock",
+   "description": "A cracked church bell a long way off, with the strike, the hum and the beating between two almost equal modes. Play: C3-C5, single strokes.",
+   "tags": [
+    "bell",
+    "church",
+    "distant",
+    "inharmonic"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "ea81c90512fd3ba6c198717e0cbeb8db6eca7c7239938132f04ffac6bef46df1"
+  },
+  {
+   "path": "presets/drums/beatbox-sketch.json",
+   "category": "drums",
+   "name": "Beatbox Sketch",
+   "description": "Three mouth drums on one keyboard: low keys kick, middle keys snare, high keys hat. Play: kick below C3, snare C3-B3, hat from C4.",
+   "tags": [
+    "drum",
+    "kit",
+    "beatbox",
+    "split"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "d3fb6f41626029a3d383c429d7bf8aa5cda46cda7f320695a3fce615775d8e2b"
+  },
+  {
+   "path": "presets/drums/clap-committee.json",
+   "category": "drums",
+   "name": "Clap Committee",
+   "description": "Several hands, not quite together: a looping envelope fires three flams before the tail. Play: any key.",
+   "tags": [
+    "drum",
+    "clap",
+    "808-style",
+    "looped envelope"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "91e0cded8183bf3b6f162f8386e07e26e1039beb54e487a9e6d667ead55b00c6"
+  },
+  {
+   "path": "presets/drums/clave-maria.json",
+   "category": "drums",
+   "name": "Clave Maria",
+   "description": "Two hardwood sticks, tuned to the key you play. Play: C3-C5, tuned two octaves up.",
+   "tags": [
+    "drum",
+    "clave",
+    "wood",
+    "pitched"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "121d801f66409067822d6d3c4242264c120583023c76edd351cd0658a0350367"
+  },
+  {
+   "path": "presets/drums/conga-protocol.json",
+   "category": "drums",
+   "name": "Conga Protocol",
+   "description": "Electronic conga you can play as a melody; hit hard for the slap. Play: C3-C5.",
+   "tags": [
+    "drum",
+    "conga",
+    "percussion",
+    "pitched"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "38ab3a172f7565c448278f5a764a9c39e4fe9b1bef876783104084fc3c6acb5e"
+  },
+  {
+   "path": "presets/drums/cowbell-dispute.json",
+   "category": "drums",
+   "name": "Cowbell Dispute",
+   "description": "The famous two squares, a fifth and a bit apart, arguing through a bandpass. Play: any key (key doesn't change pitch).",
+   "tags": [
+    "drum",
+    "cowbell",
+    "808-style",
+    "percussion"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "d731498aca8a55c481a736f2c390961620bdf336152e65c23c9f426a07975928"
+  },
+  {
+   "path": "presets/drums/glitch-tick-assortment.json",
+   "category": "drums",
+   "name": "Glitch Tick Assortment",
+   "description": "A drawer of tiny digital clicks: every hit takes a different one, none longer than a blink. Play: any key, sixteenths.",
+   "tags": [
+    "drum",
+    "glitch",
+    "idm",
+    "random"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "448341fbb1108449fbf1e9e50d1e326831d3a4890364f5ccd775bfbddf9dd45f"
+  },
+  {
    "path": "presets/drums/hand-drum.json",
    "category": "drums",
    "name": "Hand Drum",
@@ -70,6 +1149,860 @@
    ],
    "author": "MomoPewpew",
    "sha256": "045186e14f342a2192a49ffdeb4fe1f76a30cf12d9d892483b914b01a2a0f08d"
+  },
+  {
+   "path": "presets/drums/hat-needle.json",
+   "category": "drums",
+   "name": "Hat Needle",
+   "description": "Tight closed hat: three clashing cross-modulated squares and a wisp of noise. Play: any key.",
+   "tags": [
+    "drum",
+    "hi-hat",
+    "closed",
+    "metallic"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "e70f181ef5ac0429bd96e53cece13ba39e2ad24fb809971530d2adc760039a60"
+  },
+  {
+   "path": "presets/drums/hat-paper-cut.json",
+   "category": "drums",
+   "name": "Hat Paper Cut",
+   "description": "Noise-only hat, extremely short, with a tone that rolls per hit: garage and trap rolls. Play: any key.",
+   "tags": [
+    "drum",
+    "hi-hat",
+    "closed",
+    "noise"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "a45f45f1bccb35574f1647ffc3571d2200a67d14018ec7453ab9dab15ee389ab"
+  },
+  {
+   "path": "presets/drums/hat-silver-sigh.json",
+   "category": "drums",
+   "name": "Hat Silver Sigh",
+   "description": "Open hat with a long, breathy fall; the release chokes it. Play: any key; note length chokes it.",
+   "tags": [
+    "drum",
+    "hi-hat",
+    "open",
+    "metallic"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "09b8b16380d04604860e4cff92234fbb395c342d0087c7602f78de0998bee6a3"
+  },
+  {
+   "path": "presets/drums/hat-sizzle-chain.json",
+   "category": "drums",
+   "name": "Hat Sizzle Chain",
+   "description": "A ride with rivets: a ping, then a loose, rattling sizzle that keeps going. Play: any key.",
+   "tags": [
+    "drum",
+    "ride",
+    "cymbal",
+    "metallic"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "19f8f07c57f787dc478fb1299549dca65b68a3d783b9be5f2d261a34ec20f23c"
+  },
+  {
+   "path": "presets/drums/kick-concrete.json",
+   "category": "drums",
+   "name": "Kick Concrete",
+   "description": "Distorted industrial techno kick with a rumble tail built from its own reverb. Play: any key.",
+   "tags": [
+    "drum",
+    "kick",
+    "techno",
+    "hard"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "702a78ca199686d464f7f026f9cf2ec3e36f3ee96916ec992963b9ddab0d0e2d"
+  },
+  {
+   "path": "presets/drums/kick-long-boi.json",
+   "category": "drums",
+   "name": "Kick Long Boi",
+   "description": "The endless trap boom you can tune: play it as a bass line, glide included. Play: C1-C3, tuned; overlap to glide.",
+   "tags": [
+    "drum",
+    "kick",
+    "808-style",
+    "pitched"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "04114354db3a17b611f0d575e89815f0e3f85399ece1303798abe3d94bde7c0c"
+  },
+  {
+   "path": "presets/drums/kick-paper-tiger.json",
+   "category": "drums",
+   "name": "Kick Paper Tiger",
+   "description": "A short, knocky lo-fi kick with no sub at all: sits on a phone speaker. Play: any key.",
+   "tags": [
+    "drum",
+    "kick",
+    "lofi",
+    "short"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "cff5d3e70b69605905db8903d309b7d9b253bc938f8aa249bbb055891066b658"
+  },
+  {
+   "path": "presets/drums/kick-velvet-hammer.json",
+   "category": "drums",
+   "name": "Kick Velvet Hammer",
+   "description": "Round house kick: a fast pitch drop into 50 Hz with a soft knock. Play: any key.",
+   "tags": [
+    "drum",
+    "kick",
+    "house",
+    "one-shot"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "f188545d97bb415491c5a286faf9cedf13d22ef96e41415cd62c6beb5af7a175"
+  },
+  {
+   "path": "presets/drums/rim-telegram.json",
+   "category": "drums",
+   "name": "Rim Telegram",
+   "description": "A dry wooden tick for the two and the four, or for morse code. Play: any key.",
+   "tags": [
+    "drum",
+    "rimshot",
+    "percussion",
+    "dry"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "03243233fc29e72f5cecc537149e8e77ba8cd714c15185007a272e6ce89cdcb9"
+  },
+  {
+   "path": "presets/drums/shaker-humanoid.json",
+   "category": "drums",
+   "name": "Shaker Humanoid",
+   "description": "Sixteenth shakers with a soft push and pull: attack, tone and level are rolled per note. Play: any key, sixteenths.",
+   "tags": [
+    "drum",
+    "shaker",
+    "percussion",
+    "human"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "6a95bf883f5df672c4a00574b299b485e1d7dfd03bb62ac64076d72e1942a0ee"
+  },
+  {
+   "path": "presets/drums/snap-judgement.json",
+   "category": "drums",
+   "name": "Snap Judgement",
+   "description": "Finger snaps with a bright wooden pop and a bit of hallway. Play: any key.",
+   "tags": [
+    "drum",
+    "snap",
+    "pop",
+    "r&b"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "6299fe5844e2e0dcf0e7821fd70bf268757910fb0347897480f3be385bff045d"
+  },
+  {
+   "path": "presets/drums/snare-brush-letter.json",
+   "category": "drums",
+   "name": "Snare Brush Letter",
+   "description": "Soft brush: a swish that lands, never a crack. Harder playing shortens the swish. Play: any key.",
+   "tags": [
+    "drum",
+    "snare",
+    "brush",
+    "jazz"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "f139b9754f19b9c9bff8143d6207e664f539619aa7ec91a2fbda51977e8f6594"
+  },
+  {
+   "path": "presets/drums/snare-parking-garage.json",
+   "category": "drums",
+   "name": "Snare Parking Garage",
+   "description": "Big gated snare: a drum body, bright noise and a room slammed shut. Play: any key.",
+   "tags": [
+    "drum",
+    "snare",
+    "80s",
+    "gated"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "241715757690a5bb4919e3b6241b4f77e8907bee9384e2c699fbc44d43186d12"
+  },
+  {
+   "path": "presets/drums/snare-rubber-band.json",
+   "category": "drums",
+   "name": "Snare Rubber Band",
+   "description": "A snappy electro snare whose tone bends: half drum, half elastic. Play: any key.",
+   "tags": [
+    "drum",
+    "snare",
+    "electro",
+    "tonal"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "359d50644b8cc2d9adff2022fac49c5101fc91587650329c923ef9ce61c8126c"
+  },
+  {
+   "path": "presets/drums/tambourine-parliament.json",
+   "category": "drums",
+   "name": "Tambourine Parliament",
+   "description": "Jingles that keep moving after the hit: a noise slap and a cloud of tiny metal. Play: any key around C3.",
+   "tags": [
+    "drum",
+    "tambourine",
+    "shaken",
+    "metallic"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "a6812cc99082a8750cbec6e4fa120ed4ff763aeb77dae893b1ceb249c266e2e4"
+  },
+  {
+   "path": "presets/drums/tom-planet.json",
+   "category": "drums",
+   "name": "Tom Planet",
+   "description": "Playable electronic toms that swoop down into pitch, Simmons style. Play: C1-C4, pitched.",
+   "tags": [
+    "drum",
+    "tom",
+    "80s",
+    "pitched"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "6f516e1e8be2159d1d4d7655e871d66f33c6d5dd66f63703b6df394526ba2205"
+  },
+  {
+   "path": "presets/drums/tom-wooden-whale.json",
+   "category": "drums",
+   "name": "Tom Wooden Whale",
+   "description": "Huge, slow floor toms with a skin that sags: for cinematic patterns. Play: C2-C4, pitched.",
+   "tags": [
+    "drum",
+    "tom",
+    "cinematic",
+    "pitched"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "07d7c7d4a438fd09e3bb3ad2ada42f3357ee8d91bc770f0d0c10bba86562b322"
+  },
+  {
+   "path": "presets/drums/zap-percussion.json",
+   "category": "drums",
+   "name": "Zap Percussion",
+   "description": "Elastic little zaps at a different size every hit: filler percussion for electro and IDM. Play: C2-C5.",
+   "tags": [
+    "drum",
+    "zap",
+    "electro",
+    "random"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "772babae6a8480c3ffeb8f097871336ca34799bb20cc727bd9d9472c32df3cb8"
+  },
+  {
+   "path": "presets/fx/alien-phone-call.json",
+   "category": "fx",
+   "name": "Alien Phone Call",
+   "description": "It rings. It is for you. A trilled two-tone warble that changes its mind every bar. Play: C3-C5, hold.",
+   "tags": [
+    "fx",
+    "telephone",
+    "alien",
+    "synced"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "10997556b8c51edef14fd1cd375a542a1787be24da909ac21beaf8320519d8a5"
+  },
+  {
+   "path": "presets/fx/bubble-portal.json",
+   "category": "fx",
+   "name": "Bubble Portal",
+   "description": "Bubbles rush upward faster and faster and end in a soft shimmer: a friendly teleporter. Play: C3-C5, hold 3 s.",
+   "tags": [
+    "fx",
+    "bubbles",
+    "transition",
+    "granular"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "819a5ef60e56dd337d2bf9cf81a6402ef69d79f58257efeb72a77334d6060fcc"
+  },
+  {
+   "path": "presets/fx/cartoon-fall.json",
+   "category": "fx",
+   "name": "Cartoon Fall",
+   "description": "Wheeee... The long whistle of somebody stepping off a cliff; the thud arrives when you release. Play: C3-C5, hold, then let go for the thud.",
+   "tags": [
+    "fx",
+    "cartoon",
+    "whistle",
+    "fall"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "3869691d434ae9e292106738fc0630dcda06da2dc8c52f2865b1e93f0ba64808"
+  },
+  {
+   "path": "presets/fx/countdown-riser.json",
+   "category": "fx",
+   "name": "Countdown Riser",
+   "description": "Eight seconds of everything going up: pitch, filter, noise and a tremolo that accelerates to a blur. Play: hold until the drop; Length 0.5 = 8 s.",
+   "tags": [
+    "fx",
+    "riser",
+    "build-up",
+    "edm"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "1d6484bf1fc776a16a5d6ee73457dc3e3be9d28ce41ba173ae134ece5730acdf"
+  },
+  {
+   "path": "presets/fx/curtain-pull.json",
+   "category": "fx",
+   "name": "Curtain Pull",
+   "description": "A sweep made for the bar before a chorus: noise rushing left to right through a rising notch. Play: hold one bar at 120 bpm.",
+   "tags": [
+    "fx",
+    "sweep",
+    "transition",
+    "noise"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "d5ff7095aaf9dcc7523288a551919fea4cc21eedbdc8421883714beb42e19b26"
+  },
+  {
+   "path": "presets/fx/data-corruption.json",
+   "category": "fx",
+   "name": "Data Corruption",
+   "description": "Everything you hold gets mangled: bit depth, pitch and time all hiccup on a sixteenth grid. Play: C2-C5, hold.",
+   "tags": [
+    "fx",
+    "glitch",
+    "digital",
+    "synced"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "ab3f905c8774448ff3a95d83f9ac04193c116d470f2b296e9e6221277aa1e305"
+  },
+  {
+   "path": "presets/fx/deck-four-alarm.json",
+   "category": "fx",
+   "name": "Deck Four Alarm",
+   "description": "Two-tone klaxon through a bad corridor speaker. Tempo-locked so it can sit in a track. Play: A2-A4, hold.",
+   "tags": [
+    "fx",
+    "alarm",
+    "sci-fi",
+    "synced"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "35e4618e5a151b95442de5502da6816dc9d9aa82d390c86268b62b17aea60fba"
+  },
+  {
+   "path": "presets/fx/extra-life.json",
+   "category": "fx",
+   "name": "Extra Life",
+   "description": "Pling! Two quantized steps up in square wave, echoing once. The sound of collecting something shiny. Play: C4-C6.",
+   "tags": [
+    "fx",
+    "game",
+    "coin",
+    "8-bit"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "35f6a772eb73934d8c9734aaa9db1b91c1985a7d9519260052b3af2dc5436bbb"
+  },
+  {
+   "path": "presets/fx/glitch-parliament.json",
+   "category": "fx",
+   "name": "Glitch Parliament",
+   "description": "Held chords broken into random pieces: digital tables, stepped filters and crushed bits all rolling separate dice. Play: C2-C5, hold.",
+   "tags": [
+    "fx",
+    "glitch",
+    "idm",
+    "synced"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "244851a3eef83c918b3b201d6b3c1ffeec96604f071c2c7aa731491dacb3e80c"
+  },
+  {
+   "path": "presets/fx/haunted-intercom.json",
+   "category": "fx",
+   "name": "Haunted Intercom",
+   "description": "Whispered vowels from filtered noise, wandering between ears; press harder and they come closer. Play: any key, hold.",
+   "tags": [
+    "fx",
+    "horror",
+    "whisper",
+    "formant noise"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "86041a54ee5762754690a6e9dbecbc4682581e3dc585375277a1f5ead9d43918"
+  },
+  {
+   "path": "presets/fx/insect-swarm-passing.json",
+   "category": "fx",
+   "name": "Insect Swarm Passing",
+   "description": "Wings by the thousand crossing from left to right, with the pitch dropping as they leave. Play: C3-C5, hold 3 s.",
+   "tags": [
+    "fx",
+    "insects",
+    "doppler",
+    "pass-by"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "00fcd54f98cd1b95effb84dc9707ab7347fb8c9eb556e95db979c241dad1fa0e"
+  },
+  {
+   "path": "presets/fx/mainframe-thinks.json",
+   "category": "fx",
+   "name": "Mainframe Thinks",
+   "description": "Held keys make a computer from 1966 think out loud: random blips on the sixteenth, in semitones, as wide as the Range knob allows. Play: C4-C6, hold.",
+   "tags": [
+    "fx",
+    "computer",
+    "sample and hold",
+    "sci-fi"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "5343cfd2aa7a92c467bd32fc1d52d7f684c140977690aacbbe9c62a0a7505e06"
+  },
+  {
+   "path": "presets/fx/meteor-impact.json",
+   "category": "fx",
+   "name": "Meteor Impact",
+   "description": "A sub drop, a crack and a rolling tail of debris for the first beat of a chorus. Play: any key.",
+   "tags": [
+    "fx",
+    "impact",
+    "boom",
+    "cinematic"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "9c25f99199df72f67d5fe955f45ac2598893cb95226399b8a26f71b485bb0812"
+  },
+  {
+   "path": "presets/fx/pew-division.json",
+   "category": "fx",
+   "name": "Pew Division",
+   "description": "The laser. Interval sets how far it falls, Charge how long it takes. Play: C2-C5.",
+   "tags": [
+    "fx",
+    "laser",
+    "retro",
+    "game"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "22cc3ba11d3f619748673dda16546435568fc05a6718ab13d10198f96079d861"
+  },
+  {
+   "path": "presets/fx/reactor-scram.json",
+   "category": "fx",
+   "name": "Reactor Scram",
+   "description": "A power-down: turbine pitch, hum and lights all die together while a warning tone pulses. Play: C1-C3, hold 4 s.",
+   "tags": [
+    "fx",
+    "power down",
+    "sci-fi",
+    "downlifter"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "e9aadbc125543d8cc7569f07c048b7a024e128e35a7d257e5bd13df0c2cc1155"
+  },
+  {
+   "path": "presets/fx/saucer-hover.json",
+   "category": "fx",
+   "name": "Saucer Hover",
+   "description": "The flying saucer of every fifties drive-in: a wobbling whistle over a mumbling engine. Play: C3-C5, slow slides.",
+   "tags": [
+    "fx",
+    "ufo",
+    "retro",
+    "theremin"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "184e63fe03fe2e41ce04cd3df3187b59a953ee0c5b33d0752e8cd0a1a4f9576c"
+  },
+  {
+   "path": "presets/fx/sonar-contact.json",
+   "category": "fx",
+   "name": "Sonar Contact",
+   "description": "One ping, a long dark hull, and a fainter reply. Play: C2-C4, rarely.",
+   "tags": [
+    "fx",
+    "sonar",
+    "submarine",
+    "ping"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "6d479827bb502e0cdac014dbbc0e67a4deb3df3f0871f1807675da5fbdc546b0"
+  },
+  {
+   "path": "presets/fx/sub-drop-classic.json",
+   "category": "fx",
+   "name": "Sub Drop Classic",
+   "description": "The plain, useful one: a long sine falling two octaves under whatever comes next. Play: C1-C3, one hit.",
+   "tags": [
+    "fx",
+    "sub drop",
+    "bass",
+    "impact"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "3d87c4d34aa66341eb970e458fdec440fc173980793781c376d468ff81b7dcf2"
+  },
+  {
+   "path": "presets/fx/tape-stop.json",
+   "category": "fx",
+   "name": "Tape Stop",
+   "description": "Let go of the key and the machine dies: the release drags pitch and tone down to nothing. Play: hold a chord, then let go.",
+   "tags": [
+    "fx",
+    "tape stop",
+    "release",
+    "lofi"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "73a17d2125fac9fc91b9ba4b95b694dd06914ab1ea097391d5e54c66da509d81"
+  },
+  {
+   "path": "presets/fx/teleport-pad.json",
+   "category": "fx",
+   "name": "Teleport Pad",
+   "description": "Scattering notes fly upwards while held and re-form at the top: three arps' worth of sparkle and a whoosh. Play: hold 2-3 s, then release.",
+   "tags": [
+    "fx",
+    "sci-fi",
+    "granular",
+    "transition"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "8f6c3d7310ecaf5710c2df368b90118b4e2ca47d237a26a6a7491bfcc87d381a"
+  },
+  {
+   "path": "presets/fx/thunder-sheet.json",
+   "category": "fx",
+   "name": "Thunder Sheet",
+   "description": "A shaken metal plate: hold to keep shaking, press harder for more weather. Play: any key.",
+   "tags": [
+    "fx",
+    "thunder",
+    "metal",
+    "foley"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "be2986165a846751103e27017ddf5cb65ab9297cda5dfbab50fe91ab72ead9c2"
+  },
+  {
+   "path": "presets/fx/tractor-beam.json",
+   "category": "fx",
+   "name": "Tractor Beam",
+   "description": "A pulsing column of sound that pulls upwards in steps: hold it over the whole build. Play: hold 4 bars at 120; Length 0.5 = 8 s.",
+   "tags": [
+    "fx",
+    "riser",
+    "stepped",
+    "sci-fi"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "199286e50d9abe3816f4dbfcd0b512e6fb902c51be78b35db35cc092a6982f5f"
+  },
+  {
+   "path": "presets/fx/warp-engage.json",
+   "category": "fx",
+   "name": "Warp Engage",
+   "description": "Engines spin up, the stars stretch, and on release you drop out the other side. Play: C1-C3, hold 4 s, release.",
+   "tags": [
+    "fx",
+    "sci-fi",
+    "warp",
+    "transition"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "eb2ff6ab0bf101e53a8c2edff22efa2acb3c6dc46be56a2e2bafd695958082ed"
+  },
+  {
+   "path": "presets/fx/whip-crack-transition.json",
+   "category": "fx",
+   "name": "Whip Crack Transition",
+   "description": "A fast rising swish that ends in a snap when you let go: hold, then release on the beat. Play: hold half a beat to a beat, release on the one.",
+   "tags": [
+    "fx",
+    "swish",
+    "transition",
+    "release"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "a79d8bdcba1b69398ab565283dce511489e1173b6d26202010675ba9f8069ee3"
+  },
+  {
+   "path": "presets/keys/accordion-at-low-tide.json",
+   "category": "keys",
+   "name": "Accordion at Low Tide",
+   "description": "One reed, a bellows that shakes when you press, and a tide of chorus. Aftertouch is the elbow. Play: C3-C6, waltz time.",
+   "tags": [
+    "keys",
+    "accordion",
+    "reed",
+    "aftertouch"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "c648bb81ccdb0ac8d8a82742ad0a671df24e75a4ff92c956bd3f845dbdba9f03"
+  },
+  {
+   "path": "presets/keys/basic-chamber.json",
+   "category": "keys",
+   "name": "Basic Chamber",
+   "description": "Dub techno: one filtered chord, struck rarely, dissolving in a dark feedback loop that never sits still. Play: rarely, C2-C4.",
+   "tags": [
+    "stab",
+    "dub techno",
+    "delay",
+    "atmospheric"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "39604372ad1c062036012b8b0bc2a4f46c9e031f9fb7879c7ccacf5af4f5cefb"
+  },
+  {
+   "path": "presets/keys/brass-knuckles.json",
+   "category": "keys",
+   "name": "Brass Knuckles",
+   "description": "A short unison brass punch with an ugly, satisfying growl at the front. Play: C2-C5, fifths and octaves.",
+   "tags": [
+    "stab",
+    "brass",
+    "punchy",
+    "hip-hop"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "c57735c0cc22217a56aa807dccf36bd40e5ddc5e8845bc92d85542a69056863f"
+  },
+  {
+   "path": "presets/keys/broken-organ-jab.json",
+   "category": "keys",
+   "name": "Broken Organ Jab",
+   "description": "Fifth-stacked organ jab with a crooked pitch drop and lots of key click: UK garage's favourite mistake. Play: C2-C5, two or three notes.",
+   "tags": [
+    "stab",
+    "garage",
+    "organ",
+    "bouncy"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "19fb151d34e7afc5113bc809e4f913a6341572c840f2714573c1d715f5cc9795"
+  },
+  {
+   "path": "presets/keys/cathedral-positive.json",
+   "category": "keys",
+   "name": "Cathedral Positive",
+   "description": "A small pipe organ: three stops, a soft chiff and real distance. Swell opens the box. Play: C2-C6, chorales.",
+   "tags": [
+    "keys",
+    "pipe organ",
+    "church",
+    "additive"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "c401b69c21026a32146184194a853db701fe1081b8a623ac61fec0021635281c"
+  },
+  {
+   "path": "presets/keys/cheap-organ-weekend.json",
+   "category": "keys",
+   "name": "Cheap Organ Weekend",
+   "description": "A home organ from a garage sale: two square stops, key click, and a vibrato tab stuck halfway. Play: C3-C6, combo riffs.",
+   "tags": [
+    "keys",
+    "organ",
+    "transistor",
+    "60s"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "71a86c2f31068e83d5bad696523b71aad7f295fade04010db61fad8d5831bc62"
+  },
+  {
+   "path": "presets/keys/chipboard-clavier.json",
+   "category": "keys",
+   "name": "Chipboard Clavier",
+   "description": "A harpsichord made of eight-bit squares, with a plectrum release you can hear. Play: C2-C6, counterpoint.",
+   "tags": [
+    "keys",
+    "harpsichord",
+    "8-bit",
+    "release"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "5009bc6d5fe449aac8b6825d3099673c75a6c2ecd7ff363bda6ae591e4e607cb"
+  },
+  {
+   "path": "presets/keys/cinema-power.json",
+   "category": "keys",
+   "name": "Cinema Power",
+   "description": "Low brass and choir stacked in octaves and fifths: one key, one trailer. Play: C1-C3.",
+   "tags": [
+    "stab",
+    "cinematic",
+    "trailer",
+    "chord memory"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "5a41f66f306883746975b3d2f9a170c2f81adaeab045e47fec8f1b9fd56b0302"
+  },
+  {
+   "path": "presets/keys/clav-circuit.json",
+   "category": "keys",
+   "name": "Clav Circuit",
+   "description": "Pinched, percussive funk keys: a thin pulse through a bandpass that quacks when you play hard. Play: C2-C5, staccato.",
+   "tags": [
+    "keys",
+    "clav",
+    "funk",
+    "percussive"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "383ef25c4768a1b5c4828a2610fe6f03447f598e0d913cfb8fbff1e2662762c9"
+  },
+  {
+   "path": "presets/keys/cold-wave-choir-stab.json",
+   "category": "keys",
+   "name": "Cold Wave Choir Stab",
+   "description": "A short, icy choir hit with a bit of tape in it: one syllable, no explanation. Play: one key = minor chord, C3-C5.",
+   "tags": [
+    "stab",
+    "choir",
+    "80s",
+    "sampler-like"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "869bad7d7d6657e1e8307f8da8077da8a87af9ca7aa0b63f3e0df64a7d271494"
+  },
+  {
+   "path": "presets/keys/courtyard-celesta.json",
+   "category": "keys",
+   "name": "Courtyard Celesta",
+   "description": "Tiny struck bars over a warm hum; the bars thin out low down and the hum takes over. Play: C3-C7.",
+   "tags": [
+    "keys",
+    "celesta",
+    "bells",
+    "key tracking"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "e7ef48d70c5a6ee132b2dec02bbf874f78a3046e4f9d4326f44074d6f5cc4b40"
+  },
+  {
+   "path": "presets/keys/deep-lounge-ninth.json",
+   "category": "keys",
+   "name": "Deep Lounge Ninth",
+   "description": "Soft, smoky minor-ninth chords with a filter that barely opens its eyes. Play: one key, C2-C4.",
+   "tags": [
+    "stab",
+    "deep house",
+    "chord memory",
+    "warm"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "80066ec33dd1de59b52005651d97ed7fe4ee9b6ede60e95353f7175e66ca5d6e"
+  },
+  {
+   "path": "presets/keys/detroit-saturday.json",
+   "category": "keys",
+   "name": "Detroit Saturday",
+   "description": "A suspended-fourth stab from one key, its filter slamming shut like a car door. Play: one key, C2-C4.",
+   "tags": [
+    "stab",
+    "detroit",
+    "techno",
+    "chord memory"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "4ea21e122ffbf24c1e50ee6a6fcce4b463fb6aa6808287a706da2763f5b5aaed"
+  },
+  {
+   "path": "presets/keys/digital-wurst.json",
+   "category": "keys",
+   "name": "Digital Wurst",
+   "description": "Reed piano through an overdriven preamp, where every loud chord trips the tremolo deeper. Play: C2-C5, dig in.",
+   "tags": [
+    "keys",
+    "electric piano",
+    "reed",
+    "overdrive"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "ad849b5e77fd08526c42606da1ca600943dec9dc942418b6e9f8c84f13dc6ce7"
+  },
+  {
+   "path": "presets/keys/drawbar-sunday.json",
+   "category": "keys",
+   "name": "Drawbar Sunday",
+   "description": "A drawbar organ built from harmonics; three knobs are the drawbars, and the key click and rotary swirl are in. Play: C2-C6; mod wheel = fast rotor.",
+   "tags": [
+    "keys",
+    "organ",
+    "drawbar",
+    "rotary"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "0abed311b346927453bc2d8aece250f747899951f897ba9dfc36536a7bae6393"
+  },
+  {
+   "path": "presets/keys/felt-moon.json",
+   "category": "keys",
+   "name": "Felt Moon",
+   "description": "Two sine hammers and a soft noise of felt: a lullaby piano that forgets its own high notes. Play: C3-C6, slowly.",
+   "tags": [
+    "keys",
+    "soft",
+    "intimate",
+    "lullaby"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "1a10ec9e7d1a826aa37995887659c568613ab6062fe70992f2d459e8fbb992c3"
+  },
+  {
+   "path": "presets/keys/french-filter.json",
+   "category": "keys",
+   "name": "French Filter",
+   "description": "Hold a chord and it chops itself into offbeat eighths behind a resonant phaser sweep: filter-house loop in a box. Play: hold C3-C5 chords.",
+   "tags": [
+    "stab",
+    "french house",
+    "arp chord",
+    "phaser"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "27d6482cb988525ea6b463b31fd617575edddce53301be1d69c08efc0d000f31"
+  },
+  {
+   "path": "presets/keys/future-petals.json",
+   "category": "keys",
+   "name": "Future Petals",
+   "description": "Wide, bouncy chords pumped by an eighth-note swell and a vowel: future bass in one patch. Play: C3-C5 seventh chords.",
+   "tags": [
+    "stab",
+    "future bass",
+    "synced",
+    "wide"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "f3cde200fd1f8daa0017a731624a9fd31e5a9312f329bda827bead50af35bbab"
+  },
+  {
+   "path": "presets/keys/glass-elevator-ep.json",
+   "category": "keys",
+   "name": "Glass Elevator EP",
+   "description": "FM electric piano with a second, sweeter layer that only speaks on soft notes. Play: C2-C6, dynamics matter.",
+   "tags": [
+    "keys",
+    "electric piano",
+    "fm",
+    "velocity"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "cc88e7898c9b629931497609849527f573d675b4e388e41855992394baa0863b"
   },
   {
    "path": "presets/keys/grand-piano.json",
@@ -87,6 +2020,34 @@
    "sha256": "db8846aef2b75345b09dc27ab4e35a69e62c54448db0e381c6e72a48d798ae06"
   },
   {
+   "path": "presets/keys/hoover-dam.json",
+   "category": "keys",
+   "name": "Hoover Dam",
+   "description": "The rave hoover: pulse-width swarm, a pitch dive into the note and chorus turned up past good taste. Play: C2-C4, big riffs.",
+   "tags": [
+    "stab",
+    "rave",
+    "hoover",
+    "pwm"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "9447ce2e9bf8adf9e82789390d8900490a6bbd3147f6c4ecfe42c298620e2596"
+  },
+  {
+   "path": "presets/keys/horn-section-one-shot.json",
+   "category": "keys",
+   "name": "Horn Section One-Shot",
+   "description": "Synth trumpets voiced as a dominant ninth on one key, each hit scooping up into pitch like a real section. Play: short hits; key = dominant ninth root.",
+   "tags": [
+    "stab",
+    "brass",
+    "funk",
+    "chord memory"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "b27630996b8813420476d5bd0f536c2954eb493fea5b760fb08c3b36afe0fde2"
+  },
+  {
    "path": "presets/keys/house-chord-stab.json",
    "category": "keys",
    "name": "House Chord Stab",
@@ -99,6 +2060,202 @@
    ],
    "author": "MomoPewpew",
    "sha256": "034a730c8c95aa2e8347c26128fd05f74029912e15a6ba1957ba1fffa4cf5395"
+  },
+  {
+   "path": "presets/keys/liquid-seventh.json",
+   "category": "keys",
+   "name": "Liquid Seventh",
+   "description": "Drum-and-bass pad-stab: a major-seventh chord through a phaser, cut off mid-thought. Play: one key, C2-C4.",
+   "tags": [
+    "stab",
+    "liquid dnb",
+    "chord memory",
+    "smooth"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "d9353661278bf752d2f922bcda13730a1637a91cedeb0247daca2b171b4de92a"
+  },
+  {
+   "path": "presets/keys/musette-street.json",
+   "category": "keys",
+   "name": "Musette Street",
+   "description": "Three reeds tuned apart on purpose: the wet, beating accordion of a Paris pavement. Play: C3-C6; melody right hand, chords left.",
+   "tags": [
+    "keys",
+    "accordion",
+    "reed",
+    "folk"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "b75420f7cae9302f749a01ddf2104641a206551667f6ffdfdad2561615f13107"
+  },
+  {
+   "path": "presets/keys/night-bus-keys.json",
+   "category": "keys",
+   "name": "Night Bus Keys",
+   "description": "A muffled polysynth heard through a window: short, dark chords with a smear of chorus for lo-fi beats. Play: C3-C5 seventh chords.",
+   "tags": [
+    "keys",
+    "lofi",
+    "chords",
+    "analog"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "84a27c1354101dc4159fd03ef1f97b4e4ff65155e75b7a9555e8374528b04d4e"
+  },
+  {
+   "path": "presets/keys/orchestra-hit-1989.json",
+   "category": "keys",
+   "name": "Orchestra Hit 1989",
+   "description": "A whole orchestra falling down one step, sampled at 8 bits: four octaves, noise and a crunch, from one key. Play: C3-C5.",
+   "tags": [
+    "stab",
+    "orchestra hit",
+    "retro",
+    "sampler-style"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "81403dbe6b6c3365d67e9c66e8fed3f66987953e526b2918ffd327c159832519"
+  },
+  {
+   "path": "presets/keys/porcelain-organ.json",
+   "category": "keys",
+   "name": "Porcelain Organ",
+   "description": "Pure partials with a tiny chiff at the front, like a small pipe organ made of china. Play: C2-C6.",
+   "tags": [
+    "keys",
+    "organ",
+    "pipe",
+    "clean"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "bf582d4571fd9bf793cc61d2d527631b060d98b64d7438b0e2985f9d2859eeb2"
+  },
+  {
+   "path": "presets/keys/ska-upstroke.json",
+   "category": "keys",
+   "name": "Ska Upstroke",
+   "description": "A choppy organ-guitar skank for the off-beats; the chord comes from your hand. Play: triads on the off-beat, C3-C5.",
+   "tags": [
+    "stab",
+    "reggae",
+    "ska",
+    "short"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "e5055926c9aab7c335a704b878e4a11da5fdf3954724f1698215fd55b0f8a338"
+  },
+  {
+   "path": "presets/keys/soft-felt-keys.json",
+   "category": "keys",
+   "name": "Soft Felt Keys",
+   "description": "A quiet, close, felted key sound: a rounded triangle, a thud of felt and a little room. No string model. Play: C2-C6, softly.",
+   "tags": [
+    "keys",
+    "felt",
+    "intimate",
+    "soft"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "0b73484e79f6c682e7a0c22743fa02b8a640724883c43b9dedbc4ae4670bc11a"
+  },
+  {
+   "path": "presets/keys/stage-left-synth-piano.json",
+   "category": "keys",
+   "name": "Stage Left Synth Piano",
+   "description": "The bright layered piano-pad of nineties ballrooms: attack up front, strings waiting behind. Play: C2-C6 ballads.",
+   "tags": [
+    "keys",
+    "layered",
+    "90s",
+    "bright"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "4e17c21aa715d75a83954a4b79cac51c293d1bf06110f685cc116f1b4065bcfc"
+  },
+  {
+   "path": "presets/keys/tin-harpsichord.json",
+   "category": "keys",
+   "name": "Tin Harpsichord",
+   "description": "Bright additive pluck with no dynamics, a quill click, and a second register an octave up on a knob. Play: C2-E6; lute-like arpeggios.",
+   "tags": [
+    "keys",
+    "harpsichord",
+    "baroque",
+    "custom wavetable"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "d53213c24d5f82a61fe82773df954374391df880945c85eff4d10d0e8254788c"
+  },
+  {
+   "path": "presets/keys/tine-memory.json",
+   "category": "keys",
+   "name": "Tine Memory",
+   "description": "A mellow electric piano: soft bark when you dig in, a bell-like tine on top, tremolo panning left to right. Play: E1-E6, play dynamically.",
+   "tags": [
+    "keys",
+    "electric piano",
+    "fm",
+    "warm"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "b6843afd221114ccd631fc322a943105218edf97c9c1a21219ae49f375307803"
+  },
+  {
+   "path": "presets/keys/toybox-keys.json",
+   "category": "keys",
+   "name": "Toybox Keys",
+   "description": "A cheap little keyboard with its batteries running low: thin, wobbly and charming. Play: C3-C6.",
+   "tags": [
+    "keys",
+    "toy",
+    "lofi",
+    "playful"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "80e45d82a2dfde739760013592b10463838e06a1299181ba494187565fbb9f10"
+  },
+  {
+   "path": "presets/keys/two-faces.json",
+   "category": "keys",
+   "name": "Two Faces",
+   "description": "Play softly for a sine lullaby, hard for a brassy FM snarl: velocity curves cross-fade two instruments. Play: C2-C6, full dynamic range.",
+   "tags": [
+    "keys",
+    "velocity",
+    "layered",
+    "expressive"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "d9d84eaa010683cd5b70bf994142c893d02c8ed30e32226b7481454dc399bb88"
+  },
+  {
+   "path": "presets/keys/upright-in-the-hallway.json",
+   "category": "keys",
+   "name": "Upright in the Hallway",
+   "description": "A slightly neglected upright, heard from the next room: detuned pairs, a knock of hammers, no highs. Play: C2-C6.",
+   "tags": [
+    "keys",
+    "piano-like",
+    "lofi",
+    "nostalgic"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "f3ba05d1f84df1351b129c80d0b136ec678c8d9134d8bb902f5680f523d3d5f1"
+  },
+  {
+   "path": "presets/keys/warehouse-minor.json",
+   "category": "keys",
+   "name": "Warehouse Minor",
+   "description": "One finger, one minor seventh, one concrete room: the early-nineties house stab. Play: single keys, C2-C4.",
+   "tags": [
+    "stab",
+    "house",
+    "chord memory",
+    "90s"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "031be90f0afb611e7030b6d1e0ab8a8cd5be2925ffad37d3e377f5e5a8e2748f"
   },
   {
    "path": "presets/leads/bowed-string.json",
@@ -116,6 +2273,48 @@
    "sha256": "019dff11dd100b2e4bb4344c4a3549b55ba8d5c136fb35426e08780704b591a2"
   },
   {
+   "path": "presets/leads/brass-rocket.json",
+   "category": "leads",
+   "name": "Brass Rocket",
+   "description": "A synth brass section: the filter opens a moment after the note, quicker the harder you play. Play: chords or lines, C3-C5; velocity matters.",
+   "tags": [
+    "lead",
+    "brass",
+    "analog",
+    "velocity"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "1d21241db30315e7feb26a43d6fb2ab065de4f577355b7ef165a474391877934"
+  },
+  {
+   "path": "presets/leads/broken-transmission.json",
+   "category": "leads",
+   "name": "Broken Transmission",
+   "description": "A clean tone that keeps losing lock: sample-and-hold drops, ring-mod spits and a crushed tail. Play: C3-C6, held notes.",
+   "tags": [
+    "lead",
+    "glitch",
+    "sci-fi",
+    "sample and hold"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "1e025732be415aa1fd2a9510f48e935c2f2c901e0c3f606feff934fbcb1fd2bc"
+  },
+  {
+   "path": "presets/leads/cathode-solo.json",
+   "category": "leads",
+   "name": "Cathode Solo",
+   "description": "A screaming, feeding-back amp: hold a note and the octave harmonic slowly takes over. Play: E3-E5, bend range is an octave.",
+   "tags": [
+    "lead",
+    "guitar-like",
+    "feedback",
+    "rock"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "e9541e20f0f42952a013e212b8eb4a571b99be9a4b534c5ec6df5999ba87e6d8"
+  },
+  {
    "path": "presets/leads/clarinet.json",
    "category": "leads",
    "name": "Clarinet",
@@ -128,6 +2327,64 @@
    ],
    "author": "MomoPewpew",
    "sha256": "2fa0649de6fdb6ae3ea413d159ea2d420b0ef3b1f9136c2daa6985b028941a7f"
+  },
+  {
+   "path": "presets/leads/cold-signal.json",
+   "category": "leads",
+   "name": "Cold Signal",
+   "description": "Eerie glassy lead from a sparse wavetable with a ring-modulated metallic edge: a lonely transmission in deep space.",
+   "tags": [
+    "lead",
+    "space",
+    "sci-fi",
+    "eerie",
+    "ring mod"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "94dfe6f01bde98184a87dc9745a82b8cf1280a4380c51277267899549ef01b05"
+  },
+  {
+   "path": "presets/leads/distant-beacon.json",
+   "category": "leads",
+   "name": "Distant Beacon",
+   "description": "Soft pulse lead with slow PWM and delayed vibrato, drifting in echoes: a lonely, spacey melody voice for slow exploration themes.",
+   "tags": [
+    "lead",
+    "space",
+    "sci-fi",
+    "pulse",
+    "melody"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "060c1d2ee7141a3b4ec26f51e12b601845c46e9821b6b67ca8df9df76717d115"
+  },
+  {
+   "path": "presets/leads/dust-bowl-harmonica.json",
+   "category": "leads",
+   "name": "Dust Bowl Harmonica",
+   "description": "Two reeds a hair apart, cupped hands opening and closing: hold a note and the wah appears. Play: C4-C6, bluesy lines and thirds.",
+   "tags": [
+    "lead",
+    "harmonica",
+    "reed",
+    "bluesy"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "3c4f85a2ab2f794feed8a7ce6e1fbc33cae80e87a326d925b74a016fb25716be"
+  },
+  {
+   "path": "presets/leads/fifth-column.json",
+   "category": "leads",
+   "name": "Fifth Column",
+   "description": "One key plays a power fifth through an overdriven amp: synth guitar heroics. Bend range is seven semitones. Play: E2-E4, riffs.",
+   "tags": [
+    "lead",
+    "distorted",
+    "power chord",
+    "chord memory"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "a91555e21e230b7aac207aeef1161f0f77cb653096cb683234b8de977d20a4dd"
   },
   {
    "path": "presets/leads/flute.json",
@@ -144,6 +2401,147 @@
    "sha256": "0981c5a08b9920234a373228f4bd304a118046b3cb2b54568791285cccabdbe4"
   },
   {
+   "path": "presets/leads/harmonic-ladder.json",
+   "category": "leads",
+   "name": "Harmonic Ladder",
+   "description": "A lead that climbs its own overtones: the sync oscillator steps through whole harmonics in time with the song. Play: C3-C5, held notes.",
+   "tags": [
+    "lead",
+    "sync",
+    "stepped",
+    "synced"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "7dfb1732f7dc80b439bd61e2bd7fd92f06c1a99c5bebeec7d48bb96dae094912"
+  },
+  {
+   "path": "presets/leads/hyperspace-glide.json",
+   "category": "leads",
+   "name": "Hyperspace Glide",
+   "description": "Warm detuned-saw lead through a ladder filter, gliding between overlapping notes: a soaring analog melody lead.",
+   "tags": [
+    "lead",
+    "space",
+    "analog",
+    "glide",
+    "melody"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "4742cd8f7715944f8e191e6c5c6d676d474fb1f5f1c21732e9a64be8265b8bca"
+  },
+  {
+   "path": "presets/leads/laser-harp.json",
+   "category": "leads",
+   "name": "Laser Harp",
+   "description": "A bright FM beam: hard at the start, glassy while held, and it thins out gracefully up high. Play: C4-C6.",
+   "tags": [
+    "lead",
+    "fm",
+    "80s",
+    "bright"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "b1e2c89e4a32f1fefe428a50c48db78c8528204c6ac9e6d7530f7f7fad97e639"
+  },
+  {
+   "path": "presets/leads/moon-theremin.json",
+   "category": "leads",
+   "name": "Moon Theremin",
+   "description": "A nearly pure tone that glides into every note, with vibrato that arrives late, like a hand finding the pitch. Play: C4-C6, slow legato.",
+   "tags": [
+    "lead",
+    "theremin",
+    "glide",
+    "expressive"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "75c9159c26ea240718998226522f75e8ff53ea626f862850ec9947b8c3d61b1c"
+  },
+  {
+   "path": "presets/leads/neon-violinist.json",
+   "category": "leads",
+   "name": "Neon Violinist",
+   "description": "A synthetic string solo: the filter follows the bow arm, vibrato widens as the note is held. Play: G3-C6, legato.",
+   "tags": [
+    "lead",
+    "strings",
+    "expressive",
+    "synthwave"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "90af12f07968f45ed06eac3203e7eb565cc3d08f6d0b73cabda9c3cdcf67bc85"
+  },
+  {
+   "path": "presets/leads/orbital-sine.json",
+   "category": "leads",
+   "name": "Orbital Sine",
+   "description": "The simplest possible lead, a sine, made spacious by three echoes at different distances. Play less. Play: C4-C6, sparse.",
+   "tags": [
+    "lead",
+    "minimal",
+    "ambient",
+    "delay"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "f47c8e0e19cb5a37c91bdc5cdb145cb1070ec27fb1475ff6b0864d823ff79b61"
+  },
+  {
+   "path": "presets/leads/paper-reed.json",
+   "category": "leads",
+   "name": "Paper Reed",
+   "description": "A hand-drawn odd-harmonic wave with a puff of breath on every note: somewhere between a duduk and a harmonica. Play: C3-C5, pressure swells.",
+   "tags": [
+    "lead",
+    "reed",
+    "woody",
+    "custom wavetable"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "c724fe5b0cfea164847ad6fc1124d7f31810375542d3f90a3999326cb95621aa"
+  },
+  {
+   "path": "presets/leads/parallel-lives.json",
+   "category": "leads",
+   "name": "Parallel Lives",
+   "description": "Two leads in one: an octave-down growl and a glassy whistle, cross-faded by how hard you play. Play: C3-C6, velocity cross-fades.",
+   "tags": [
+    "lead",
+    "velocity",
+    "layered",
+    "parallel filters"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "2dd051d28c48d3d08546d6449d0c3ee9d7dd5346b761ee3ccffa284ea2f54150"
+  },
+  {
+   "path": "presets/leads/pocket-trumpet-synth.json",
+   "category": "leads",
+   "name": "Pocket Trumpet Synth",
+   "description": "Small, muted and close: a brassy wave through a narrow bandpass, closer to a kazoo than a fanfare. Play: F3-C6.",
+   "tags": [
+    "lead",
+    "brass",
+    "muted",
+    "jazz"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "7d5935d1f8a0bb63c52fb99fca411dfb75ece68805c8086913036f6fe960b553"
+  },
+  {
+   "path": "presets/leads/quantum-yodel.json",
+   "category": "leads",
+   "name": "Quantum Yodel",
+   "description": "Each note cracks up an octave and falls back, somewhere between a yodel and a theremin with hiccups. Play: G3-C5.",
+   "tags": [
+    "lead",
+    "weird",
+    "quantized",
+    "vocal"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "673690518284859877f259331bb0cdde91643a5a95e1e1566ccca3aedbd2f0f5"
+  },
+  {
    "path": "presets/leads/quarter-tone-lead.json",
    "category": "leads",
    "name": "Quarter-Tone Lead",
@@ -158,6 +2556,90 @@
    "sha256": "df5fe67a3101bc103087a6e4123e09b8f4dc0f2111742db8dfa5b4442e2bec84"
   },
   {
+   "path": "presets/leads/silk-thread.json",
+   "category": "leads",
+   "name": "Silk Thread",
+   "description": "Made for pressure and slide: soft as a flute at rest, it swells, brightens and grows an octave under your fingers. Play: aftertouch, mod wheel or an MPE controller.",
+   "tags": [
+    "lead",
+    "mpe",
+    "expressive",
+    "aftertouch"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "217e0cf696531101339b02bdced12c4933274e6a2422cf31816768412a79a6d6"
+  },
+  {
+   "path": "presets/leads/sugar-rush.json",
+   "category": "leads",
+   "name": "Sugar Rush",
+   "description": "Bright, bouncy, helium-sweet: a pitch blip on every note and a wide sheen on top. Play: C4-C7, staccato.",
+   "tags": [
+    "lead",
+    "hyperpop",
+    "bright",
+    "cute"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "039f5e672cf96dd36de57a264f7cac48604cb2ffcc72a3e5a4f63a48500fb2fe"
+  },
+  {
+   "path": "presets/leads/supersaw-skyline.json",
+   "category": "leads",
+   "name": "Supersaw Skyline",
+   "description": "Sixteen detuned saws and a bright hall: the big trance anthem lead, happy as chords too. Play: C4-C6, lines or chords.",
+   "tags": [
+    "lead",
+    "supersaw",
+    "trance",
+    "wide"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "a333d042e895edc9d5faf8fbfcb4f0e61af8fd2c06e5ede30bdaee16ff1ae7e6"
+  },
+  {
+   "path": "presets/leads/talking-wheel.json",
+   "category": "leads",
+   "name": "Talking Wheel",
+   "description": "Put a hand on the mod wheel and the lead speaks: the wheel sweeps the mouth from 'oo' to 'ah' to 'ee'. Play: C3-C5, ride the mod wheel.",
+   "tags": [
+    "lead",
+    "vowel",
+    "mod wheel",
+    "performance"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "edce266e793d88a140200c30eee3bd190f09f650bad9a25dd1e0ccf454572d21"
+  },
+  {
+   "path": "presets/leads/tearing-sunrise.json",
+   "category": "leads",
+   "name": "Tearing Sunrise",
+   "description": "The classic hard-sync scream: each note rips downwards through its overtones. Tear sets how far. Play: C3-C6, solo lines.",
+   "tags": [
+    "lead",
+    "sync",
+    "classic",
+    "solo"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "62f01a62e0286b07ea82b0b41d338837ea41698a8eca80b6016fe9a0c0c972b7"
+  },
+  {
+   "path": "presets/leads/trill-machine.json",
+   "category": "leads",
+   "name": "Trill Machine",
+   "description": "Every key plays a steady trill between the note and one above it. Interval picks the second note in semitones, up to an octave. Play: C4-C6, held notes.",
+   "tags": [
+    "lead",
+    "trill",
+    "playful",
+    "quantized"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "0b639903277f18f32291815a3796c181442cad171ac1dc5edb5feba51265747c"
+  },
+  {
    "path": "presets/leads/trumpet.json",
    "category": "leads",
    "name": "Trumpet",
@@ -169,6 +2651,20 @@
    ],
    "author": "MomoPewpew",
    "sha256": "e5d4e5f8b237108853da271259cff9c27858154233b3b2851ca065eccc3d1c5b"
+  },
+  {
+   "path": "presets/leads/two-lane-highway.json",
+   "category": "leads",
+   "name": "Two-Lane Highway",
+   "description": "Two detuned pulses panned apart whose widths breathe in opposite directions, with a slapback behind. Play: C3-C6.",
+   "tags": [
+    "lead",
+    "pwm",
+    "wide",
+    "synthwave"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "5cd7ab3136fcfd47cd6078ebfccbb9722c31294851471b4c44923470ddddae43"
   },
   {
    "path": "presets/leads/violin-vibrato.json",
@@ -200,6 +2696,692 @@
    "sha256": "38781183511d9f1e46c1636ffccf30f015fe975e32822365ed86dd7790e857bc"
   },
   {
+   "path": "presets/leads/vox-machina.json",
+   "category": "leads",
+   "name": "Vox Machina",
+   "description": "A vowel wavetable ring-modulated at the fifth: a robot that hums your melody. Play: C3-C5.",
+   "tags": [
+    "lead",
+    "robot",
+    "ring mod",
+    "vocal"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "c5a1485942442bb3e1826c839140af65e208e107af6460d6152ddfa60e0cd14e"
+  },
+  {
+   "path": "presets/leads/wasp-nest.json",
+   "category": "leads",
+   "name": "Wasp Nest",
+   "description": "Filter FM: an inaudible oscillator shakes the ladder's cutoff at audio rate until it buzzes. Angry, but in tune. Play: C3-C5.",
+   "tags": [
+    "lead",
+    "filter fm",
+    "aggressive",
+    "ladder"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "00c74b1b8387e525c030fa54f1ff6bc3959ddfc1ae41b29b5622cb64873b8edb"
+  },
+  {
+   "path": "presets/leads/west-side-whine.json",
+   "category": "leads",
+   "name": "West Side Whine",
+   "description": "A thin, high portamento saw with barely any bite: the lazy funk whistle over a slow beat. Play: C4-C6, lazy legato.",
+   "tags": [
+    "lead",
+    "g-funk",
+    "portamento",
+    "mono"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "164026dc1035b1da57175ee4ead142df9601ca3ba99635a56a9279d969a607cf"
+  },
+  {
+   "path": "presets/other/afterthought.json",
+   "category": "other",
+   "name": "Afterthought",
+   "description": "The note you let go of matters: releasing a key plays a soft answer an octave up, louder the faster you lift. Play: C3-C5, short notes; lift quickly or slowly.",
+   "tags": [
+    "release velocity",
+    "performance",
+    "keys",
+    "unusual"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "c41aad88c25cf11b41a587c91cd3b5fb4bf7a5886b36e006608e6748aa9aa107"
+  },
+  {
+   "path": "presets/other/beating-heart-drone.json",
+   "category": "other",
+   "name": "Beating Heart Drone",
+   "description": "Two almost equal tones, one per ear, whose beating becomes a pulse: turn Tune down and the heart slows to a stop. Play: quarter-tone keyboard, an octave is 24 keys; one or two notes.",
+   "tags": [
+    "drone",
+    "beating",
+    "24-edo",
+    "minimal"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "a7ea99ef0754649602d4f48f077bc135f3f0dbe589918483d4e7c4af383de216"
+  },
+  {
+   "path": "presets/other/bell-dust.json",
+   "category": "other",
+   "name": "Bell Dust",
+   "description": "A bell struck once when the patch loads, then ground to powder. Dust scrubs from the strike to the dying hum. Play: C3-C5 chords.",
+   "tags": [
+    "texture",
+    "granular",
+    "bell",
+    "resampled"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "b5ce7c9e5ae760dc7d4011b124e96f122d1f3604ad07509917912b6952939696"
+  },
+  {
+   "path": "presets/other/bohlen-s-glass.json",
+   "category": "other",
+   "name": "Bohlen's Glass",
+   "description": "Glassy keys in the Bohlen-Pierce scale, which has no octave at all: 13 steps fill an octave and a fifth. Play: triad = root, +6, +10 keys.",
+   "tags": [
+    "bell",
+    "bohlen-pierce",
+    "glass",
+    "microtonal"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "64ebef973a65781d3cdbdad6d05b7052affefcd9c96f690c8b4b755728eea3f0"
+  },
+  {
+   "path": "presets/other/broken-musicbox.json",
+   "category": "other",
+   "name": "Broken Musicbox",
+   "description": "A music-box note recorded at load and replayed in stutters that sometimes hop an octave. Play: C4-C6.",
+   "tags": [
+    "pluck",
+    "granular",
+    "glitch",
+    "resampled"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "a42d382cbabc205f10c002e124bc351204fa58dce53bf12e6c34ba9b4d060810"
+  },
+  {
+   "path": "presets/other/choir-in-a-seashell.json",
+   "category": "other",
+   "name": "Choir in a Seashell",
+   "description": "A sung 'ah' rendered once, then held forever in a spiral: position creeps in, out and in again. Play: C3-C5 chords.",
+   "tags": [
+    "pad",
+    "granular",
+    "vocal",
+    "resampled"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "f59e8bf918ecd1d352f45a28f71a079d151e7c218bce069df9ffbdd079a7e0b3"
+  },
+  {
+   "path": "presets/other/dial-a-season.json",
+   "category": "other",
+   "name": "Dial a Season",
+   "description": "One knob walks a pad through the year: summer glow, autumn haze, winter glass, spring pluck of light. Play: hold chords and turn Season.",
+   "tags": [
+    "morph",
+    "performance",
+    "pad",
+    "macro"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "bd9c644f0353d380fdea60ccbdcccf7678e7c0d0cc8f4bf8399067b45d43366c"
+  },
+  {
+   "path": "presets/other/duet-for-one.json",
+   "category": "other",
+   "name": "Duet for One",
+   "description": "Every key plays itself and, a moment later, a quiet harmony a sixth above: a partner who listens. Play: C3-C5, slow tunes.",
+   "tags": [
+    "harmony",
+    "performance",
+    "delayed layer",
+    "folk"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "70f3e098a5c42d0ccb1fe56a04d0b59dd81d5b576db03cbbb16eef5233cfec39"
+  },
+  {
+   "path": "presets/other/firefly-field.json",
+   "category": "other",
+   "name": "Firefly Field",
+   "description": "Grains jump by octaves and fifths only, so a single key fills the sky with consonant sparks. Play: one or two keys, C2-C5.",
+   "tags": [
+    "texture",
+    "granular",
+    "sparkle",
+    "ambient"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "bc594e2b3d0608139c1d6bd1589696c2efbd654bf0a168b55529152e914e3528"
+  },
+  {
+   "path": "presets/other/formant-fog.json",
+   "category": "other",
+   "name": "Formant Fog",
+   "description": "Vowels shredded into forty grains a second and spread across the room: a crowd murmuring one note. Play: C3-C5.",
+   "tags": [
+    "pad",
+    "granular",
+    "choir",
+    "eerie"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "2b0f9f21ab64870972901973f2f8c83803a232d6d204e95d243e695ad896285d"
+  },
+  {
+   "path": "presets/other/four-tempers.json",
+   "category": "other",
+   "name": "Four Tempers",
+   "description": "Velocity picks the instrument: whisper for a sine, speak for a triangle, shout for a saw, scream for the fold. Play: C3-C5, use your whole dynamic range.",
+   "tags": [
+    "velocity",
+    "performance",
+    "layers",
+    "expressive"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "ad0cbf69768aa55ee274e631fe06ef54bc6071feb32f004c80cae3122c197e70"
+  },
+  {
+   "path": "presets/other/gothic-fifths.json",
+   "category": "other",
+   "name": "Gothic Fifths",
+   "description": "Pythagorean tuning: fifths perfectly pure, thirds a little fierce. For organum and slow open chords. Play: open fifths on D.",
+   "tags": [
+    "pad",
+    "pythagorean",
+    "medieval",
+    "microtonal"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "e76e8eb42b4e639c3340fd1bf6baf46b8d75d4aa9fe09112d40aa91c6d5340e7"
+  },
+  {
+   "path": "presets/other/grain-of-dawn.json",
+   "category": "other",
+   "name": "Grain of Dawn",
+   "description": "A dense, soft cloud that wakes up over ten seconds: grains lengthen, brighten and drift apart. Play: C2-C5 chords.",
+   "tags": [
+    "pad",
+    "granular",
+    "evolving",
+    "warm"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "cc36a67983a0fbce9c449d3e598c97c3df6f946250cdab220deb11618d24f5dc"
+  },
+  {
+   "path": "presets/other/gravel-throat.json",
+   "category": "other",
+   "name": "Gravel Throat",
+   "description": "A growl made of grains fired like an engine over a clean sub: slow enough to rattle, fast enough to sing. Revs is the firing rate. Play: C1-C3.",
+   "tags": [
+    "bass",
+    "granular",
+    "buzz",
+    "experimental"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "6e1559354d244c32b4372e328fe90222462c676937d79b48abc18371a37d6185"
+  },
+  {
+   "path": "presets/other/harmonic-seven-lead.json",
+   "category": "other",
+   "name": "Harmonic Seven Lead",
+   "description": "A lead in a seven-limit just scale: the flat seventh is the one that blues players reach for and pianos miss. Play: blues in C.",
+   "tags": [
+    "lead",
+    "just intonation",
+    "7-limit",
+    "blues"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "01742e7eeb487ffc68f1e3900642bf429ca5ee7f86cabd27ced2d8c4e448d8b8"
+  },
+  {
+   "path": "presets/other/left-hand-right-hand.json",
+   "category": "other",
+   "name": "Left Hand Right Hand",
+   "description": "Split at C4: a warm pad below, a singing lead above. Aftertouch adds vibrato to both. Play: left hand below C4, right hand from C4 up.",
+   "tags": [
+    "split",
+    "performance",
+    "pad",
+    "lead"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "e6687594cae0714ae7d58b496e51b4c09d18171c868a60ba9d3172c7cc3206c8"
+  },
+  {
+   "path": "presets/other/nineteen-keys.json",
+   "category": "other",
+   "name": "Nineteen Keys",
+   "description": "Electric piano in 19 equal steps per octave: thirds sweeter than a real piano's. The keyboard is re-laid, an octave is 19 keys. Play: root C4; major triad = root, +6, +11 keys.",
+   "tags": [
+    "keys",
+    "19-edo",
+    "electric piano",
+    "microtonal"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "2848bc73611f49616572176ab411ba468ce11db977e94715eb3ca4072dae11c5"
+  },
+  {
+   "path": "presets/other/overtone-ladder.json",
+   "category": "other",
+   "name": "Overtone Ladder",
+   "description": "The keyboard becomes harmonics 8 to 16 of one low note: any handful of keys fuses into a single glowing chord. Play: 8 keys = an octave, root C3.",
+   "tags": [
+    "drone",
+    "harmonic series",
+    "spectral",
+    "microtonal"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "ece16f0ebbe6fd392ad43c4ddf4c4a7a27580e36061f17ee6a73a2a40ff01630"
+  },
+  {
+   "path": "presets/other/phi-garden-bells.json",
+   "category": "other",
+   "name": "Phi Garden Bells",
+   "description": "Everything from one number: the scale, the octave and the overtones are all powers of the golden ratio, so strange chords sound calm. Play: the 'octave' is 13 keys; try any cluster.",
+   "tags": [
+    "bell",
+    "golden ratio",
+    "xenharmonic",
+    "microtonal"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "445d1dcf4ad2f45c2522acd744d6135c66747a14fc4b57de52177580bd8d96af"
+  },
+  {
+   "path": "presets/other/popcorn-constellation.json",
+   "category": "other",
+   "name": "Popcorn Constellation",
+   "description": "Sparse grains, long gaps, huge pitch leaps in semitones of the sky: single keys become slow random melodies. Play: one to three keys, C3-C5.",
+   "tags": [
+    "sequence",
+    "granular",
+    "generative",
+    "sparse"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "c1fc659e3be0fba2eaf564359bad67b73d52099de7b8db154b975a694cedbe70"
+  },
+  {
+   "path": "presets/other/pressure-cooker.json",
+   "category": "other",
+   "name": "Pressure Cooker",
+   "description": "Nothing happens until you lean in: aftertouch opens the filter, adds the octave and starts the rattle. Play: chords with aftertouch (or the mod wheel).",
+   "tags": [
+    "aftertouch",
+    "performance",
+    "pad",
+    "expressive"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "8ba9060803ef5ddb22d48d6282a3135ba63615d04789c2a79c1c6f018ef4fa45"
+  },
+  {
+   "path": "presets/other/pure-harmonium.json",
+   "category": "other",
+   "name": "Pure Harmonium",
+   "description": "A hand-pumped reed organ in just intonation: play C, F or G major and the beating stops dead. Play: chords in C major.",
+   "tags": [
+    "keys",
+    "organ",
+    "just intonation",
+    "microtonal"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "b8aee34818abf465c316cab8f0bf59edfc42433632abe0219c170c14cb0aafc4"
+  },
+  {
+   "path": "presets/other/quarter-tone-caravan.json",
+   "category": "other",
+   "name": "Quarter-Tone Caravan",
+   "description": "A reedy mono lead on a Rast-like scale with neutral thirds on E and B; the other keys stay ordinary. Play: C major keys = Rast on C.",
+   "tags": [
+    "lead",
+    "maqam",
+    "quarter tone",
+    "microtonal"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "899a2f8c849eb5ccc3913a9754e289bd66112b3e4e8df0463fac0c8291cf3fc3"
+  },
+  {
+   "path": "presets/other/sandpaper-reese.json",
+   "category": "other",
+   "name": "Sandpaper Reese",
+   "description": "A reese bass rubbed through grains: the movement of detuned saws, but grittier and rolled per cycle. Play: F1-C3, held.",
+   "tags": [
+    "bass",
+    "granular",
+    "reese",
+    "gritty"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "8d80daf3b3b2d3ea017333c159918ef0304a33452b9ec9842555178864ba9517"
+  },
+  {
+   "path": "presets/other/seven-islands-marimba.json",
+   "category": "other",
+   "name": "Seven Islands Marimba",
+   "description": "Wooden bars in seven equal steps per octave, the sound of Thai and some African tunings: no note is sharp or flat, all are neutral. Play: an octave is 7 keys; patterns around C4.",
+   "tags": [
+    "pluck",
+    "7-edo",
+    "marimba-like",
+    "microtonal"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "7a3837f9db679b7e31038045b892e0f4c2ac9e5a9e3423d62307b77d13c9c0aa"
+  },
+  {
+   "path": "presets/other/shattered-organ.json",
+   "category": "other",
+   "name": "Shattered Organ",
+   "description": "An organ chord dropped down the stairs: big chunks at first, splinters as Shatter goes up. Play: C3-C5 chords.",
+   "tags": [
+    "texture",
+    "granular",
+    "organ",
+    "broken"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "0c072790695cbc7ad9f61faf41bcbbf25c952fdf9690fe0fd8fd427c9ff130c8"
+  },
+  {
+   "path": "presets/other/slendro-raindrops.json",
+   "category": "other",
+   "name": "Slendro Raindrops",
+   "description": "Five near-equal notes to the octave, so every combination works: let a child play it. Play: any keys; 5 keys = an octave.",
+   "tags": [
+    "pluck",
+    "slendro",
+    "gamelan",
+    "microtonal"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "82cfcc6f4dd333bdc70a6e9438a95bc20fca605a8ef646d6f2e2abd982e9ae28"
+  },
+  {
+   "path": "presets/other/slide-rule.json",
+   "category": "other",
+   "name": "Slide Rule",
+   "description": "For MPE keyboards: slide up the key to open the vowel, press to swell, bend every finger on its own. The wheel does the slide elsewhere. Play: C3-C6, MPE or mod wheel.",
+   "tags": [
+    "mpe",
+    "performance",
+    "expressive",
+    "lead"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "60787aff00149d2d03ec9d48f07b90154cb7b6527a0af8e1d4b5885f244cd983"
+  },
+  {
+   "path": "presets/other/slow-train-whistle.json",
+   "category": "other",
+   "name": "Slow Train Whistle",
+   "description": "A whistle chord frozen mid-blast; the train is leaving, then not, then leaving again. Play: one key, C3-C5: a minor chord.",
+   "tags": [
+    "texture",
+    "granular",
+    "time stretch",
+    "americana"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "8ce91d042fa2528d97c3923499ca07ffda6bd628b69a3e77940056977c364c45"
+  },
+  {
+   "path": "presets/other/slowed-string-section.json",
+   "category": "other",
+   "name": "Slowed String Section",
+   "description": "A string-machine chord tone stretched far past its length: the bow change never comes. Play: C2-C5, long chords.",
+   "tags": [
+    "pad",
+    "granular",
+    "strings",
+    "time stretch"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "520c6652e3d1450700a65094a1804302510556770151c38350e7509e924f5f42"
+  },
+  {
+   "path": "presets/other/static-orchid.json",
+   "category": "other",
+   "name": "Static Orchid",
+   "description": "A clean sine lead petalled with digital grains that bloom only while you press or turn the wheel. Play: C4-C6, with wheel or aftertouch.",
+   "tags": [
+    "lead",
+    "granular",
+    "expressive",
+    "delicate"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "32ce20c2295c376e17c4e0501be18e4097a5f0933d5166bfeaadf1be1dc9cbf8"
+  },
+  {
+   "path": "presets/other/thirty-one-flavours.json",
+   "category": "other",
+   "name": "Thirty-One Flavours",
+   "description": "Soft organ in 31 equal steps: near-perfect thirds and sevenths that a piano cannot play. An octave is 31 keys. Play: root C4; harmonic seventh chord = root, +10, +18, +25 keys.",
+   "tags": [
+    "keys",
+    "31-edo",
+    "organ",
+    "microtonal"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "85fc261e0c44cec192a6bb0a4a430811014b79bf7d8a4397637637fd2fd7ae7a"
+  },
+  {
+   "path": "presets/other/three-rooms.json",
+   "category": "other",
+   "name": "Three Rooms",
+   "description": "Three instruments on one keyboard: sub bass to B2, electric keys to B4, bells above. Play: bass below C3, keys C3-B4, bells from C5.",
+   "tags": [
+    "split",
+    "performance",
+    "keys",
+    "bass"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "fbc4075f55d93b4dfe8fe9b3afc94609dbefa2f630d8a938a23455781b3166f0"
+  },
+  {
+   "path": "presets/other/typewriter-ghost.json",
+   "category": "other",
+   "name": "Typewriter Ghost",
+   "description": "Percussive grains on a strict eight-a-second grid, each at a different pitch: a machine typing in an empty house. Play: hold one key.",
+   "tags": [
+    "perc",
+    "granular",
+    "rhythmic",
+    "odd"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "39ac32338568fe43c2b37bfbcce7bffa2007679286e1d162add404c897aa9f09"
+  },
+  {
+   "path": "presets/other/velcro-pluck.json",
+   "category": "other",
+   "name": "Velcro Pluck",
+   "description": "A granular pluck: the attack is a burst of grains that thins out into single ticks. Play: C3-C6.",
+   "tags": [
+    "pluck",
+    "granular",
+    "textured",
+    "percussive"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "539e9a66ebdd2ba1c34fb733f427b1d2bd1604e9853aa0ffc64d7f3b20244d04"
+  },
+  {
+   "path": "presets/other/well-tempered-attic.json",
+   "category": "other",
+   "name": "Well-Tempered Attic",
+   "description": "A spinet in Werckmeister III, the tuning of old organs: C major is sweet, F-sharp major is spicy. Play: C2-C6, Bach.",
+   "tags": [
+    "keys",
+    "werckmeister",
+    "baroque",
+    "harpsichord"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "02677286cfc737d6f64a67b4b5e3a941a15dd800e2d375a0d5274d0abd80b770"
+  },
+  {
+   "path": "presets/pads/abyssal-choir.json",
+   "category": "pads",
+   "name": "Abyssal Choir",
+   "description": "Monks at the bottom of the sea: sub-octave vowels, barely lit, turning over every half minute. Play: C2-C4.",
+   "tags": [
+    "drone",
+    "choir",
+    "dark",
+    "deep"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "8ead8aa1dd909c3ea67eac68ee15a7612226738137d2543337ff1e04341a03aa"
+  },
+  {
+   "path": "presets/pads/angel-elevator-music.json",
+   "category": "pads",
+   "name": "Angel Elevator Music",
+   "description": "Wordless backing vocals going 'ba-dah' in soft sevenths: each note opens from one vowel to the next. Play: C3-C5 chords.",
+   "tags": [
+    "vocal",
+    "backing",
+    "retro",
+    "lounge"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "89f9cdcbab8f2dbd800272008cbe7cb3834e397940f7aefd07690e6525f670b2"
+  },
+  {
+   "path": "presets/pads/aurora-strings.json",
+   "category": "pads",
+   "name": "Aurora Strings",
+   "description": "High string harmonics that flicker between partials, each note on its own random path. Play: C4-C6.",
+   "tags": [
+    "pad",
+    "strings",
+    "high",
+    "shimmering"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "aaac1c98c78083f51fe1e7bb46872d126a7b3709b1e9c684907a506a45e9189a"
+  },
+  {
+   "path": "presets/pads/between-stations.json",
+   "category": "pads",
+   "name": "Between Stations",
+   "description": "A shortwave radio drifting past whistles, voices and static, never quite tuned in. Play: any key; play the Dial knob.",
+   "tags": [
+    "texture",
+    "radio",
+    "noise",
+    "strange"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "576228b840f7babc882191dc50ce00f9ad96bbcbcf279a4cc8fedb8b71b0dcae"
+  },
+  {
+   "path": "presets/pads/blood-moon-drone.json",
+   "category": "pads",
+   "name": "Blood Moon Drone",
+   "description": "Minor second against a low fifth, ring-modulated so slowly it breathes like an animal. Play: C2-C4, one key.",
+   "tags": [
+    "drone",
+    "dark",
+    "horror",
+    "ring mod"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "33d067ee5f866806ccd7efd99ab0c2de05cc6ed3e42e53083431eb254e46151d"
+  },
+  {
+   "path": "presets/pads/breathing-room.json",
+   "category": "pads",
+   "name": "Breathing Room",
+   "description": "The reverb itself breathes: its length and mix swell every two bars while the pad stays still. Play: C3-C5, whole-bar chords.",
+   "tags": [
+    "pad",
+    "synced",
+    "reverb",
+    "motion"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "cfb676bc95d7b50104cacbb3215a0cc48d2cd461d263bc6268c4590ef7f33182"
+  },
+  {
+   "path": "presets/pads/cardboard-choirboy.json",
+   "category": "pads",
+   "name": "Cardboard Choirboy",
+   "description": "A small solo 'ooh' with a wobble of nerves: the pitch finds the note and then stays a little unsure. Play: C4-C6.",
+   "tags": [
+    "vocal",
+    "lead",
+    "oo",
+    "fragile"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "b9228a2bb43c59d890b3ed322606f80afc0aa80cf2d4b491f036096eb6b53a53"
+  },
+  {
+   "path": "presets/pads/cassette-meadow.json",
+   "category": "pads",
+   "name": "Cassette Meadow",
+   "description": "A faded tape of a nice chord: wow, flutter, hiss and rolled-off edges. Play: C3-C5, slow chords.",
+   "tags": [
+    "pad",
+    "lofi",
+    "nostalgic",
+    "tape"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "754d67955a3e689107bbffad5aa06d6f38b940422225314854ee5faf908adb35"
+  },
+  {
+   "path": "presets/pads/clockmaker-s-shop.json",
+   "category": "pads",
+   "name": "Clockmaker's Shop",
+   "description": "Four clocks that were never set together: each ticks at its own pitch, place and pace. Play: any key, hold.",
+   "tags": [
+    "texture",
+    "clocks",
+    "random",
+    "foley"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "52d6534a761492be43c796a1b3259e3877ffa8ba5ee09af70553b72115ba3756"
+  },
+  {
+   "path": "presets/pads/cloud-elevator.json",
+   "category": "pads",
+   "name": "Cloud Elevator",
+   "description": "A chord that keeps rising without arriving: three octaves fading into each other as they climb. Play: hold one or two keys.",
+   "tags": [
+    "pad",
+    "illusion",
+    "evolving",
+    "strange"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "3cd20de06ce6a62efccc64eaf18797b2c2d8f46dd5e3b906b5707a27de216d74"
+  },
+  {
    "path": "presets/pads/cloud-pad.json",
    "category": "pads",
    "name": "Cloud Pad",
@@ -212,6 +3394,147 @@
    ],
    "author": "MomoPewpew",
    "sha256": "42ecb49f5b16147a09c3c32782a9718045413ec8d51107de27fb915dca29dd99"
+  },
+  {
+   "path": "presets/pads/comb-cavern.json",
+   "category": "pads",
+   "name": "Comb Cavern",
+   "description": "Drips and wind excite tuned caves: noise bursts through a comb filter that rings at the note you hold. Play: C3-C5, one or two keys.",
+   "tags": [
+    "texture",
+    "cave",
+    "resonant",
+    "tuned noise"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "ae4ea3a588b4433d9ea1b1f701bef2fb353ec27d4549b6a84b742cfa64650390"
+  },
+  {
+   "path": "presets/pads/deep-hull.json",
+   "category": "pads",
+   "name": "Deep Hull",
+   "description": "Dark, slowly morphing wavetable pad with a sub and a faint fifth: the hum of a ship drifting between sectors, under Cold Signal.",
+   "tags": [
+    "pad",
+    "dark",
+    "space",
+    "drone",
+    "sci-fi"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "26e923b2be3544e3df73650726e0f279b667695a5cff643eb0279129cf3a07c4"
+  },
+  {
+   "path": "presets/pads/desert-radio-choir.json",
+   "category": "pads",
+   "name": "Desert Radio Choir",
+   "description": "A choir that may only be static: formants drifting in and out of band noise. Play: C2-C5, fifths.",
+   "tags": [
+    "texture",
+    "vocal",
+    "noise",
+    "haunting"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "b6d604f46a479a8d9cc6aeeec0a2c5b8ee8f0bc4ad11e04a14b0e62b430c1145"
+  },
+  {
+   "path": "presets/pads/drift-field.json",
+   "category": "pads",
+   "name": "Drift Field",
+   "description": "Warm detuned-saw pad with a slowly breathing filter and a long dark reverb: a spacey bed under slow, wandering melodies.",
+   "tags": [
+    "pad",
+    "space",
+    "analog",
+    "warm"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "80d8534a5e03df128090d3227d9ecdf9dd639281408babce88788b5aea4df89a"
+  },
+  {
+   "path": "presets/pads/dub-cathedral-chords.json",
+   "category": "pads",
+   "name": "Dub Cathedral Chords",
+   "description": "Short pads whose reverb opens wide on the last beat of every bar, like a hand on the send knob. Play: C3-C5, stabs or long notes.",
+   "tags": [
+    "pad",
+    "dub",
+    "synced",
+    "reverb throw"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "3f9c16201c2c7eaa60c61b81c23c37cde8cdc4aafee6d19395aa6f4dc665d0c9"
+  },
+  {
+   "path": "presets/pads/electric-meadow.json",
+   "category": "pads",
+   "name": "Electric Meadow",
+   "description": "Power lines over grass: a hum with sparks, and crickets that answer the pitch you hold. Play: C3-C5.",
+   "tags": [
+    "texture",
+    "field",
+    "electrical",
+    "evolving"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "af04b0b757bf3a6cfc3393e176f61ff116df9d025fb345a93fcbcbc473a0c945"
+  },
+  {
+   "path": "presets/pads/engine-room-lullaby.json",
+   "category": "pads",
+   "name": "Engine Room Lullaby",
+   "description": "Pistons on the eighth, steam on the half bar, and a soft fifth humming through the hull. Locked to tempo. Play: C2-C4, hold.",
+   "tags": [
+    "texture",
+    "rhythmic",
+    "machine",
+    "synced"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "edc5867dd32f8bdee5ddf96844c4db575088444ac612309428f8b1adf921cae9"
+  },
+  {
+   "path": "presets/pads/flanged-horizon.json",
+   "category": "pads",
+   "name": "Flanged Horizon",
+   "description": "Bright saws dragged through a slow jet-engine flanger and opened out wide: big, shiny and a bit excessive. Play: C3-C5.",
+   "tags": [
+    "pad",
+    "flanger",
+    "wide",
+    "80s"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "4018bd05ac4543d90b0be53409bcbcbe69c3019152ea7b9ba441e11fb58f3632"
+  },
+  {
+   "path": "presets/pads/frost-choir.json",
+   "category": "pads",
+   "name": "Frost Choir",
+   "description": "Glass voices: a slowly wandering vowel under a shimmer reverb that climbs in octaves. Play: C3-C5.",
+   "tags": [
+    "pad",
+    "choir",
+    "shimmer",
+    "cold"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "f506ab62280ec0cf0dcbe4a3cd485588d0de5c066bcc91dc97fb2c41e975f2ae"
+  },
+  {
+   "path": "presets/pads/glacier-calving.json",
+   "category": "pads",
+   "name": "Glacier Calving",
+   "description": "Long silence-coloured ice drone, with cracks at random moments. Play: one or two keys, C2-C4.",
+   "tags": [
+    "drone",
+    "ice",
+    "random",
+    "cinematic"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "71ca8adbb3d6bcac54173513e808409c47e7f943dbb46ce5b859724f9d03f504"
   },
   {
    "path": "presets/pads/glass-harmonica.json",
@@ -228,6 +3551,90 @@
    "sha256": "6c4ac7c112450dd1e8ee9cd5d61a28fde07f9b6b3a1bbc94bc326fa017762b54"
   },
   {
+   "path": "presets/pads/golden-ratio.json",
+   "category": "pads",
+   "name": "Golden Ratio",
+   "description": "FM pad with a 1.618 modulator: a chord of glass and honey, neither in tune nor out of it. Play: C3-C5, open voicings.",
+   "tags": [
+    "pad",
+    "fm",
+    "inharmonic",
+    "mysterious"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "6272a79779b3e2b8c6d6ab82b1a8ee409f35cd3cef75f9d24d3de1dd04025aa9"
+  },
+  {
+   "path": "presets/pads/gravity-well.json",
+   "category": "pads",
+   "name": "Gravity Well",
+   "description": "A drone that keeps falling into itself: three layers sink and fade while new ones arrive on top. Play: one key, C2-C4.",
+   "tags": [
+    "drone",
+    "illusion",
+    "falling",
+    "evolving"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "0c687e05a91d221b11f142dd911f2ebf44708e62a63a1ece38575e66780494fb"
+  },
+  {
+   "path": "presets/pads/hive-mind.json",
+   "category": "pads",
+   "name": "Hive Mind",
+   "description": "A buzzing cloud of detuned pulses that keeps trying to agree on a pitch and failing. Play: clusters, C2-C4.",
+   "tags": [
+    "texture",
+    "unsettling",
+    "horror",
+    "swarm"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "2154bb91c742725a955a35bc8cf7d25d651120ded5eb4cefeeca95e9882d34a6"
+  },
+  {
+   "path": "presets/pads/hollow-moon.json",
+   "category": "pads",
+   "name": "Hollow Moon",
+   "description": "Odd harmonics with a notch carved through them by a slow sweep: lonely and slightly out of reach. Play: C2-C5.",
+   "tags": [
+    "pad",
+    "hollow",
+    "dark",
+    "cinematic"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "052fa1f4c74f83c4dc39ad2be260440efed073e79f2bd0b6719783bbc91cef63"
+  },
+  {
+   "path": "presets/pads/humming-in-the-kitchen.json",
+   "category": "pads",
+   "name": "Humming in the Kitchen",
+   "description": "Lips closed: a warm 'mmm' for melodies and simple thirds, with a little breath between notes. Play: C3-C5.",
+   "tags": [
+    "vocal",
+    "hum",
+    "warm",
+    "intimate"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "f507585b2681547a0928f3aaf0a789872600e62b53f18c14cf24fe8516c00153"
+  },
+  {
+   "path": "presets/pads/ion-haze.json",
+   "category": "pads",
+   "name": "Ion Haze",
+   "description": "Pulse-width-modulated square pad with a slow phaser: a soft retro-synth bed for pulse leads and chiptune arps.",
+   "tags": [
+    "pad",
+    "space",
+    "pwm",
+    "retro"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "616b52feb8a0fd4088729ed212b12bc9592852e25a921f73b68192e48a27ac1a"
+  },
+  {
    "path": "presets/pads/just-organ-pad.json",
    "category": "pads",
    "name": "Just Organ Pad",
@@ -240,6 +3647,20 @@
    ],
    "author": "MomoPewpew",
    "sha256": "d81a0bb386b9bb1a6d8f851455e7af5a2e01a9ec21d8af29e774e0530aefc40d"
+  },
+  {
+   "path": "presets/pads/kaleidoscope.json",
+   "category": "pads",
+   "name": "Kaleidoscope",
+   "description": "Four table oscillators panned to four corners, each drifting through a different wavetable at its own speed. Play: C3-C5.",
+   "tags": [
+    "pad",
+    "wavetable",
+    "stereo",
+    "evolving"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "3ad12c1bc0bf15ebfdb817838af7906e6f83ad37a6042dd9291ca926789be1b3"
   },
   {
    "path": "presets/pads/looping-flange-pad.json",
@@ -256,6 +3677,104 @@
    "sha256": "c11f81fbabf5a5ec75f342f7e2a8cde952d3189e001d1d95b7f9239bd8dae245"
   },
   {
+   "path": "presets/pads/magnetosphere.json",
+   "category": "pads",
+   "name": "Magnetosphere",
+   "description": "Ring-modulated sweeps slide past each other like auroras recorded by a satellite. Play: C2-C5.",
+   "tags": [
+    "texture",
+    "space",
+    "ring mod",
+    "evolving"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "102a85e7bace90dee36473b1eedd9a7e138c3198e55dda86bd56f97a787621af"
+  },
+  {
+   "path": "presets/pads/monastery-window.json",
+   "category": "pads",
+   "name": "Monastery Window",
+   "description": "Plain chant in the distance: a fifth under each key, vowels that barely move, and stone. Play: C3-C5, slow single lines.",
+   "tags": [
+    "pad",
+    "choir",
+    "chord memory",
+    "sacred"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "5b0ae2f56d1b2702b0a49905dd80c8f2d0c090d0eedfdd7e2b3530c1a3235d41"
+  },
+  {
+   "path": "presets/pads/nebula-choir.json",
+   "category": "pads",
+   "name": "Nebula Choir",
+   "description": "Airy formant choir pad drifting between vowels, with an octave shimmer halo: pairs with Nebula Bell.",
+   "tags": [
+    "pad",
+    "choir",
+    "space",
+    "shimmer"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "06926ede3e6368f4784cd6f67fac26c8f4fbff44166eb4342b44e16b456847c0"
+  },
+  {
+   "path": "presets/pads/night-insects.json",
+   "category": "pads",
+   "name": "Night Insects",
+   "description": "Crickets, something larger, and air: pulsing high tones gated at different speeds around a still night. Play: one key (pitch is fixed).",
+   "tags": [
+    "texture",
+    "nature",
+    "insects",
+    "ambience"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "cabe69bdbe47ba547c2d2ad2f7bf989a8895ed2140b85d1149c40b9accb89d35"
+  },
+  {
+   "path": "presets/pads/ocean-memory.json",
+   "category": "pads",
+   "name": "Ocean Memory",
+   "description": "Waves roll in from the left and out to the right; under them a chord you only half hear. Play: C3-C5, soft chords.",
+   "tags": [
+    "texture",
+    "ocean",
+    "noise",
+    "ambient"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "0658373d3deb0fb245524df905d2f05d1dd9aeeefe2f82f14a8d9813c1d7ce0a"
+  },
+  {
+   "path": "presets/pads/opposite-tides.json",
+   "category": "pads",
+   "name": "Opposite Tides",
+   "description": "A dark sound on the left, a bright one on the right: as one fades in the other fades out. Play: C3-C5, long chords.",
+   "tags": [
+    "pad",
+    "stereo",
+    "evolving",
+    "movement"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "7d318d178bb24f7917095f263a896d8e3c2d405ed7bdf24c0e42fdfa44d4df77"
+  },
+  {
+   "path": "presets/pads/paper-lantern.json",
+   "category": "pads",
+   "name": "Paper Lantern",
+   "description": "Small, plain and close: two triangles, a touch of tape and a short room. Sits behind a voice without asking for anything. Play: C3-C5.",
+   "tags": [
+    "pad",
+    "simple",
+    "intimate",
+    "background"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "dc6154267109dec8821ba57d3d83c39809baabde4f879a6439209d62ea3c3909"
+  },
+  {
    "path": "presets/pads/phaser-strings.json",
    "category": "pads",
    "name": "Phaser Strings",
@@ -268,6 +3787,146 @@
    ],
    "author": "MomoPewpew",
    "sha256": "75bf62678540050b283757ca5e21469584b88347083d275d147ff7a5d3e19fa4"
+  },
+  {
+   "path": "presets/pads/polar-halo.json",
+   "category": "pads",
+   "name": "Polar Halo",
+   "description": "Small soft notes, enormous rising wash: shimmer at nearly full tilt. Play one note and wait. Play: C3-C5, sparse.",
+   "tags": [
+    "pad",
+    "shimmer",
+    "ambient",
+    "huge"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "32fd1ce7f03a4cfcb214e5d956761cc899e223a0145fc490b1e8587a85bb3d15"
+  },
+  {
+   "path": "presets/pads/radiator-hum.json",
+   "category": "pads",
+   "name": "Radiator Hum",
+   "description": "Very quiet-natured drone pad of mains harmonics: electricity as a lullaby. Play: C2-C4, fifths.",
+   "tags": [
+    "pad",
+    "drone",
+    "minimal",
+    "hum"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "db3b9500416bf20609bf752e4923dabaa1df01ce2fa85e914be621647c82dabe"
+  },
+  {
+   "path": "presets/pads/rain-on-tin.json",
+   "category": "pads",
+   "name": "Rain on Tin",
+   "description": "Hundreds of tiny percussive grains from a glassy table, scattered wide: rain you can play in any key. Play: C2-C5, one or two keys.",
+   "tags": [
+    "texture",
+    "rain",
+    "granular",
+    "nature"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "d4e4be5878860160431aa68011412a0a5a95bf22be58b4ed098cb6f5355354d9"
+  },
+  {
+   "path": "presets/pads/reactor-core.json",
+   "category": "pads",
+   "name": "Reactor Core",
+   "description": "A containment hum: low FM, mains-like buzz and a slow pressure wave that never repeats. Play: C1-C3, hold.",
+   "tags": [
+    "drone",
+    "sci-fi",
+    "dark",
+    "machine"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "06cff08b6ba9ee64e9f372a61b5255d97bb8913868df54ce93a933b48ff3440b"
+  },
+  {
+   "path": "presets/pads/reverse-bloom.json",
+   "category": "pads",
+   "name": "Reverse Bloom",
+   "description": "Notes that swell backwards and snap shut, over and over while held: a looping envelope does the tape trick. Play: C3-C5, hold chords.",
+   "tags": [
+    "pad",
+    "reverse",
+    "rhythmic",
+    "looped envelope"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "ccec4271bd5709159a3b8ca200d1f231ac871855346e527d2c3c41b441b7133a"
+  },
+  {
+   "path": "presets/pads/robot-barbershop.json",
+   "category": "pads",
+   "name": "Robot Barbershop",
+   "description": "Four close harmonies from one key, each through the same tin mouth. Say Wah with the knob. Play: one key, C3-C5.",
+   "tags": [
+    "vocal",
+    "robot",
+    "chord memory",
+    "fun"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "c385ec8fb592be84b9481275b9c1135ce8386e3a36d6ab0e1f56015312fb5fba"
+  },
+  {
+   "path": "presets/pads/rust-cathedral.json",
+   "category": "pads",
+   "name": "Rust Cathedral",
+   "description": "A crushed, corroded organ drone tuned by a comb filter, in a very large stone room. Play: C2-C4.",
+   "tags": [
+    "pad",
+    "dark",
+    "lofi",
+    "industrial"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "17e74e6096ed19b218970cdc5bbce2dccd39a067f839239607d47c0264b073c3"
+  },
+  {
+   "path": "presets/pads/sentence-fragment.json",
+   "category": "pads",
+   "name": "Sentence Fragment",
+   "description": "Syllables without words: sample-and-hold vowels and gaps at talking speed. Play: A1-A3, hold.",
+   "tags": [
+    "vocal",
+    "speech-like",
+    "random",
+    "weird"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "6502128ec795443a3865702dc7e1d1cb16f0b91ad2fa2141d062e07a7b82000c"
+  },
+  {
+   "path": "presets/pads/server-room-3-am.json",
+   "category": "pads",
+   "name": "Server Room 3 AM",
+   "description": "Fans, a transformer, and one drive that seeks in sixteenths of a second. Play: any key.",
+   "tags": [
+    "texture",
+    "ambience",
+    "electrical",
+    "noise"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "1661a9e4e6c15fc1ab97ca22f020e8659810322b9b8bea5a52ca7b1eb92342f7"
+  },
+  {
+   "path": "presets/pads/seventh-heaven-fall.json",
+   "category": "pads",
+   "name": "Seventh Heaven Fall",
+   "description": "Shimmer in reverse: the reverb's tail sinks an octave every time round, so bright chords dissolve downwards. Play: C4-C6, let chords ring.",
+   "tags": [
+    "pad",
+    "shimmer",
+    "falling",
+    "dark"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "663416ef1d8bbb4649a9c0a260f4e704dedf07ea5aac7a63fb44896cd1d5352c"
   },
   {
    "path": "presets/pads/shimmer.json",
@@ -284,6 +3943,132 @@
    "sha256": "004127a0c28d0e37239d5f6a9fc2a6574ed64f96c68d85a0e2556e3f6afbf29f"
   },
   {
+   "path": "presets/pads/sidechained-sunset.json",
+   "category": "pads",
+   "name": "Sidechained Sunset",
+   "description": "A wide saw pad that ducks under your kick: route the kick to McpSynth's Sidechain input. Without one it is simply a wide pad. Play: C3-C5; needs a kick on the Sidechain input.",
+   "tags": [
+    "pad",
+    "sidechain",
+    "house",
+    "wide"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "81df7cd508030ca736d295e5f9b4b8a4e364b1c6cc95d8fc24c9ea9c162eddd4"
+  },
+  {
+   "path": "presets/pads/siren-at-sea-level.json",
+   "category": "pads",
+   "name": "Siren at Sea Level",
+   "description": "A female-sounding 'aah' that swells and slides, doubled by its own echo. Dangerous near rocks. Play: G3-E5, legato.",
+   "tags": [
+    "vocal",
+    "lead",
+    "cinematic",
+    "glide"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "74b4c7444f9d962e722d4e6aab90e8864984773f69806eb9d4498c679115e13f"
+  },
+  {
+   "path": "presets/pads/slow-amber.json",
+   "category": "pads",
+   "name": "Slow Amber",
+   "description": "Warm analog pad: two saw stacks through a ladder that breathes over ten seconds. The one to reach for first. Play: C2-C5 chords.",
+   "tags": [
+    "pad",
+    "warm",
+    "analog",
+    "classic"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "6d9883f5855a6f5382b9b79969557b25c83fd746c6e765177f2d60c72a9c005c"
+  },
+  {
+   "path": "presets/pads/slow-motion-brass.json",
+   "category": "pads",
+   "name": "Slow Motion Brass",
+   "description": "Forty muted horns in fog: each voice opens its filter at its own pace. Play: C2-C5, slow changes.",
+   "tags": [
+    "pad",
+    "brass",
+    "cinematic",
+    "random"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "bfa824e943beb63437a1945e16f247500f2dd9205ff8db43e4cded344511872a"
+  },
+  {
+   "path": "presets/pads/soft-machine.json",
+   "category": "pads",
+   "name": "Soft Machine",
+   "description": "A pad with a heartbeat: level and filter swell softly in quarter notes while the chorus turns. Play: C3-C5 chords.",
+   "tags": [
+    "pad",
+    "pulse",
+    "synced",
+    "gentle"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "13ff181b0dc94669de9459c7f21ad98399f0986f2b18b13ab8b4dafd2414d6d9"
+  },
+  {
+   "path": "presets/pads/steam-museum.json",
+   "category": "pads",
+   "name": "Steam Museum",
+   "description": "Machines that hiss in two different meters and thump in a third. Tempo-locked industrial bed. Play: any key, hold.",
+   "tags": [
+    "texture",
+    "industrial",
+    "synced",
+    "rhythmic"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "78b58e68480773872706517e52ac564b6c000e8b67114e21d2a2affdfa4d9eef"
+  },
+  {
+   "path": "presets/pads/string-machine-76.json",
+   "category": "pads",
+   "name": "String Machine '76",
+   "description": "A divide-down string ensemble: thin pulses, triple chorus and a slow phaser. Instant seventies. Play: C2-C6, big chords.",
+   "tags": [
+    "pad",
+    "strings",
+    "retro",
+    "phaser"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "3cfecde719cd85f964d0192852b4745d6086be850d5eb27e91711c8bbe65d658"
+  },
+  {
+   "path": "presets/pads/sun-through-curtains.json",
+   "category": "pads",
+   "name": "Sun Through Curtains",
+   "description": "Slow light: a major chord inside noise so soft that you notice it only when it stops. Play: one key, C3-C4.",
+   "tags": [
+    "texture",
+    "warm",
+    "ambient",
+    "chord memory"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "3fc3b9c755d03c41a886670390904c0e4c11838588698a1925f13d9306479680"
+  },
+  {
+   "path": "presets/pads/swarm-of-light.json",
+   "category": "pads",
+   "name": "Swarm of Light",
+   "description": "Every note is a small swarm whose tuning, position and brightness wander on their own; loose at first, then settling. Play: C4-C6.",
+   "tags": [
+    "pad",
+    "organic",
+    "random",
+    "high"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "4d1057fb76f156c43281ebf220f926fe53a49a8a440dc38aebda3c466fffe151"
+  },
+  {
    "path": "presets/pads/talking-pad.json",
    "category": "pads",
    "name": "Talking Pad",
@@ -296,6 +4081,160 @@
    ],
    "author": "MomoPewpew",
    "sha256": "90bd32910cee94cd6fbb0fa5e59d3a57453be4d0c45ac4da3c11b763e1a669ac"
+  },
+  {
+   "path": "presets/pads/thaw.json",
+   "category": "pads",
+   "name": "Thaw",
+   "description": "Three layers arrive one after another: a sine first, strings a second later, air and overtones last. Hold the chord. Play: C2-C5, hold 5 s or more.",
+   "tags": [
+    "pad",
+    "cinematic",
+    "layered",
+    "swell"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "87cc78a25b76016776a218a7fe65f8940d34c00cfa70f8fc88850b595b213391"
+  },
+  {
+   "path": "presets/pads/throat-singer.json",
+   "category": "pads",
+   "name": "Throat Singer",
+   "description": "One low drone, and a whistle that walks up its overtones: Overtone picks which harmonic sings. Play: C2-G3, one held note; turn Overtone.",
+   "tags": [
+    "vocal",
+    "throat singing",
+    "drone",
+    "harmonics"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "3ff1bcf546d2038613c144d352b5e5fecf37bd691d1c124f4032f98457a55f85"
+  },
+  {
+   "path": "presets/pads/tidepool.json",
+   "category": "pads",
+   "name": "Tidepool",
+   "description": "A custom wavetable drawn harmonic by harmonic: mellow, reedy, bell-like and bright, each note on its own tide. Play: C3-C5.",
+   "tags": [
+    "pad",
+    "evolving",
+    "custom wavetable",
+    "organic"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "abcf5280fc65608e24566e05516a2ccae9ca82889f394893322a134dab352b62"
+  },
+  {
+   "path": "presets/pads/undergrowth.json",
+   "category": "pads",
+   "name": "Undergrowth",
+   "description": "Murky low pad with things moving in it: filter FM, brown noise and a notch that never rests. Play: C2-C4.",
+   "tags": [
+    "pad",
+    "dark",
+    "organic",
+    "filter fm"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "48a46a8c00eba84d1dcbf6c9b72a05c95512766737838c3833a18de66c9a07a1"
+  },
+  {
+   "path": "presets/pads/velvet-curtain.json",
+   "category": "pads",
+   "name": "Velvet Curtain",
+   "description": "Soft FM pad with no filter at all: the overtones themselves open and close like a curtain. Play: C2-C5.",
+   "tags": [
+    "pad",
+    "fm",
+    "soft",
+    "90s"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "db68104615cbcf357afeb4bf657d8da7edff6a25edbc8f888823bb17c93e8ddf"
+  },
+  {
+   "path": "presets/pads/violet-hour.json",
+   "category": "pads",
+   "name": "Violet Hour",
+   "description": "A minor-ninth glow built into each key: one finger for the whole sunset. Play: single keys, C2-C4.",
+   "tags": [
+    "pad",
+    "chord memory",
+    "lush",
+    "one finger"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "76c66f43886858a410649cbba5127a504c06b430366b0408655072bb48d755dd"
+  },
+  {
+   "path": "presets/pads/winter-greenhouse.json",
+   "category": "pads",
+   "name": "Winter Greenhouse",
+   "description": "Warm below, frosted above: a soft low pad with a thin icy layer that grows towards the top of the keyboard. Play: whole keyboard, wide voicings.",
+   "tags": [
+    "pad",
+    "key tracking",
+    "warm",
+    "glassy"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "0f2d9d8e9179739cc4ce822e0728466fd9b9d109e1477e6be6c3deae051d8564"
+  },
+  {
+   "path": "presets/plucks/amber-drop.json",
+   "category": "plucks",
+   "name": "Amber Drop",
+   "description": "The plain, good analog pluck: two saws, a fast filter blink, dotted echoes. Play: C3-C6.",
+   "tags": [
+    "pluck",
+    "analog",
+    "classic",
+    "delay"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "7ab7b31591fd2b700dcd57ec5aeff11443f1bcf157d516f344462013aea83ace"
+  },
+  {
+   "path": "presets/plucks/blue-porcelain-koto.json",
+   "category": "plucks",
+   "name": "Blue Porcelain Koto",
+   "description": "Pentatonic-minded pluck with a bent attack, as if the string is pressed just after it is struck. Play: C3-C6.",
+   "tags": [
+    "pluck",
+    "koto",
+    "bend",
+    "asian-inspired"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "3a60a60c5e6ed0c903b1ffa74b51e4832d4d943c0b6261c2e955111f993e9698"
+  },
+  {
+   "path": "presets/plucks/bubblewrap.json",
+   "category": "plucks",
+   "name": "Bubblewrap",
+   "description": "Pop, pop, pop: each note is a rising blip, a different size every time. Play: C4-C7.",
+   "tags": [
+    "pluck",
+    "playful",
+    "bubble",
+    "random"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "cf2415577e83eeec2d437c5f856336f40a3d3af67f4670c4187d7079cd7bcf7d"
+  },
+  {
+   "path": "presets/plucks/chicken-wire.json",
+   "category": "plucks",
+   "name": "Chicken Wire",
+   "description": "Palm-muted electric pluck with a driven ladder: tight sixteenths for funk and synth-pop rhythm parts. Play: C3-C5, sixteenths.",
+   "tags": [
+    "pluck",
+    "muted",
+    "guitar-like",
+    "rhythm"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "86e762e85bf863d83fa570c76d0ea6c450711a040ee556279a2552d5a6a2bdb3"
   },
   {
    "path": "presets/plucks/comb-string.json",
@@ -312,6 +4251,76 @@
    "sha256": "4a78a3ee747be9851e7cd61a4bd650a236b7d545cb1a20f8f92b11b9e44423bc"
   },
   {
+   "path": "presets/plucks/comet-tail-pluck.json",
+   "category": "plucks",
+   "name": "Comet Tail Pluck",
+   "description": "A dry little note with a long shimmering wake. The wake is only on the loud ones if you turn Tail down. Play: C4-C6, sparse.",
+   "tags": [
+    "pluck",
+    "reverb",
+    "ambient",
+    "shimmer"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "03d72ec3b2ee60f51cd7b5c67e0ba44f4bdd6ae57f2c25bb058498ca7e1bd145"
+  },
+  {
+   "path": "presets/plucks/copper-harp.json",
+   "category": "plucks",
+   "name": "Copper Harp",
+   "description": "Ring-modulated triangle strings that start metallic and turn sweet as they ring. Play: C3-C6, rolled chords.",
+   "tags": [
+    "pluck",
+    "harp",
+    "ring mod",
+    "metallic"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "57852ac1220fc7010d22efee7efd26920ed55ceb37eeb559f11b50adffee7c39"
+  },
+  {
+   "path": "presets/plucks/dice-roll.json",
+   "category": "plucks",
+   "name": "Dice Roll",
+   "description": "No two notes alike: wave shape, brightness, length, pan and an occasional octave jump are all rolled per note. Play: repeat one key and listen.",
+   "tags": [
+    "pluck",
+    "random",
+    "generative",
+    "playful"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "bd2e199ed06326d5cbc99a02acc63c278f075f4b020b31509d5d5afeb937c84a"
+  },
+  {
+   "path": "presets/plucks/dub-canon.json",
+   "category": "plucks",
+   "name": "Dub Canon",
+   "description": "An offbeat pluck whose echoes swell and collapse every bar, with the delay itself playing the tune. Play: C3-C5, leave gaps.",
+   "tags": [
+    "pluck",
+    "dub",
+    "delay",
+    "synced"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "e1f2cbef76d6303807dd9d44f95209c1b80c34ebdb58ad3871eac830914b66f1"
+  },
+  {
+   "path": "presets/plucks/guitar-of-nobody.json",
+   "category": "plucks",
+   "name": "Guitar of Nobody",
+   "description": "Muted electric guitar pluck for funk and afrobeat: thin, dry and choked. Hold back on the sustain. Play: C3-C5, sixteenth patterns.",
+   "tags": [
+    "pluck",
+    "guitar-like",
+    "muted",
+    "funk"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "0bed0e68f47329b639d4af1f3e00f57bafb812c9cbe918e5ac8b889ea59264a7"
+  },
+  {
    "path": "presets/plucks/koto-steel.json",
    "category": "plucks",
    "name": "Koto Steel",
@@ -326,6 +4335,48 @@
    "sha256": "e4ff0ac53b67cfe34321c17f2f8eb7a228174286634b1ec595df915135f3f2be"
   },
   {
+   "path": "presets/plucks/laser-harpsichord.json",
+   "category": "plucks",
+   "name": "Laser Harpsichord",
+   "description": "Sync sweep compressed into a pluck: a sharp metallic zip before the note settles. Play: C3-C5.",
+   "tags": [
+    "pluck",
+    "sync",
+    "bright",
+    "electro"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "4edf0b96179138e274801773b2511ca323babb4e572c6f4e7900d3942973a3e5"
+  },
+  {
+   "path": "presets/plucks/mint-leaf.json",
+   "category": "plucks",
+   "name": "Mint Leaf",
+   "description": "Cool, tiny and green: a sine with a click and an eighth-note echo that gets out of the way. Play: C3-C6.",
+   "tags": [
+    "pluck",
+    "clean",
+    "minimal",
+    "house"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "5e96de8fe8ad98ccc047367daef2b7e2e4aae7f9cabc6405922ea186d45ec223"
+  },
+  {
+   "path": "presets/plucks/neon-dot.json",
+   "category": "plucks",
+   "name": "Neon Dot",
+   "description": "Tight, shiny trance pluck with a blur of sixteenth echoes bouncing between the speakers. Play: C4-C6.",
+   "tags": [
+    "pluck",
+    "trance",
+    "bright",
+    "delay"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "f4bc61777a200afc9028d8d82333065a2f12a22f4bf1888a1c3ff45cf133ee7b"
+  },
+  {
    "path": "presets/plucks/nylon-guitar.json",
    "category": "plucks",
    "name": "Nylon Guitar",
@@ -338,6 +4389,148 @@
    ],
    "author": "MomoPewpew",
    "sha256": "4391cf6e4c976498995dfbf3f3bdf055012a33f006d26179b33cfd11df2f48fe"
+  },
+  {
+   "path": "presets/plucks/paper-pizzicato.json",
+   "category": "plucks",
+   "name": "Paper Pizzicato",
+   "description": "A quick string section pinch: saw stack, soft noise scrape, closed almost before you hear it. Play: C2-C6, staccato.",
+   "tags": [
+    "pluck",
+    "strings",
+    "orchestral",
+    "short"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "8b0a2fa8d75ccfd965e41c0dfee4420922b883f2a24cddbb1f1799f25bb3d160"
+  },
+  {
+   "path": "presets/plucks/rusty-kalimba-loop.json",
+   "category": "plucks",
+   "name": "Rusty Kalimba Loop",
+   "description": "Three tines per key, one of them broken: the buzz comes and goes from note to note. Play: C3-C6.",
+   "tags": [
+    "pluck",
+    "kalimba",
+    "lofi",
+    "random"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "b00072a820fc231ba9e2439b952629d106b095611346ab4dd8c4b7951c724dd5"
+  },
+  {
+   "path": "presets/plucks/sector-pulse.json",
+   "category": "plucks",
+   "name": "Sector Pulse",
+   "description": "Chiptune-flavoured pulse pluck with a snappy filter and echoes: for fast arpeggios and sequenced melodies.",
+   "tags": [
+    "pluck",
+    "arp",
+    "chiptune",
+    "pulse",
+    "space"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "f8d8862c5944aff0690975884f2155b298f2f04c99fd41ada8ddb062d4eb0bd9"
+  },
+  {
+   "path": "presets/plucks/star-anise.json",
+   "category": "plucks",
+   "name": "Star Anise",
+   "description": "FM pluck with a spiced, slightly sour overtone that turns sweet as it fades. Play: C3-C6.",
+   "tags": [
+    "pluck",
+    "fm",
+    "evolving",
+    "warm"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "e9ee2ed41391372da7b2ae100633fca46891e9e791854a8943719f5eb956711d"
+  },
+  {
+   "path": "presets/plucks/starmap-pluck.json",
+   "category": "plucks",
+   "name": "Starmap Pluck",
+   "description": "Glassy FM pluck with a bright ping and dotted-eighth ping-pong echoes: for arpeggiated star-map melodies.",
+   "tags": [
+    "pluck",
+    "space",
+    "fm",
+    "glass",
+    "arp"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "2f80efeb12b31f40d1ebd8dc3e945714065f2929c00385e4c0dab7d52c847489"
+  },
+  {
+   "path": "presets/plucks/thumb-garden.json",
+   "category": "plucks",
+   "name": "Thumb Garden",
+   "description": "FM thumb piano: a hollow tine with a wooden knock and a faint buzz, like bottle caps on the box. Play: C3-C6.",
+   "tags": [
+    "pluck",
+    "kalimba",
+    "fm",
+    "organic"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "3f7cb2dcefb55b0b0045351cc23ddb3045476dc034148be8dd9098d2175baa78"
+  },
+  {
+   "path": "presets/plucks/trance-gate-keeper.json",
+   "category": "plucks",
+   "name": "Trance Gate Keeper",
+   "description": "The classic bright sixteenth pluck, with its filter envelope on a knob from closed tick to open saw. Play: C3-C6 sixteenths.",
+   "tags": [
+    "pluck",
+    "trance",
+    "supersaw",
+    "edm"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "2819d96bb2dcb02297b20fb8c59722c154a9067c1f9b965ae27237397eadd315"
+  },
+  {
+   "path": "presets/plucks/water-bead.json",
+   "category": "plucks",
+   "name": "Water Bead",
+   "description": "A sine that hops upwards as it fades: round drops falling into a dark cistern. Play: C4-C7.",
+   "tags": [
+    "pluck",
+    "water",
+    "sine",
+    "cute"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "488a37edb7582aab753b0c38be7e0f09a55f7739b28dbdd19d14fa3f68404d9f"
+  },
+  {
+   "path": "presets/plucks/wood-sprite.json",
+   "category": "plucks",
+   "name": "Wood Sprite",
+   "description": "Dry little wooden blocks in tune, from two FM pairs and nothing else. Play: C3-C7.",
+   "tags": [
+    "pluck",
+    "mallet",
+    "wood",
+    "fm"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "a90164a5cd65fa6dc11c36eceb275ea780a805c5434f2eea95071291d1f05f89"
+  },
+  {
+   "path": "presets/plucks/zither-mirage.json",
+   "category": "plucks",
+   "name": "Zither Mirage",
+   "description": "A shimmering double string in fifths: each pluck answers itself slightly late and slightly sharp. Play: C3-C5.",
+   "tags": [
+    "pluck",
+    "zither",
+    "exotic",
+    "doubled"
+   ],
+   "author": "MomoPewpew",
+   "sha256": "d2802d0364b54362c3d461a60944c77c828e02f9fb1c8a21d912a3e3faa1d7d8"
   }
  ]
 }
